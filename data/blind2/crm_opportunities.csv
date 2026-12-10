@@ -1,0 +1,45 @@
+opportunity_id,account_name,type,stage,close_date,term_start,term_end,arr,owner
+006571378946,Ashcombe Senior Living,Add-On,Closed Won,2025-08-17,2025-09-01,2027-11-30,5040.00,Sam Keller
+006331200445,Kestrel Staffing,New Business,Closed Won,2024-02-15,2024-03-01,2027-02-28,74880.00,Sam Keller
+006382203199,Gresham Urgent Care,New Business,Closed Won,2024-10-18,2024-11-01,2027-10-31,159120.00,Grace Lin
+006435880507,Calloway Parking,New Business,Closed Won,2023-08-06,2023-09-01,2026-08-31,97920.00,Nadia Haddad
+006330317594,Kingfisher Fitness,New Business,Closed Won,2024-01-06,2024-02-01,2027-01-31,37260.00,Elena Ruiz
+006189068006,Thornbury Assisted Living,New Business,Closed Won,2023-11-19,2023-12-01,2026-11-30,10500.00,Priya Raman
+006370946629,Bellmont Restaurants,New Business,Closed Won,2024-06-19,2024-07-01,2027-06-30,124320.00,Tom Okafor
+006404531220,Seabrook Marinas,New Business,Closed Won,2025-01-07,2025-02-01,2028-01-31,64800.00,Owen Price
+006830685500,Lowther Logistics,Ramp Step,Closed Won,2026-10-02,2026-11-01,2027-10-31,1800.00,Sam Keller
+006718972220,Ashcombe Senior Living,New Business,Closed Won,2024-11-06,2024-12-01,2027-11-30,45900.00,Elena Ruiz
+006536347522,Elmstead Schools,New Business,Closed Won,2023-09-04,2023-10-01,2025-09-30,42780.00,Owen Price
+006508970550,Pemberton Security,New Business,Closed Won,2023-05-21,2023-06-01,2025-05-31,171000.00,Owen Price
+006330296114,Honeywood Childcare,New Business,Closed Won,2024-07-09,2024-08-01,2027-07-31,11520.00,Nadia Haddad
+006414671878,Pemberton Security,Renewal,Closed Won,2025-05-12,2025-06-01,2026-05-31,176160.00,Marcus Bell
+006521579211,Tanner and Hale Manufacturing,New Business,Closed Won,2024-06-09,2024-07-01,2027-06-30,30600.00,Dana Whitfield
+006848579002,Merrow Property Management,New Business,Closed Won,2024-06-11,2024-07-01,2027-06-30,17280.00,Marcus Bell
+006265614407,Westerly Transit,Renewal,Closed Won,2025-09-06,2025-10-01,2026-09-30,72072.00,Ravi Shah
+006302703323,Alder Pharmacy Group,New Business,Closed Won,2023-06-11,2023-07-01,2026-06-30,152280.00,Nadia Haddad
+006934865826,Harrowgate Warehousing,New Business,Closed Won,2024-05-17,2024-06-01,2027-05-31,9360.00,Tom Okafor
+006902677062,Ridgeway Cleaning,Expansion,Closed Won,2025-06-16,2025-07-01,2026-09-30,13680.00,Elena Ruiz
+006822356590,Pinewick Storage Co.,New Business,Closed Won,2024-08-20,2024-09-01,2027-08-31,11760.00,Julia Brandt
+006279202207,Cobalt Veterinary,New Business,Closed Won,2023-02-09,2023-03-01,2025-02-28,37800.00,Nadia Haddad
+006377284261,Fairleigh Physical Therapy,New Business,Closed Won,2024-07-18,2024-08-01,2027-07-31,70560.00,Nadia Haddad
+006692616467,Coldharbour Clinics,New Business,Closed Won,2024-09-02,2024-10-01,2027-09-30,70680.00,Marcus Bell
+006454400359,Stanmore Facility Group,New Business,Closed Won,2025-02-16,2025-03-01,2028-02-29,153000.00,Marcus Bell
+006820773276,Coldharbour Clinics,Ramp Step,Closed Won,2026-09-01,2026-10-01,2027-09-30,5580.00,Ravi Shah
+006655642743,Kingfisher Fitness,Add-On,Closed Won,2025-04-16,2025-05-01,2027-01-31,12600.00,Julia Brandt
+006618797090,Brackenridge Hotels,New Business,Closed Won,2025-06-09,2025-07-01,2028-06-30,104040.00,Owen Price
+006352270435,Crestview Ortho,New Business,Closed Won,2023-08-19,2023-09-01,2026-08-31,38880.00,Dana Whitfield
+006873887103,Lowther Logistics,New Business,Closed Won,2024-10-12,2024-11-01,2027-10-31,21600.00,Elena Ruiz
+006196113378,Varley Freight Lines,New Business,Closed Won,2023-08-22,2023-09-01,2026-08-31,61440.00,Sam Keller
+006619548327,Cobalt Veterinary,Renewal,Closed Won,2025-02-09,2025-03-01,2026-02-28,37800.00,Nadia Haddad
+006690483942,Millbrook Grocers,New Business,Closed Won,2024-11-17,2024-12-01,2027-11-30,91260.00,Dana Whitfield
+006875744112,Wexford Home Health,New Business,Closed Won,2024-08-18,2024-09-01,2027-08-31,132000.00,Sam Keller
+006129720917,Lowther Logistics,Ramp Step,Closed Won,2025-10-02,2025-11-01,2026-10-31,1800.00,Owen Price
+006189195198,Rosedale Event Staffing,New Business,Closed Won,2023-09-12,2023-10-01,2026-09-30,52800.00,Sam Keller
+006235796026,Langford Distribution,New Business,Closed Won,2024-08-18,2024-09-01,2027-08-31,60900.00,Owen Price
+006966155175,Bellmont Restaurants,Ramp Step,Closed Won,2026-06-01,2026-07-01,2027-06-30,6660.00,Priya Raman
+006145070427,Bellmont Restaurants,Ramp Step,Closed Won,2025-06-01,2025-07-01,2026-06-30,11100.00,Nadia Haddad
+006549531928,Coldharbour Clinics,Ramp Step,Closed Won,2025-09-01,2025-10-01,2026-09-30,7440.00,Ravi Shah
+006150275697,Ridgeway Cleaning,New Business,Closed Won,2023-09-11,2023-10-01,2026-09-30,86640.00,Tom Okafor
+006205608898,Westerly Transit,New Business,Closed Won,2023-09-10,2023-10-01,2025-09-30,69300.00,Julia Brandt
+006636489525,Elmstead Schools,Renewal,Closed Won,2025-09-11,2025-10-01,2026-09-30,44077.20,Julia Brandt
+006725807392,Crestview Orthodontics,New Business,Closed Won,2024-06-08,2024-07-01,2027-06-30,72240.00,Ravi Shah

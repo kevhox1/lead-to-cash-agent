@@ -1,0 +1,45 @@
+opportunity_id,account_name,type,stage,close_date,term_start,term_end,arr,owner
+006589693899,Ellery Fitness Clubs,Ramp Step,Closed Won,2025-10-02,2025-11-01,2026-10-31,9000.00,Priya Raman
+006630419644,Ainsley Property Management,New Business,Closed Won,2023-08-22,2023-09-01,2025-08-31,111300.00,Grace Lin
+006614739226,Brightmere Hotels,New Business,Closed Won,2025-05-15,2025-06-01,2028-05-31,120960.00,Julia Brandt
+006620850955,Kesterline Logistics,New Business,Closed Won,2024-01-19,2024-02-01,2027-01-31,119700.00,Julia Brandt
+006126892319,Tidewell Marinas,New Business,Closed Won,2023-06-06,2023-07-01,2026-06-30,80640.00,Grace Lin
+006919063157,Banfield Cleaning,New Business,Closed Won,2023-12-06,2024-01-01,2026-12-31,63840.00,Sam Keller
+006954173941,Pellham Freight,New Business,Closed Won,2023-08-04,2023-09-01,2025-08-31,19680.00,Tom Okafor
+006107664891,Fenwick Facility Services,New Business,Closed Won,2023-07-18,2023-08-01,2026-07-31,56160.00,Elena Ruiz
+006444628474,Rookwood Distribution,New Business,Closed Won,2025-01-20,2025-02-01,2028-01-31,75600.00,Tom Okafor
+006320711960,Northvale Dental,New Business,Closed Won,2023-06-18,2023-07-01,2026-06-30,116280.00,Ravi Shah
+006274472556,Penrose Pharmacy Group,New Business,Closed Won,2025-02-16,2025-03-01,2028-02-29,55440.00,Ravi Shah
+006849239500,Orchard Bay Clinics,Renewal,Closed Won,2025-02-09,2025-03-01,2026-02-28,92664.00,Nadia Haddad
+006968151735,Westbrook Physical Therapy,Ramp Step,Closed Won,2026-11-01,2026-12-01,2027-11-30,5040.00,Ravi Shah
+006825762293,Quillfield Grocers,New Business,Closed Won,2024-10-16,2024-11-01,2027-10-31,118800.00,Chris Moreno
+006573660509,Halloway Transit Services,Renewal,Closed Won,2025-06-11,2025-07-01,2026-06-30,21060.00,Grace Lin
+006115947256,Larkspur Home Health,New Business,Closed Won,2024-06-04,2024-07-01,2027-06-30,77760.00,Julia Brandt
+006690706079,Dunmore Urgent Care,New Business,Closed Won,2024-01-11,2024-02-01,2027-01-31,110160.00,Chris Moreno
+006891954595,Calder Ridge Security,New Business,Closed Won,2024-10-09,2024-11-01,2027-10-31,19980.00,Ravi Shah
+006801260363,Juniper Lane Childcare,New Business,Closed Won,2023-07-16,2023-08-01,2026-07-31,135240.00,Chris Moreno
+006464076513,Mirefield Staffing,New Business,Closed Won,2024-09-15,2024-10-01,2027-09-30,95040.00,Tom Okafor
+006339996780,Stonecrest Veterinary,New Business,Closed Won,2024-06-19,2024-07-01,2027-06-30,57960.00,Priya Raman
+006996902741,Ashgrove Senior Living,New Business,Closed Won,2024-08-04,2024-09-01,2027-08-31,128700.00,Chris Moreno
+006164327800,Ivywood Assisted Living,New Business,Closed Won,2023-06-13,2023-07-01,2026-06-30,53580.00,Tom Okafor
+006986925819,Silverbirch Schools Network,New Business,Closed Won,2024-08-21,2024-09-01,2027-08-31,132000.00,Tom Okafor
+006743405115,Westbrook Physical Therapy,New Business,Closed Won,2024-11-18,2024-12-01,2027-11-30,40320.00,Dana Whitfield
+006679891208,Marlow Event Staffing,New Business,Closed Won,2023-06-15,2023-07-01,2026-06-30,43560.00,Dana Whitfield
+006269446415,Harbin & Coyle Manufacturing,Add-On,Closed Won,2025-08-17,2025-09-01,2027-10-31,9120.00,Elena Ruiz
+006797657262,Glenmoor Car Wash Co.,New Business,Closed Won,2024-08-20,2024-09-01,2027-08-31,11760.00,Julia Brandt
+006576536255,Redstone Parking Systems,New Business,Closed Won,2023-07-15,2023-08-01,2026-07-31,104340.00,Owen Price
+006296808431,Granthorpe Warehousing,New Business,Closed Won,2024-08-19,2024-09-01,2027-08-31,105780.00,Tom Okafor
+006146047742,Northvale Dental Partners,New Business,Closed Won,2023-06-10,2023-07-01,2026-06-30,37500.00,Grace Lin
+006890383789,Harbin & Coyle Manufacturing,New Business,Closed Won,2024-10-06,2024-11-01,2027-10-31,86580.00,Ravi Shah
+006901805090,Copperline Restaurants,New Business,Closed Won,2024-01-17,2024-02-01,2027-01-31,105600.00,Sam Keller
+006234583754,Pellham Freight,Renewal,Closed Won,2025-08-12,2025-09-01,2026-08-31,20275.20,Chris Moreno
+006901416950,Calder Ridge Security,Expansion,Closed Won,2025-09-16,2025-10-01,2027-10-31,26640.00,Priya Raman
+006940442684,Westbrook Physical Therapy,Ramp Step,Closed Won,2025-11-01,2025-12-01,2026-11-30,5040.00,Julia Brandt
+006606836079,Ainsley Property Management,Renewal,Closed Won,2025-08-07,2025-09-01,2026-08-31,115752.00,Owen Price
+006671692651,Halloway Transit Services,New Business,Closed Won,2023-06-21,2023-07-01,2025-06-30,20280.00,Ravi Shah
+006497393490,Ellery Fitness Clubs,Ramp Step,Closed Won,2026-10-02,2026-11-01,2027-10-31,6000.00,Dana Whitfield
+006939970666,Ellery Fitness Clubs,New Business,Closed Won,2024-10-10,2024-11-01,2027-10-31,78000.00,Marcus Bell
+006716123207,Quillfield Grocers,Add-On,Closed Won,2025-04-16,2025-05-01,2027-10-31,5040.00,Marcus Bell
+006111796912,Orchard Bay Clinics,New Business,Closed Won,2023-02-06,2023-03-01,2025-02-28,89100.00,Owen Price
+006928414130,Copperline Restaurants,Ramp Step,Closed Won,2025-01-02,2025-02-01,2026-01-31,10560.00,Priya Raman
+006497940183,Copperline Restaurants,Ramp Step,Closed Won,2026-01-02,2026-02-01,2027-01-31,5280.00,Priya Raman

@@ -1,0 +1,4287 @@
+{
+  "findings": [
+    {
+      "customer": "Ainsley Property Management",
+      "cluster": "K01",
+      "folder": "01_Ainsley_Property_Management",
+      "type": "crm_counts_churned_customer",
+      "months": [
+        "2025-12"
+      ],
+      "dollar": 115752.0,
+      "detail": "CRM shows $115,752.00 ARR at Dec 31, 2025; the contract ended without a signed renewal and it does not renew automatically",
+      "quotes": [
+        {
+          "quote": "Order Forms do not renew automatically. Any renewal requires a new Order Form signed by both parties.",
+          "file": "Master_Subscription_Agreement.pdf",
+          "page": 1
+        }
+      ],
+      "records": [
+        "006606836079"
+      ],
+      "monthly": [],
+      "id": "F01",
+      "label": "CRM counts a customer that did not renew",
+      "bucket": "arr",
+      "status": "Draft"
+    },
+    {
+      "customer": "Penrose Pharmacy Group",
+      "cluster": "K03",
+      "folder": "03_Penrose_Pharmacy_Group",
+      "type": "contract_never_billed",
+      "months": [
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 46200.0,
+      "detail": "Signed contract starting 2025-03-01 has no invoices at all in 2025",
+      "quotes": [
+        {
+          "quote": "210 Users",
+          "file": "Order_Form_OF-2025-142.pdf",
+          "page": 1
+        },
+        {
+          "quote": "$22.00 per User per month",
+          "file": "Order_Form_OF-2025-142.pdf",
+          "page": 1
+        }
+      ],
+      "records": [],
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 4620.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 4620.0,
+          "billed": 0.0
+        }
+      ],
+      "id": "F02",
+      "label": "Signed contract never billed",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Granthorpe Warehousing",
+      "cluster": "K12",
+      "folder": "12_Granthorpe_Warehousing",
+      "type": "crm_arr_above_contract",
+      "months": [
+        "2025-12"
+      ],
+      "dollar": 20640.0,
+      "detail": "CRM ARR $105,780.00 vs $85,140.00 supported by contracts",
+      "quotes": [
+        {
+          "quote": "Corvane Scheduler, Professional Edition 430 Users $16.50 per User per month",
+          "file": "Order_Form_OF-2024-739.pdf",
+          "page": 1
+        }
+      ],
+      "records": [
+        "006296808431"
+      ],
+      "monthly": [],
+      "id": "F03",
+      "label": "CRM ARR above what contracts support",
+      "bucket": "arr",
+      "status": "Draft"
+    },
+    {
+      "customer": "Tidewell Marinas",
+      "cluster": "K19",
+      "folder": "19_Tidewell_Marinas",
+      "type": "deposit_never_applied",
+      "months": [
+        "2025-05",
+        "2025-06"
+      ],
+      "dollar": 13440.0,
+      "detail": "DEP-00107 for $13,440.00 on 2025-07-12 from \"TIDEWELL ENTERPRISES HLD\" (memo \"ACH CREDIT INV 10197 10198\") was never applied; INV-10197, INV-10198 still show open",
+      "quotes": [],
+      "records": [
+        "DEP-00107",
+        "INV-10197",
+        "INV-10198"
+      ],
+      "monthly": [],
+      "id": "F04",
+      "label": "Deposit received but never applied",
+      "bucket": "cash",
+      "status": "Draft"
+    },
+    {
+      "customer": "Silverbirch Schools Network",
+      "cluster": "K11",
+      "folder": "11_Silverbirch_Schools_Network",
+      "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 12000.0,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 11000.0,
+          "billed": 10000.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 11000.0,
+          "billed": 10000.0
+        }
+      ],
+      "records": [
+        "INV-10115",
+        "INV-10116"
+      ],
+      "type": "price_below_contract",
+      "detail": "Billed $25.00 per user; contract $27.50",
+      "quotes": [
+        {
+          "quote": "Corvane Scheduler, Enterprise Edition 400 Users $27.50 per User per month",
+          "file": "Order_Form_OF-2024-329.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F05",
+      "label": "Billed below the contract price",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Stonecrest Veterinary Group",
+      "cluster": "K28",
+      "folder": "28_Stonecrest_Veterinary_Group",
+      "type": "crm_arr_above_contract",
+      "months": [
+        "2025-12"
+      ],
+      "dollar": 10080.0,
+      "detail": "CRM ARR $57,960.00 vs $47,880.00 supported by contracts",
+      "quotes": [
+        {
+          "quote": "Corvane Scheduler, Enterprise Edition 210 Users $19.00 per User per month",
+          "file": "Order_Form_OF-2024-153.pdf",
+          "page": 1
+        }
+      ],
+      "records": [
+        "006339996780"
+      ],
+      "monthly": [],
+      "id": "F06",
+      "label": "CRM ARR above what contracts support",
+      "bucket": "arr",
+      "status": "Draft"
+    },
+    {
+      "customer": "Copperline Restaurants",
+      "cluster": "K15",
+      "folder": "15_Copperline_Restaurants",
+      "months": [
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 9680.0,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 8800.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 9680.0,
+          "billed": 8800.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 9680.0,
+          "billed": 8800.0
+        }
+      ],
+      "records": [
+        "INV-10143",
+        "INV-10144",
+        "INV-10145",
+        "INV-10146"
+      ],
+      "type": "ramp_step_not_billed",
+      "detail": "Price stayed at $20.00 after the ramp step to $22.00 on 2025-02-01",
+      "quotes": [
+        {
+          "quote": "$22.00 per User per month in Months 13 through 24",
+          "file": "Order_Form_OF-2024-953.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F07",
+      "label": "Ramp price step never billed",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Rookwood Distribution",
+      "cluster": "K22",
+      "folder": "22_Rookwood_Distribution",
+      "months": [
+        "2025-02"
+      ],
+      "dollar": 7500.0,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 7500.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 0.0,
+          "billed": 0.0
+        }
+      ],
+      "records": [],
+      "type": "setup_fee_never_invoiced",
+      "detail": "One-time fee of $7,500.00 due 2025-02-01 was never invoiced",
+      "quotes": [
+        {
+          "quote": "The one-time Implementation Services fee of $7,500.00 is invoiced on the",
+          "file": "Order_Form_OF-2025-789.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F08",
+      "label": "Setup fee never invoiced",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Calder Ridge Security",
+      "cluster": "K17",
+      "folder": "17_Calder_Ridge_Security",
+      "months": [
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 6660.0,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 1665.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 3885.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 3885.0,
+          "billed": 1665.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 3885.0,
+          "billed": 1665.0
+        }
+      ],
+      "records": [
+        "INV-10180",
+        "INV-10181",
+        "INV-10182"
+      ],
+      "type": "quantity_below_contract",
+      "detail": "Billed 90 users from October 2025; contract requires 210",
+      "quotes": [
+        {
+          "quote": "210 Users at the then-current per-User price",
+          "file": "Amendment_1_OF-2024-752.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F09",
+      "label": "Billed fewer users than contracted",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Fenwick Facility Services",
+      "cluster": "K26",
+      "folder": "26_Fenwick_Facility_Services",
+      "months": [
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 5616.0,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 3978.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 3978.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 3978.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 3978.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 4680.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 4680.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 4680.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 4680.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 4680.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 4680.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 4680.0,
+          "billed": 3978.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 4680.0,
+          "billed": 3978.0
+        }
+      ],
+      "records": [
+        "INV-10283",
+        "INV-10284",
+        "INV-10285"
+      ],
+      "type": "discount_past_end",
+      "detail": "Billed $11.05 with the 15% discount after it ended 2025-04-30; contract $13.00",
+      "quotes": [
+        {
+          "quote": "Customer receives a 15% discount on Subscription Fees",
+          "file": "Order_Form_OF-2023-227.pdf",
+          "page": 1
+        },
+        {
+          "quote": "or before April 30, 2025",
+          "file": "Order_Form_OF-2023-227.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F10",
+      "label": "Discount kept after its end date",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Larkspur Home Health",
+      "cluster": "K13",
+      "folder": "13_Larkspur_Home_Health",
+      "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 4860.0,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 6480.0,
+          "billed": 6075.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 6480.0,
+          "billed": 6075.0
+        }
+      ],
+      "records": [
+        "INV-10126",
+        "INV-10127"
+      ],
+      "type": "price_below_contract",
+      "detail": "Billed $22.50 per user; contract $24.00",
+      "quotes": [
+        {
+          "quote": "Corvane Scheduler, Enterprise Edition 270 Users $24.00 per User per month",
+          "file": "Order_Form_OF-2024-136.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F11",
+      "label": "Billed below the contract price",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Mirefield Staffing",
+      "cluster": "K24",
+      "folder": "24_Mirefield_Staffing",
+      "months": [
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 3556.8,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-02",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-03",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-04",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-05",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-06",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-07",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-08",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-09",
+          "expected": 6734.4,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-10",
+          "expected": 7920.0,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-11",
+          "expected": 7920.0,
+          "billed": 6734.4
+        },
+        {
+          "month": "2025-12",
+          "expected": 7920.0,
+          "billed": 6734.4
+        }
+      ],
+      "records": [
+        "INV-10258"
+      ],
+      "type": "discount_past_end",
+      "detail": "Billed $14.03 with the 15% discount after it ended 2025-09-30; contract $16.50",
+      "quotes": [
+        {
+          "quote": "Customer receives a 15% discount on Subscription Fees for service periods ending on",
+          "file": "Order_Form_OF-2024-150.pdf",
+          "page": 1
+        },
+        {
+          "quote": "or before September 30, 2025.",
+          "file": "Order_Form_OF-2024-150.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F12",
+      "label": "Discount kept after its end date",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Harbin & Coyle Manufacturing",
+      "cluster": "K08",
+      "folder": "08_Harbin_and_Coyle_Manufacturing",
+      "months": [
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 3040.0,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 0.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 760.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 760.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 760.0,
+          "billed": 0.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 760.0,
+          "billed": 0.0
+        }
+      ],
+      "records": [],
+      "type": "addon_never_invoiced",
+      "detail": "CVN-ANL for 190 users from 2025-09-01 was never invoiced",
+      "quotes": [
+        {
+          "quote": "Corvane Analytics add-on 190 Users $4.00 per User per month",
+          "file": "Order_Form_OF-2025-130_AddOn.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F13",
+      "label": "Add-on never invoiced",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Ellery Fitness Clubs",
+      "cluster": "K05",
+      "folder": "05_Ellery_Fitness_Clubs",
+      "months": [
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 1500.0,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 6500.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 7250.0,
+          "billed": 6500.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 7250.0,
+          "billed": 6500.0
+        }
+      ],
+      "records": [
+        "INV-10053",
+        "INV-10054"
+      ],
+      "type": "ramp_step_not_billed",
+      "detail": "Price stayed at $13.00 after the ramp step to $14.50 on 2025-11-01",
+      "quotes": [
+        {
+          "quote": "$14.50 per User per month in Months 13 through 24",
+          "file": "Order_Form_OF-2024-467.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F14",
+      "label": "Ramp price step never billed",
+      "bucket": "revenue",
+      "status": "Draft"
+    },
+    {
+      "customer": "Banfield Cleaning",
+      "cluster": "K30",
+      "folder": "30_Banfield_Cleaning",
+      "type": "short_payment",
+      "months": [
+        "2025-07"
+      ],
+      "dollar": 850.0,
+      "detail": "INV-10336 for $15,960.00; $15,110.00 applied from DEP-00181; $850.00 still open",
+      "quotes": [],
+      "records": [
+        "INV-10336",
+        "DEP-00181"
+      ],
+      "monthly": [],
+      "id": "F15",
+      "label": "Short payment never followed up",
+      "bucket": "cash",
+      "status": "Draft"
+    },
+    {
+      "customer": "Pellham Freight",
+      "cluster": "K06",
+      "folder": "06_Pellham_Freight",
+      "months": [
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar": 198.4,
+      "monthly": [
+        {
+          "month": "2025-01",
+          "expected": 1640.0,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-02",
+          "expected": 1640.0,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-03",
+          "expected": 1640.0,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-04",
+          "expected": 1640.0,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-05",
+          "expected": 1640.0,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-06",
+          "expected": 1640.0,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 1640.0,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 1640.0,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-09",
+          "expected": 1689.6,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 1689.6,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 1689.6,
+          "billed": 1640.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 1689.6,
+          "billed": 1640.0
+        }
+      ],
+      "records": [
+        "INV-10064",
+        "INV-10065"
+      ],
+      "type": "renewal_increase_not_billed",
+      "detail": "Renewal from 2025-09-01 billed at the old $20.50; contract increase to $21.12",
+      "quotes": [
+        {
+          "quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 3% over the fees in effect",
+          "file": "Master_Subscription_Agreement.pdf",
+          "page": 1
+        },
+        {
+          "quote": "Corvane Scheduler, Enterprise Edition 80 Users $20.50 per User per month",
+          "file": "Order_Form_OF-2023-616.pdf",
+          "page": 1
+        }
+      ],
+      "id": "F16",
+      "label": "Renewal increase never billed",
+      "bucket": "revenue",
+      "status": "Draft"
+    }
+  ],
+  "questions": [
+    {
+      "type": "unsigned_document_followed",
+      "customer": "Juniper Lane Childcare",
+      "cluster": "K04",
+      "folder": "04_Juniper_Lane_Childcare",
+      "dollar_at_risk": 8820.0,
+      "months": [
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "question": "Billing for Juniper Lane Childcare has used $21.00 per user since April 2025, which matches an unsigned draft amendment. The signed price is $23.00. Was the amendment signed? If not, 2025 is underbilled by $8,820.00.",
+      "quotes": [
+        {
+          "quote": "1. Effective April 1, 2025, the price for Corvane Scheduler, Enterprise Edition is $21.00 per User per month.",
+          "file": "Amendment_1_OF-2023-535_draft.pdf",
+          "page": 1
+        },
+        {
+          "quote": "Corvane Scheduler, Enterprise Edition 490 Users $23.00 per User per month",
+          "file": "Order_Form_OF-2023-535.pdf",
+          "page": 1
+        }
+      ],
+      "id": "Q01"
+    },
+    {
+      "type": "billing_without_contract",
+      "customer": "Glenmoor Car Wash Co.",
+      "cluster": "K31",
+      "dollar_at_risk": 11760.0,
+      "question": "We see Glenmoor Car Wash Co. billed $11,760.00 for 2025 and recorded in the CRM, but no contract in the data room. Can you share the signed order form and master agreement?",
+      "id": "Q02"
+    }
+  ],
+  "review": [
+    {
+      "type": "customer_match",
+      "cluster": "K10",
+      "customer": "Northvale Dental Group",
+      "confidence": 0.75,
+      "reason": "Billing and bank clearly match Northvale Dental Group Inc. The CRM account 'Northvale Dental' is ambiguous because Northvale Dental Partners is a separate customer. It is placed here only because Partners has its own CRM account.",
+      "names": {
+        "contract": "10_Northvale_Dental_Group",
+        "crm": [
+          "Northvale Dental"
+        ],
+        "billing": [
+          "CUS-9903"
+        ],
+        "bank": [
+          "NORTHVALE DENTAL GROUP I"
+        ]
+      },
+      "id": "R01"
+    },
+    {
+      "type": "unsigned_document",
+      "customer": "Juniper Lane Childcare",
+      "file": "04_Juniper_Lane_Childcare/Amendment_1_OF-2023-535_draft.pdf",
+      "reason": "No signatures on the document. Its terms are kept out of the contracted amounts.",
+      "id": "R02"
+    }
+  ],
+  "totals": {
+    "revenue": 100811.2,
+    "cash": 14290.0,
+    "arr": 146472.0
+  },
+  "shared_bank_payers": [],
+  "summary": "Across 16 customers, we found $100,811.20 of revenue underbilled in 2025, $14,290.00 of cash not applied or short paid, and $146,472.00 of CRM ARR above what contracts support [F01 to F16]. Penrose Pharmacy Group's signed contract starting 2025-03-01 has no invoices in 2025, leaving $46,200.00 unbilled, so billing should verify the terms and draft catch-up invoices for review [F02]. Silverbirch Schools Network was billed $25.00 per user against a $27.50 contract price, $12,000.00 short, and the billing rate should be corrected [F05]. Copperline Restaurants stayed at $20.00 after its 2025-02-01 ramp step to $22.00, $9,680.00 short, so the ramp schedule should be loaded into billing [F07]. Ainsley Property Management carries $115,752.00 of CRM ARR at Dec 31, 2025, but its contract ended without a signed renewal and does not renew automatically, so sales operations should confirm its status and remove it from ARR if unsupported [F01]. There are 2 open questions for the client and 2 items awaiting review.",
+  "run": "20261210-110924",
+  "set": "dev",
+  "model": "claude-opus-5-5",
+  "prompt_version": "read-v2.1 / match-v2.2",
+  "seconds": 111,
+  "read_seconds": 65,
+  "clusters": [
+    {
+      "contract_folder": "01_Ainsley_Property_Management",
+      "crm_accounts": [
+        "Ainsley Property Management"
+      ],
+      "billing_customer_ids": [
+        "CUS-5454"
+      ],
+      "bank_payers": [
+        "AINSLEY PROPERTY MANAGEM"
+      ],
+      "confidence": 0.97,
+      "reason": "Same legal name in all four systems; the bank text is a truncation of it.",
+      "id": "K01",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "02_Westbrook_Physical_Therapy",
+      "crm_accounts": [
+        "Westbrook Physical Therapy"
+      ],
+      "billing_customer_ids": [
+        "CUS-1707"
+      ],
+      "bank_payers": [
+        "WESTBROOK PHYSICAL THERA"
+      ],
+      "confidence": 0.97,
+      "reason": "Westbrook Physical Therapy Group Inc matches across all systems; the bank text is truncated.",
+      "id": "K02",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "03_Penrose_Pharmacy_Group",
+      "crm_accounts": [
+        "Penrose Pharmacy Group"
+      ],
+      "billing_customer_ids": [
+        "CUS-1294"
+      ],
+      "bank_payers": [],
+      "confidence": 0.95,
+      "reason": "Exact name match across contract, CRM and billing. No bank payer resembles Penrose.",
+      "id": "K03",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "04_Juniper_Lane_Childcare",
+      "crm_accounts": [
+        "Juniper Lane Childcare"
+      ],
+      "billing_customer_ids": [
+        "CUS-8555"
+      ],
+      "bank_payers": [
+        "JUNIPER ENTERPRISES HLDG"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract names Juniper Enterprises Holdings LLC as the legal entity behind Juniper Lane Childcare. Billing and bank both use the holdings name.",
+      "id": "K04",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "05_Ellery_Fitness_Clubs",
+      "crm_accounts": [
+        "Ellery Fitness Clubs"
+      ],
+      "billing_customer_ids": [
+        "CUS-7560"
+      ],
+      "bank_payers": [
+        "ELLERY FITNESS CLUBS LLC"
+      ],
+      "confidence": 0.85,
+      "reason": "The name matches everywhere, but the contract says Inc. while billing and bank say LLC. This entity-type mismatch should be verified.",
+      "id": "K05",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "06_Pellham_Freight",
+      "crm_accounts": [
+        "Pellham Freight"
+      ],
+      "billing_customer_ids": [
+        "CUS-7704"
+      ],
+      "bank_payers": [
+        "PELLHAM FREIGHT INC"
+      ],
+      "confidence": 0.97,
+      "reason": "Exact name match across all four systems.",
+      "id": "K06",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "07_Quillfield_Grocers",
+      "crm_accounts": [
+        "Quillfield Grocers"
+      ],
+      "billing_customer_ids": [
+        "CUS-3902"
+      ],
+      "bank_payers": [
+        "QUILLFIELD ENTERPRISES H"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Quillfield Enterprises Holdings LLC to the d/b/a Quillfield Grocers. Billing and bank use the holdings name.",
+      "id": "K07",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "08_Harbin_and_Coyle_Manufacturing",
+      "crm_accounts": [
+        "Harbin & Coyle Manufacturing"
+      ],
+      "billing_customer_ids": [
+        "CUS-8404"
+      ],
+      "bank_payers": [
+        "HARBIN AND COYLE MANUFAC"
+      ],
+      "confidence": 0.96,
+      "reason": "Same name in every system; the only differences are '&' versus 'and' and bank truncation.",
+      "id": "K08",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "09_Orchard_Bay_Clinics",
+      "crm_accounts": [
+        "Orchard Bay Clinics"
+      ],
+      "billing_customer_ids": [
+        "CUS-4645"
+      ],
+      "bank_payers": [
+        "ORCHARD PARTNERS HLDGS L"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Orchard Partners Holdings LLC to the d/b/a Orchard Bay Clinics. Billing and bank use the holdings name.",
+      "id": "K09",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "10_Northvale_Dental_Group",
+      "crm_accounts": [
+        "Northvale Dental"
+      ],
+      "billing_customer_ids": [
+        "CUS-9903"
+      ],
+      "bank_payers": [
+        "NORTHVALE DENTAL GROUP I"
+      ],
+      "confidence": 0.75,
+      "reason": "Billing and bank clearly match Northvale Dental Group Inc. The CRM account 'Northvale Dental' is ambiguous because Northvale Dental Partners is a separate customer. It is placed here only because Partners has its own CRM account.",
+      "id": "K10",
+      "needs_review": true
+    },
+    {
+      "contract_folder": "11_Silverbirch_Schools_Network",
+      "crm_accounts": [
+        "Silverbirch Schools Network"
+      ],
+      "billing_customer_ids": [
+        "CUS-1235"
+      ],
+      "bank_payers": [
+        "SILVERBIRCH SCHOOLS NETW"
+      ],
+      "confidence": 0.97,
+      "reason": "Same name across all systems; the bank text is truncated.",
+      "id": "K11",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "12_Granthorpe_Warehousing",
+      "crm_accounts": [
+        "Granthorpe Warehousing"
+      ],
+      "billing_customer_ids": [
+        "CUS-8296"
+      ],
+      "bank_payers": [
+        "GRANTHORPE WAREHOUSING L"
+      ],
+      "confidence": 0.97,
+      "reason": "Granthorpe Warehousing LLC matches across all systems.",
+      "id": "K12",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "13_Larkspur_Home_Health",
+      "crm_accounts": [
+        "Larkspur Home Health"
+      ],
+      "billing_customer_ids": [
+        "CUS-6225"
+      ],
+      "bank_payers": [
+        "LARKSPUR HOME HEALTH INC"
+      ],
+      "confidence": 0.97,
+      "reason": "Exact name match across all systems.",
+      "id": "K13",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "14_Ivywood_Assisted_Living",
+      "crm_accounts": [
+        "Ivywood Assisted Living"
+      ],
+      "billing_customer_ids": [
+        "CUS-1748"
+      ],
+      "bank_payers": [
+        "IVYWOOD ASSISTED LIVING"
+      ],
+      "confidence": 0.97,
+      "reason": "Exact name match across all systems.",
+      "id": "K14",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "15_Copperline_Restaurants",
+      "crm_accounts": [
+        "Copperline Restaurants"
+      ],
+      "billing_customer_ids": [
+        "CUS-7554"
+      ],
+      "bank_payers": [
+        "COPPERLINE PARTNERS HLDG"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Copperline Partners Holdings LLC to the d/b/a Copperline Restaurants. Billing and bank use the holdings name.",
+      "id": "K15",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "16_Redstone_Parking_Systems",
+      "crm_accounts": [
+        "Redstone Parking Systems"
+      ],
+      "billing_customer_ids": [
+        "CUS-8952"
+      ],
+      "bank_payers": [
+        "REDSTONE OPERATING HLDGS"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Redstone Operating Holdings LLC to the d/b/a Redstone Parking Systems. Billing and bank use the holdings name.",
+      "id": "K16",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "17_Calder_Ridge_Security",
+      "crm_accounts": [
+        "Calder Ridge Security"
+      ],
+      "billing_customer_ids": [
+        "CUS-4718"
+      ],
+      "bank_payers": [
+        "CALDER RIDGE SECURITY IN"
+      ],
+      "confidence": 0.97,
+      "reason": "Calder Ridge Security Inc matches across all systems.",
+      "id": "K17",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "18_Kesterline_Logistics",
+      "crm_accounts": [
+        "Kesterline Logistics"
+      ],
+      "billing_customer_ids": [
+        "CUS-5140"
+      ],
+      "bank_payers": [
+        "KESTERLINE HLDGS INC"
+      ],
+      "confidence": 0.92,
+      "reason": "Kesterline Logistics Inc matches across contract, CRM and billing. The bank payer is its billing parent, Kesterline Holdings Inc.",
+      "id": "K18",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "19_Tidewell_Marinas",
+      "crm_accounts": [
+        "Tidewell Marinas"
+      ],
+      "billing_customer_ids": [
+        "CUS-7580"
+      ],
+      "bank_payers": [
+        "TIDEWELL ENTERPRISES HLD"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Tidewell Enterprises Holdings LLC to the d/b/a Tidewell Marinas. Billing and bank use the holdings name.",
+      "id": "K19",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "20_Marlow_Event_Staffing",
+      "crm_accounts": [
+        "Marlow Event Staffing"
+      ],
+      "billing_customer_ids": [
+        "CUS-8989"
+      ],
+      "bank_payers": [
+        "MARLOW OPERATING HLDGS L"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Marlow Operating Holdings LLC to the d/b/a Marlow Event Staffing. Billing and bank use the holdings name.",
+      "id": "K20",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "21_Halloway_Transit_Services",
+      "crm_accounts": [
+        "Halloway Transit Services"
+      ],
+      "billing_customer_ids": [
+        "CUS-1711"
+      ],
+      "bank_payers": [
+        "HALLOWAY OPERATING HLDGS"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Halloway Operating Holdings LLC to the d/b/a Halloway Transit Services. Billing and bank use the holdings name.",
+      "id": "K21",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "22_Rookwood_Distribution",
+      "crm_accounts": [
+        "Rookwood Distribution"
+      ],
+      "billing_customer_ids": [
+        "CUS-4963"
+      ],
+      "bank_payers": [
+        "ROOKWOOD DISTRIBUTION CO"
+      ],
+      "confidence": 0.97,
+      "reason": "Rookwood Distribution Corp matches across all systems.",
+      "id": "K22",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "23_Ashgrove_Senior_Living",
+      "crm_accounts": [
+        "Ashgrove Senior Living"
+      ],
+      "billing_customer_ids": [
+        "CUS-2092"
+      ],
+      "bank_payers": [
+        "ASHGROVE SENIOR LIVING C"
+      ],
+      "confidence": 0.97,
+      "reason": "Ashgrove Senior Living Co matches across all systems.",
+      "id": "K23",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "24_Mirefield_Staffing",
+      "crm_accounts": [
+        "Mirefield Staffing"
+      ],
+      "billing_customer_ids": [
+        "CUS-1036"
+      ],
+      "bank_payers": [
+        "MIREFIELD PARTNERS HLDGS"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Mirefield Partners Holdings LLC to the d/b/a Mirefield Staffing. Billing and bank use the holdings name.",
+      "id": "K24",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "25_Northvale_Dental_Partners",
+      "crm_accounts": [
+        "Northvale Dental Partners"
+      ],
+      "billing_customer_ids": [
+        "CUS-2501"
+      ],
+      "bank_payers": [
+        "NORTHVALE DENTAL PARTNER"
+      ],
+      "confidence": 0.85,
+      "reason": "The name matches across all systems and is distinct from Northvale Dental Group. However, the contract says Inc. while billing says LLC.",
+      "id": "K25",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "26_Fenwick_Facility_Services",
+      "crm_accounts": [
+        "Fenwick Facility Services"
+      ],
+      "billing_customer_ids": [
+        "CUS-8241"
+      ],
+      "bank_payers": [
+        "FENWICK FACILITY SVCS CO"
+      ],
+      "confidence": 0.95,
+      "reason": "Fenwick Facility Services Corp matches across all systems; the bank text abbreviates 'Services' as 'SVCS'.",
+      "id": "K26",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "27_Dunmore_Urgent_Care",
+      "crm_accounts": [
+        "Dunmore Urgent Care"
+      ],
+      "billing_customer_ids": [
+        "CUS-8013"
+      ],
+      "bank_payers": [
+        "DUNMORE URGENT CARE INC"
+      ],
+      "confidence": 0.97,
+      "reason": "Exact name match across all systems.",
+      "id": "K27",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "28_Stonecrest_Veterinary_Group",
+      "crm_accounts": [
+        "Stonecrest Veterinary"
+      ],
+      "billing_customer_ids": [
+        "CUS-1980"
+      ],
+      "bank_payers": [
+        "STONECREST ENTERPRISES H"
+      ],
+      "confidence": 0.93,
+      "reason": "The contract links Stonecrest Enterprises Holdings LLC to the d/b/a Stonecrest Veterinary Group. The CRM name is shortened; billing and bank use the holdings name.",
+      "id": "K28",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "29_Brightmere_Hotels",
+      "crm_accounts": [
+        "Brightmere Hotels"
+      ],
+      "billing_customer_ids": [
+        "CUS-4638"
+      ],
+      "bank_payers": [
+        "BRIGHTMERE ENTERPRISES H"
+      ],
+      "confidence": 0.94,
+      "reason": "The contract links Brightmere Enterprises Holdings LLC to the d/b/a Brightmere Hotels. Billing and bank use the holdings name.",
+      "id": "K29",
+      "needs_review": false
+    },
+    {
+      "contract_folder": "30_Banfield_Cleaning",
+      "crm_accounts": [
+        "Banfield Cleaning"
+      ],
+      "billing_customer_ids": [
+        "CUS-1139"
+      ],
+      "bank_payers": [
+        "BANFIELD CLEANING INC"
+      ],
+      "confidence": 0.97,
+      "reason": "Exact name match across all systems.",
+      "id": "K30",
+      "needs_review": false
+    },
+    {
+      "contract_folder": null,
+      "crm_accounts": [
+        "Glenmoor Car Wash Co."
+      ],
+      "billing_customer_ids": [
+        "CUS-7389"
+      ],
+      "bank_payers": [
+        "GLENMOOR CAR WASH CO INC"
+      ],
+      "confidence": 0.93,
+      "reason": "The CRM, billing and bank names match. There is no contract folder for Glenmoor.",
+      "id": "K31",
+      "needs_review": false
+    }
+  ],
+  "match_problems": [],
+  "billing_customers": [
+    {
+      "customer_id": "CUS-5454",
+      "customer_name": "AINSLEY PROPERTY MANAGEMENT CO",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-2092",
+      "customer_name": "ASHGROVE SENIOR LIVING CO",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-1139",
+      "customer_name": "Banfield Cleaning Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-4638",
+      "customer_name": "Brightmere Enterprises Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-4718",
+      "customer_name": "Calder Ridge Security Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-7554",
+      "customer_name": "Copperline Partners Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-8013",
+      "customer_name": "Dunmore Urgent Care Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-7560",
+      "customer_name": "Ellery Fitness Clubs LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-8241",
+      "customer_name": "FENWICK FACILITY SERVICES CORP",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-7389",
+      "customer_name": "Glenmoor Car Wash Co. Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-8296",
+      "customer_name": "Granthorpe Warehousing LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-1711",
+      "customer_name": "Halloway Operating Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-8404",
+      "customer_name": "Harbin and Coyle Manufacturing Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-1748",
+      "customer_name": "Ivywood Assisted Living Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-8555",
+      "customer_name": "Juniper Enterprises Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-5140",
+      "customer_name": "Kesterline Logistics Inc",
+      "parent": "Kesterline Holdings Inc."
+    },
+    {
+      "customer_id": "CUS-6225",
+      "customer_name": "Larkspur Home Health Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-8989",
+      "customer_name": "Marlow Operating Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-1036",
+      "customer_name": "Mirefield Partners Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-9903",
+      "customer_name": "Northvale Dental Group Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-2501",
+      "customer_name": "Northvale Dental Partners LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-4645",
+      "customer_name": "Orchard Partners Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-7704",
+      "customer_name": "Pellham Freight Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-1294",
+      "customer_name": "Penrose Pharmacy Group Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-3902",
+      "customer_name": "Quillfield Enterprises Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-4963",
+      "customer_name": "ROOKWOOD DISTRIBUTION CORP",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-8952",
+      "customer_name": "Redstone Operating Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-1235",
+      "customer_name": "Silverbirch Schools Network Inc",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-1980",
+      "customer_name": "Stonecrest Enterprises Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-7580",
+      "customer_name": "Tidewell Enterprises Holdings LLC",
+      "parent": ""
+    },
+    {
+      "customer_id": "CUS-1707",
+      "customer_name": "WESTBROOK PHYSICAL THERAPY GROUP INC",
+      "parent": ""
+    }
+  ],
+  "coverage": {
+    "documents": 66,
+    "folders": 30,
+    "customers": 31,
+    "invoice_lines": 201,
+    "deposits": 194,
+    "crm_opportunities": 44
+  },
+  "tokens": {
+    "in": 130107,
+    "out": 42201
+  },
+  "reads": {
+    "01_Ainsley_Property_Management": {
+      "folder": "01_Ainsley_Property_Management",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-686.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-686.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Ainsley Property Management Co."
+      ],
+      "auto_renews": false,
+      "auto_renew_quote": "Order Forms do not renew automatically. Any renewal requires a new Order Form signed by both parties.",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2023-686.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2023-09-01",
+          "end": "2025-08-31",
+          "quantity": {
+            "value": 350.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 350 Users $26.50 per User per month",
+            "file": "Order_Form_OF-2023-686.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 26.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 350 Users $26.50 per User per month",
+            "file": "Order_Form_OF-2023-686.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-686.pdf",
+          "why": "The order form signed by both parties sets the product, quantity, price and 24-month term under the Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The subscription term ended August 31, 2025; the MSA states Order Forms do not renew automatically and no signed renewal Order Form is in the folder, so no line is scheduled after that date.",
+        "Sam Keller is listed as VP Operations on the MSA signature page but as CFO on Order Form OF-2023-686; the title discrepancy does not affect billing terms.",
+        "No implementation services or other one-time fees appear in the folder."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4154,
+        "out": 973,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "02_Westbrook_Physical_Therapy": {
+      "folder": "02_Westbrook_Physical_Therapy",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-610.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-610.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Westbrook Physical Therapy Group, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Payment Terms Net 45 days",
+        "file": "Order_Form_OF-2024-610.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2024-12-01",
+          "end": "2025-11-30",
+          "quantity": {
+            "value": 280.0,
+            "quote": "Corvane Scheduler, Professional Edition 280 Users $12.00 per User per month",
+            "file": "Order_Form_OF-2024-610.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 12.0,
+            "quote": "$12.00 per User per month in Months 1 through 12",
+            "file": "Order_Form_OF-2024-610.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-610.pdf",
+          "why": "The signed Order Form sets quantity and the Months 1-12 ramp price, and controls over the Master Subscription Agreement under its order of precedence."
+        },
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "ramp_step",
+          "start": "2025-12-01",
+          "end": "2026-11-30",
+          "quantity": {
+            "value": 280.0,
+            "quote": "Corvane Scheduler, Professional Edition 280 Users $12.00 per User per month",
+            "file": "Order_Form_OF-2024-610.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 13.5,
+            "quote": "$13.50 per User per month in Months 13 through 24",
+            "file": "Order_Form_OF-2024-610.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-610.pdf",
+          "why": "The signed Order Form's pricing schedule sets the Months 13-24 ramp price for the same quantity."
+        },
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "ramp_step",
+          "start": "2026-12-01",
+          "end": "2027-11-30",
+          "quantity": {
+            "value": 280.0,
+            "quote": "Corvane Scheduler, Professional Edition 280 Users $12.00 per User per month",
+            "file": "Order_Form_OF-2024-610.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 15.0,
+            "quote": "$15.00 per User per month in Months 25 through 36",
+            "file": "Order_Form_OF-2024-610.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-610.pdf",
+          "why": "The signed Order Form's pricing schedule sets the Months 25-36 ramp price for the same quantity."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "Payment terms are Net 45 per the Order Form, which overrides the Master Subscription Agreement's default 30 days because the Agreement applies 30 days only unless an Order Form states otherwise.",
+        "The subscription term ends November 30, 2027 (after 2025-12-31), so no renewal line is added; the Agreement would auto-renew it for 12 months with a 5% increase absent 60 days' non-renewal notice.",
+        "Chris Moreno signed the Master Subscription Agreement as COO but the Order Form as VP Operations; the title discrepancy does not affect billing but may warrant confirmation.",
+        "No implementation or other one-time fees appear in the signed documents.",
+        "The Order Form states fees are invoiced quarterly in advance."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4343,
+        "out": 2081,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "03_Penrose_Pharmacy_Group": {
+      "folder": "03_Penrose_Pharmacy_Group",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2025-142.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2025-142.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Penrose Pharmacy Group, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Net 45 days",
+        "file": "Order_Form_OF-2025-142.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2025-03-01",
+          "end": "2028-02-29",
+          "quantity": {
+            "value": 210.0,
+            "quote": "210 Users",
+            "file": "Order_Form_OF-2025-142.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 22.0,
+            "quote": "$22.00 per User per month",
+            "file": "Order_Form_OF-2025-142.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2025-142.pdf",
+          "why": "The signed Order Form OF-2025-142 sets the quantity and price for this subscription under the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The Order Form's Net 45 payment terms override the Master Subscription Agreement's default 30-day terms, which apply only unless an Order Form states otherwise.",
+        "The 36-month term ends 2028-02-29, which is after 2025-12-31, so no renewal line is added even though the agreement auto-renews with a 4% increase.",
+        "No implementation or other one-time fees appear in the signed documents."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4224,
+        "out": 1179,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "04_Juniper_Lane_Childcare": {
+      "folder": "04_Juniper_Lane_Childcare",
+      "files": [
+        "Amendment_1_OF-2023-535_draft.pdf",
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-535.pdf"
+      ],
+      "signed": {
+        "Amendment_1_OF-2023-535_draft.pdf": false,
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-535.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Juniper Enterprises Holdings, LLC",
+        "Juniper Lane Childcare"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 3% over the fees in effect",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2023-535.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2023-08-01",
+          "end": "2026-07-31",
+          "quantity": {
+            "value": 490.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 490 Users $23.00 per User per month",
+            "file": "Order_Form_OF-2023-535.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 23.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 490 Users $23.00 per User per month",
+            "file": "Order_Form_OF-2023-535.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-535.pdf",
+          "why": "The signed Order Form OF-2023-535 sets quantity and price for the 36-month term, and the only amendment is an unsigned draft."
+        }
+      ],
+      "unsigned_lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "amendment",
+          "start": "2025-04-01",
+          "end": "2026-07-31",
+          "quantity": {
+            "value": 490.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 490 Users $23.00 per User per month",
+            "file": "Order_Form_OF-2023-535.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 21.0,
+            "quote": "1. Effective April 1, 2025, the price for Corvane Scheduler, Enterprise Edition is $21.00 per User per month.",
+            "file": "Amendment_1_OF-2023-535_draft.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Amendment_1_OF-2023-535_draft.pdf",
+          "why": "Draft Amendment No. 1 would reduce the price to $21.00 from April 1, 2025, but it has blank signature blocks and states it is not effective unless signed."
+        }
+      ],
+      "one_time_fees": [],
+      "notes": [
+        "Amendment No. 1 (price reduction to $21.00 effective April 1, 2025) is an unsigned draft, so billing remains at $23.00 per user per month; confirm whether it was ever executed.",
+        "The order form term ends July 31, 2026, after 2025-12-31, so no renewal line was added; the MSA would auto-renew it for 12 months with a 3% increase unless non-renewal notice is given at least 60 days before term end.",
+        "Order Form OF-2023-535 is dated July 10, 2023, two days before the MSA Effective Date of July 12, 2023, although it states it is governed by the MSA.",
+        "Nadia Haddad signed the MSA as COO but the Order Form as CFO; the signatory title is inconsistent."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4685,
+        "out": 1744,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "05_Ellery_Fitness_Clubs": {
+      "folder": "05_Ellery_Fitness_Clubs",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-467.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-467.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Ellery Fitness Clubs, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Net 30 days",
+        "file": "Order_Form_OF-2024-467.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2024-11-01",
+          "end": "2025-10-31",
+          "quantity": {
+            "value": 500.0,
+            "quote": "500 Users",
+            "file": "Order_Form_OF-2024-467.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 13.0,
+            "quote": "500 Users $13.00 per User per month",
+            "file": "Order_Form_OF-2024-467.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-467.pdf",
+          "why": "The signed Order Form sets quantity and the Months 1-12 price from the November 1, 2024 Subscription Start Date."
+        },
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "ramp_step",
+          "start": "2025-11-01",
+          "end": "2026-10-31",
+          "quantity": {
+            "value": 500.0,
+            "quote": "500 Users",
+            "file": "Order_Form_OF-2024-467.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 14.5,
+            "quote": "$14.50 per User per month in Months 13 through 24",
+            "file": "Order_Form_OF-2024-467.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-467.pdf",
+          "why": "The signed Order Form's pricing schedule sets the Months 13-24 ramp price."
+        },
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "ramp_step",
+          "start": "2026-11-01",
+          "end": "2027-10-31",
+          "quantity": {
+            "value": 500.0,
+            "quote": "500 Users",
+            "file": "Order_Form_OF-2024-467.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 15.5,
+            "quote": "and $15.50 per User per",
+            "file": "Order_Form_OF-2024-467.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-467.pdf",
+          "why": "The signed Order Form's pricing schedule sets the Months 25-36 ramp price through the October 31, 2027 term end."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The subscription term ends October 31, 2027, after 2025-12-31, so no renewal line was added even though the MSA auto-renews each Order Form with a 5% increase.",
+        "Tom Okafor signs as CFO on the Master Subscription Agreement but as VP Operations on Order Form OF-2024-467; the signer title is inconsistent.",
+        "No implementation or other one-time fees appear in the signed documents."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4335,
+        "out": 1926,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "06_Pellham_Freight": {
+      "folder": "06_Pellham_Freight",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-616.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-616.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Pellham Freight, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 3% over the fees in effect",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2023-616.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2023-09-01",
+          "end": "2025-08-31",
+          "quantity": {
+            "value": 80.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 80 Users $20.50 per User per month",
+            "file": "Order_Form_OF-2023-616.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 20.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 80 Users $20.50 per User per month",
+            "file": "Order_Form_OF-2023-616.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-616.pdf",
+          "why": "The signed Order Form OF-2023-616 sets the quantity, price and 24-month term starting September 1, 2023 under the signed Master Subscription Agreement."
+        },
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "renewal_auto",
+          "start": "2025-09-01",
+          "end": "2026-08-31",
+          "quantity": {
+            "value": 80.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 80 Users $20.50 per User per month",
+            "file": "Order_Form_OF-2023-616.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 20.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 80 Users $20.50 per User per month",
+            "file": "Order_Form_OF-2023-616.pdf",
+            "page": 1
+          },
+          "increase_pct": {
+            "value": 3.0,
+            "quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 3% over the fees in effect",
+            "file": "Master_Subscription_Agreement.pdf",
+            "page": 1
+          },
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Master_Subscription_Agreement.pdf",
+          "why": "The order form term ends August 31, 2025 with no signed renewal order form in the folder, so Section 3 of the signed Master Subscription Agreement renews it automatically for 12 months at a 3% increase."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The renewal_auto line assumes no notice of non-renewal was given at least 60 days before August 31, 2025; no such notice is in the folder.",
+        "Elena Ruiz signed the Master Subscription Agreement as COO but the Order Form as CFO; this title discrepancy does not affect billing terms.",
+        "No implementation or other one-time fees appear in any signed document."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4208,
+        "out": 1603,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "07_Quillfield_Grocers": {
+      "folder": "07_Quillfield_Grocers",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-544.pdf",
+        "Order_Form_OF-2025-861_AddOn.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-544.pdf": true,
+        "Order_Form_OF-2025-861_AddOn.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Quillfield Enterprises Holdings, LLC",
+        "Quillfield Grocers"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Net 45 days",
+        "file": "Order_Form_OF-2024-544.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-11-01",
+          "end": "2027-10-31",
+          "quantity": {
+            "value": 360.0,
+            "quote": "360 Users",
+            "file": "Order_Form_OF-2024-544.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 27.5,
+            "quote": "$27.50 per User per month",
+            "file": "Order_Form_OF-2024-544.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-544.pdf",
+          "why": "Signed Order Form OF-2024-544 sets the Enterprise Edition quantity and price for the 36-month term under the signed MSA."
+        },
+        {
+          "item": "CVN-ANL",
+          "kind": "add_on",
+          "start": "2025-05-01",
+          "end": "2027-10-31",
+          "quantity": {
+            "value": 140.0,
+            "quote": "140 Users",
+            "file": "Order_Form_OF-2025-861_AddOn.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 3.0,
+            "quote": "$3.00 per User per month",
+            "file": "Order_Form_OF-2025-861_AddOn.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2025-861_AddOn.pdf",
+          "why": "Signed add-on Order Form OF-2025-861 adds Analytics co-terminous with OF-2024-544."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The MSA default payment term is 30 days, but Order Form OF-2024-544 states Net 45 days and controls under the MSA order of precedence for that Order Form.",
+        "Add-on Order Form OF-2025-861 states no payment terms, so it is unclear whether the MSA 30-day default or the Net 45 days of the subscription it is invoiced with applies.",
+        "Both subscription terms end October 31, 2027, after 2025-12-31, so no renewal lines were added; the 3% automatic renewal increase in the MSA would apply at that later renewal unless non-renewal notice is given."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4657,
+        "out": 1506,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "08_Harbin_and_Coyle_Manufacturing": {
+      "folder": "08_Harbin_and_Coyle_Manufacturing",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-903.pdf",
+        "Order_Form_OF-2025-130_AddOn.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-903.pdf": true,
+        "Order_Form_OF-2025-130_AddOn.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Harbin & Coyle Manufacturing, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2024-903.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-11-01",
+          "end": "2027-10-31",
+          "quantity": {
+            "value": 370.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 370 Users $19.50 per User per month",
+            "file": "Order_Form_OF-2024-903.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 19.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 370 Users $19.50 per User per month",
+            "file": "Order_Form_OF-2024-903.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-903.pdf",
+          "why": "The signed initial Order Form sets the Enterprise Edition quantity and price for the 36-month term under the signed Master Subscription Agreement."
+        },
+        {
+          "item": "CVN-ANL",
+          "kind": "add_on",
+          "start": "2025-09-01",
+          "end": "2027-10-31",
+          "quantity": {
+            "value": 190.0,
+            "quote": "Corvane Analytics add-on 190 Users $4.00 per User per month",
+            "file": "Order_Form_OF-2025-130_AddOn.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 4.0,
+            "quote": "Corvane Analytics add-on 190 Users $4.00 per User per month",
+            "file": "Order_Form_OF-2025-130_AddOn.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2025-130_AddOn.pdf",
+          "why": "The signed add-on Order Form adds Analytics co-terminous with OF-2024-903 and sets its quantity and price."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "Both subscription terms end October 31, 2027, after 2025-12-31, so no renewal lines are added even though the Master Subscription Agreement renews automatically with a 5% increase.",
+        "The add-on Order Form OF-2025-130 states no payment terms, so the Master Subscription Agreement default of 30 days is assumed to apply to it.",
+        "Nadia Haddad signs the Master Subscription Agreement as COO but signs both Order Forms as CFO; the title discrepancy should be confirmed but does not affect billing.",
+        "The add-on Order Form does not expressly state it is governed by the Master Subscription Agreement, though it references Order Form OF-2024-903 which is."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4599,
+        "out": 1663,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "09_Orchard_Bay_Clinics": {
+      "folder": "09_Orchard_Bay_Clinics",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-736.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-736.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Orchard Partners Holdings, LLC",
+        "Orchard Bay Clinics"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Net 30 days",
+        "file": "Order_Form_OF-2023-736.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2023-03-01",
+          "end": "2025-02-28",
+          "quantity": {
+            "value": 270.0,
+            "quote": "270 Users",
+            "file": "Order_Form_OF-2023-736.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 27.5,
+            "quote": "$27.50 per User per month",
+            "file": "Order_Form_OF-2023-736.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-736.pdf",
+          "why": "The signed Order Form sets the quantity and price for the initial 24-month term under the Master Subscription Agreement."
+        },
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "renewal_auto",
+          "start": "2025-03-01",
+          "end": "2026-02-28",
+          "quantity": {
+            "value": 270.0,
+            "quote": "270 Users",
+            "file": "Order_Form_OF-2023-736.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 27.5,
+            "quote": "$27.50 per User per month",
+            "file": "Order_Form_OF-2023-736.pdf",
+            "page": 1
+          },
+          "increase_pct": {
+            "value": 4.0,
+            "quote": "Fees for each renewal term increase by 4% over the fees in effect",
+            "file": "Master_Subscription_Agreement.pdf",
+            "page": 1
+          },
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Master_Subscription_Agreement.pdf",
+          "why": "No signed renewal order form exists, so the signed Master Subscription Agreement's automatic 12-month renewal with a 4% increase governs the term after February 28, 2025."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "No notice of non-renewal appears in the folder; the automatic renewal assumes none was given at least 60 days before February 28, 2025.",
+        "The renewal term ending 2026-02-28 falls after 2025-12-31, so no further renewal line was added.",
+        "No implementation fee, discount, or add-on products appear in any document in the folder.",
+        "Nadia Haddad signs as COO on the Master Subscription Agreement but as VP Operations on Order Form OF-2023-736; the title discrepancy does not affect billing terms.",
+        "Subscription fees are invoiced quarterly in advance per the Order Form."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4291,
+        "out": 1683,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "10_Northvale_Dental_Group": {
+      "folder": "10_Northvale_Dental_Group",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-369.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-369.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Northvale Dental Group, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2023-369.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2023-07-01",
+          "end": "2026-06-30",
+          "quantity": {
+            "value": 510.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 510 Users $19.00 per User per month",
+            "file": "Order_Form_OF-2023-369.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 19.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 510 Users $19.00 per User per month",
+            "file": "Order_Form_OF-2023-369.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-369.pdf",
+          "why": "The signed Order Form OF-2023-369 sets the quantity, price and 36-month term under the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The initial term ends June 30, 2026, which is after 2025-12-31, so no renewal line was added even though the Master Subscription Agreement renews automatically with a 3% increase.",
+        "Subscription fees are invoiced annually in advance per the Order Form.",
+        "No implementation or other one-time fees appear in the folder."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4214,
+        "out": 1180,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "11_Silverbirch_Schools_Network": {
+      "folder": "11_Silverbirch_Schools_Network",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-329.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-329.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Silverbirch Schools Network, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 4% over the fees in effect",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2024-329.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-09-01",
+          "end": "2027-08-31",
+          "quantity": {
+            "value": 400.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 400 Users $27.50 per User per month",
+            "file": "Order_Form_OF-2024-329.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 27.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 400 Users $27.50 per User per month",
+            "file": "Order_Form_OF-2024-329.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-329.pdf",
+          "why": "The Order Form is signed by both parties and sets the quantity and price, and it controls over the Master Subscription Agreement under the order of precedence clause."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The 36-month term ends on 2027-08-31, which is after 2025-12-31, so no renewal line was added; the 4% automatic renewal increase in the Master Subscription Agreement would apply from 2027-09-01 unless notice of non-renewal is given.",
+        "Julia Brandt signed the Master Subscription Agreement as COO but signed the Order Form as CFO; this does not affect billing but should be confirmed."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4223,
+        "out": 1133,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "12_Granthorpe_Warehousing": {
+      "folder": "12_Granthorpe_Warehousing",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-739.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-739.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Granthorpe Warehousing, LLC"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews\nautomatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2024-739.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2024-09-01",
+          "end": "2027-08-31",
+          "quantity": {
+            "value": 430.0,
+            "quote": "Corvane Scheduler, Professional Edition 430 Users $16.50 per User per month",
+            "file": "Order_Form_OF-2024-739.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 16.5,
+            "quote": "Corvane Scheduler, Professional Edition 430 Users $16.50 per User per month",
+            "file": "Order_Form_OF-2024-739.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-739.pdf",
+          "why": "The order form, signed by both parties, sets the quantity and price under the Master Subscription Agreement, and no amendment changes them."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The 36-month term ends August 31, 2027, after 2025-12-31, so no renewal line is added even though the agreement renews automatically with a 5% increase.",
+        "Order Form OF-2024-739 is dated August 12, 2024, five days before the Master Subscription Agreement's stated Effective Date of August 17, 2024, yet says it is governed by that agreement.",
+        "Chris Moreno signs the Master Subscription Agreement as COO but signs the order form as VP Operations.",
+        "Different Corvane signers each use the title VP Finance: Jordan Ortega on the Master Subscription Agreement and Leah Matsuda on the order form.",
+        "The order form says additional users are billed at the then-current per-user price, but there is no signed amendment adding users."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4218,
+        "out": 1109,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "13_Larkspur_Home_Health": {
+      "folder": "13_Larkspur_Home_Health",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-136.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-136.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Larkspur Home Health, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 4% over the fees in effect",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2024-136.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-07-01",
+          "end": "2027-06-30",
+          "quantity": {
+            "value": 270.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 270 Users $24.00 per User per month",
+            "file": "Order_Form_OF-2024-136.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 24.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 270 Users $24.00 per User per month",
+            "file": "Order_Form_OF-2024-136.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-136.pdf",
+          "why": "The signed Order Form OF-2024-136 sets the quantity and price for the 36-month term under the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The initial term ends June 30, 2027, which is after 2025-12-31, so no renewal line was added even though the Master Subscription Agreement renews automatically with a 4% increase.",
+        "No implementation fee or discount is stated in any signed document."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4214,
+        "out": 1125,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "14_Ivywood_Assisted_Living": {
+      "folder": "14_Ivywood_Assisted_Living",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-587.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-587.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Ivywood Assisted Living, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 3% over the fees in effect",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2023-587.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2023-07-01",
+          "end": "2026-06-30",
+          "quantity": {
+            "value": 190.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 190 Users $23.50 per User per month",
+            "file": "Order_Form_OF-2023-587.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 23.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 190 Users $23.50 per User per month",
+            "file": "Order_Form_OF-2023-587.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-587.pdf",
+          "why": "The signed Order Form OF-2023-587 sets quantity and price for the 36-month term under the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The initial term ends June 30, 2026 (after 2025-12-31), so no renewal line was added; on renewal the MSA's 3% automatic increase would apply absent a signed renewal order form.",
+        "Nadia Haddad signs as CFO on the Master Subscription Agreement but as COO on Order Form OF-2023-587; the title discrepancy does not affect billing terms.",
+        "No implementation or other one-time fees appear in the folder."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4228,
+        "out": 1179,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "15_Copperline_Restaurants": {
+      "folder": "15_Copperline_Restaurants",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-953.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-953.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Copperline Partners Holdings, LLC",
+        "Copperline Restaurants"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Net 45 days",
+        "file": "Order_Form_OF-2024-953.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-02-01",
+          "end": "2025-01-31",
+          "quantity": {
+            "value": 440.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 440 Users $20.00 per User per month",
+            "file": "Order_Form_OF-2024-953.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 20.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 440 Users $20.00 per User per month",
+            "file": "Order_Form_OF-2024-953.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-953.pdf",
+          "why": "The signed Order Form sets quantity and Months 1-12 pricing under the Master Subscription Agreement."
+        },
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "ramp_step",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "quantity": {
+            "value": 440.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 440 Users $20.00 per User per month",
+            "file": "Order_Form_OF-2024-953.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 22.0,
+            "quote": "$22.00 per User per month in Months 13 through 24",
+            "file": "Order_Form_OF-2024-953.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-953.pdf",
+          "why": "The signed Order Form's pricing schedule sets the Months 13-24 ramp price."
+        },
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "ramp_step",
+          "start": "2026-02-01",
+          "end": "2027-01-31",
+          "quantity": {
+            "value": 440.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 440 Users $20.00 per User per month",
+            "file": "Order_Form_OF-2024-953.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 23.0,
+            "quote": "$23.00 per User per month in Months 25 through 36",
+            "file": "Order_Form_OF-2024-953.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-953.pdf",
+          "why": "The signed Order Form's pricing schedule sets the Months 25-36 ramp price."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "Order Form payment terms of Net 45 days override the Agreement's default 30 days because the Agreement applies 30 days only unless an Order Form states otherwise.",
+        "The subscription term ends January 31, 2027, after 2025-12-31, so no renewal line was added even though the Agreement auto-renews with a 5% increase.",
+        "Order Form OF-2024-953 is dated January 8, 2024, two days before the Agreement's January 10, 2024 Effective Date, although it states it is governed by that Agreement.",
+        "Priya Raman signed the Agreement as COO but the Order Form as VP Operations; the title discrepancy should be confirmed."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4380,
+        "out": 2269,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "16_Redstone_Parking_Systems": {
+      "folder": "16_Redstone_Parking_Systems",
+      "files": [
+        "Amendment_1_OF-2023-918.pdf",
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-918.pdf"
+      ],
+      "signed": {
+        "Amendment_1_OF-2023-918.pdf": true,
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-918.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Redstone Operating Holdings, LLC",
+        "Redstone Parking Systems"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 5% over the fees in effect",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Payment Terms Net 45 days",
+        "file": "Order_Form_OF-2023-918.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2023-08-01",
+          "end": "2026-07-31",
+          "quantity": {
+            "value": 370.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 370 Users $23.50 per User per month",
+            "file": "Order_Form_OF-2023-918.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 23.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 370 Users $23.50 per User per month",
+            "file": "Order_Form_OF-2023-918.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": {
+            "value": 15.0,
+            "quote": "Customer receives a 15% discount on Subscription Fees for service periods ending on",
+            "file": "Order_Form_OF-2023-918.pdf",
+            "page": 1
+          },
+          "discount_end": "2025-12-31",
+          "discount_end_quote": "on or before December 31, 2025",
+          "discount_end_file": "Amendment_1_OF-2023-918.pdf",
+          "discount_end_page": 1,
+          "governing_file": "Order_Form_OF-2023-918.pdf",
+          "why": "The signed Order Form sets quantity and price under the MSA, and signed Amendment No. 1 extends only the promotional discount end date."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "Order Form OF-2023-918 states Net 45 payment terms, which override the MSA default of 30 days per the MSA order of precedence clause.",
+        "The subscription term ends July 31, 2026, after 2025-12-31, so no renewal line is added even though the MSA provides automatic 12-month renewals with a 5% increase.",
+        "No implementation or other one-time fees appear in the signed documents."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4673,
+        "out": 1389,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "17_Calder_Ridge_Security": {
+      "folder": "17_Calder_Ridge_Security",
+      "files": [
+        "Amendment_1_OF-2024-752.pdf",
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-752.pdf"
+      ],
+      "signed": {
+        "Amendment_1_OF-2024-752.pdf": true,
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-752.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Calder Ridge Security, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Net 45 days",
+        "file": "Order_Form_OF-2024-752.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2024-11-01",
+          "end": "2025-09-30",
+          "quantity": {
+            "value": 90.0,
+            "quote": "Corvane Scheduler, Professional Edition 90 Users",
+            "file": "Order_Form_OF-2024-752.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 18.5,
+            "quote": "$18.50 per User per month",
+            "file": "Order_Form_OF-2024-752.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-752.pdf",
+          "why": "The signed order form sets the initial quantity and price, which apply until Amendment No. 1 takes effect on October 1, 2025."
+        },
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "amendment",
+          "start": "2025-10-01",
+          "end": "2027-10-31",
+          "quantity": {
+            "value": 210.0,
+            "quote": "210 Users at the then-current per-User price",
+            "file": "Amendment_1_OF-2024-752.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 18.5,
+            "quote": "$18.50 per User per month",
+            "file": "Order_Form_OF-2024-752.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Amendment_1_OF-2024-752.pdf",
+          "why": "The signed Amendment No. 1 increases the quantity to 210 Users effective October 1, 2025 at the then-current per-User price, through the order form's term end of October 31, 2027."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "Amendment No. 1 prices the added users at the 'then-current per-User price' without stating a number; $18.50 from the order form is used because no price change within the 36-month term is documented.",
+        "The order form's Net 45 payment terms override the MSA's default 30-day payment terms per the MSA's 'Unless an Order Form states otherwise' language and order of precedence.",
+        "The subscription term ends October 31, 2027 (after 2025-12-31), so no renewal line is added even though the MSA provides automatic 12-month renewals with a 5% increase.",
+        "No implementation or other one-time fees appear in any signed document."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4550,
+        "out": 1574,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "18_Kesterline_Logistics": {
+      "folder": "18_Kesterline_Logistics",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-753.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-753.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Kesterline Logistics, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Net 45 days",
+        "file": "Order_Form_OF-2024-753.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-02-01",
+          "end": "2027-01-31",
+          "quantity": {
+            "value": 350.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 350 Users $28.50 per User per month",
+            "file": "Order_Form_OF-2024-753.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 28.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 350 Users $28.50 per User per month",
+            "file": "Order_Form_OF-2024-753.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-753.pdf",
+          "why": "The order form, signed by both parties, sets the quantity and price for the 36-month term from February 1, 2024 to January 31, 2027 under the Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The order form's Net 45 payment terms override the MSA default of 30 days, because the MSA applies 30 days only unless an Order Form states otherwise.",
+        "The subscription term ends January 31, 2027, which is after 2025-12-31, so no renewal line is added, though the MSA's 5% automatic renewal increase would apply to a later renewal.",
+        "Subscription fees are invoiced annually in advance per the order form.",
+        "No implementation or other one-time fees appear in the folder."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4209,
+        "out": 1129,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "19_Tidewell_Marinas": {
+      "folder": "19_Tidewell_Marinas",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-375.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-375.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Tidewell Enterprises Holdings, LLC",
+        "Tidewell Marinas"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Payment Terms Net 45 days",
+        "file": "Order_Form_OF-2023-375.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2023-07-01",
+          "end": "2026-06-30",
+          "quantity": {
+            "value": 420.0,
+            "quote": "Corvane Scheduler, Professional Edition 420 Users $16.00 per User per month",
+            "file": "Order_Form_OF-2023-375.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 16.0,
+            "quote": "Corvane Scheduler, Professional Edition 420 Users $16.00 per User per month",
+            "file": "Order_Form_OF-2023-375.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-375.pdf",
+          "why": "The signed Order Form OF-2023-375 sets the quantity, price and 36-month term under the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The Master Subscription Agreement sets payment due within 30 days unless an Order Form states otherwise, and Order Form OF-2023-375 states Net 45 days, so Net 45 governs.",
+        "The subscription term ends June 30, 2026 (after 2025-12-31), so no renewal line was added; the next renewal would be subject to the MSA's automatic 12-month renewal with a 4% increase unless non-renewal notice is given 60 days before term end.",
+        "No implementation or other one-time fees appear in the signed documents."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4287,
+        "out": 1310,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "20_Marlow_Event_Staffing": {
+      "folder": "20_Marlow_Event_Staffing",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-841.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-841.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Marlow Operating Holdings, LLC",
+        "Marlow Event Staffing"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Payment Terms Net 45 days",
+        "file": "Order_Form_OF-2023-841.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2023-07-01",
+          "end": "2026-06-30",
+          "quantity": {
+            "value": 220.0,
+            "quote": "Corvane Scheduler, Professional Edition 220 Users $16.50 per User per month",
+            "file": "Order_Form_OF-2023-841.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 16.5,
+            "quote": "Corvane Scheduler, Professional Edition 220 Users $16.50 per User per month",
+            "file": "Order_Form_OF-2023-841.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-841.pdf",
+          "why": "The signed Order Form OF-2023-841 sets quantity and price for the 36-month term ending June 30, 2026, governed by the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The Order Form's Net 45 payment terms override the Master Subscription Agreement's default of 30 days because the Agreement applies 30 days only unless an Order Form states otherwise and the Order Form controls on conflicts.",
+        "The subscription term ends June 30, 2026, after 2025-12-31, so no renewal line is added even though the Master Subscription Agreement provides automatic 12-month renewals with a 5% increase.",
+        "Dana Whitfield is titled COO on the Master Subscription Agreement but CFO on the Order Form; this does not affect billing but may warrant confirmation.",
+        "No implementation or other one-time fees appear in the signed documents."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4281,
+        "out": 1319,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "21_Halloway_Transit_Services": {
+      "folder": "21_Halloway_Transit_Services",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-376.pdf",
+        "Renewal_Order_Form_OF-2025-956.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-376.pdf": true,
+        "Renewal_Order_Form_OF-2025-956.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Halloway Operating Holdings, LLC",
+        "Halloway Transit Services"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Net 30 days",
+        "file": "Order_Form_OF-2023-376.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2023-07-01",
+          "end": "2025-06-30",
+          "quantity": {
+            "value": 130.0,
+            "quote": "Corvane Scheduler, Professional Edition 130 Users $13.00 per User per month",
+            "file": "Order_Form_OF-2023-376.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 13.0,
+            "quote": "Corvane Scheduler, Professional Edition 130 Users $13.00 per User per month",
+            "file": "Order_Form_OF-2023-376.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-376.pdf",
+          "why": "The signed initial Order Form sets the 24-month term quantity and price under the Master Subscription Agreement."
+        },
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "renewal_order_form",
+          "start": "2025-07-01",
+          "end": "2026-06-30",
+          "quantity": {
+            "value": 130.0,
+            "quote": "Corvane Scheduler, Professional Edition 130 Users $13.50 per User per month",
+            "file": "Renewal_Order_Form_OF-2025-956.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 13.5,
+            "quote": "Corvane Scheduler, Professional Edition 130 Users $13.50 per User per month",
+            "file": "Renewal_Order_Form_OF-2025-956.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Renewal_Order_Form_OF-2025-956.pdf",
+          "why": "The signed Renewal Order Form controls over the MSA's 5% auto-renewal increase per the MSA order of precedence (Section 4)."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The signed renewal price of $13.50 replaces the MSA's 5% renewal increase, which would have produced $13.65 per user per month.",
+        "Nadia Haddad signed Order Form OF-2023-376 as VP Operations but signed the MSA and Renewal Order Form as COO; this title inconsistency does not affect pricing.",
+        "The renewal term ends 2026-06-30, after 2025-12-31, so no further renewal line was added."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4695,
+        "out": 1530,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "22_Rookwood_Distribution": {
+      "folder": "22_Rookwood_Distribution",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2025-789.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2025-789.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Rookwood Distribution Corp."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2025-789.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2025-02-01",
+          "end": "2028-01-31",
+          "quantity": {
+            "value": 280.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 280 Users",
+            "file": "Order_Form_OF-2025-789.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 22.5,
+            "quote": "$22.50 per User per month",
+            "file": "Order_Form_OF-2025-789.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2025-789.pdf",
+          "why": "The signed Order Form OF-2025-789 sets the quantity and price, and it is governed by the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [
+        {
+          "item": "CVN-IMPL",
+          "amount": {
+            "value": 7500.0,
+            "quote": "The one-time Implementation Services fee of $7,500.00 is invoiced on the",
+            "file": "Order_Form_OF-2025-789.pdf",
+            "page": 1
+          },
+          "date": "2025-02-01"
+        }
+      ],
+      "notes": [
+        "The Order Form term ends January 31, 2028, which is after 2025-12-31, so no renewal line is added even though the Agreement auto-renews with a 3% increase.",
+        "Subscription fees are invoiced quarterly in advance per the Order Form; no discounts, ramps or amendments appear in the folder."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4281,
+        "out": 1297,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "23_Ashgrove_Senior_Living": {
+      "folder": "23_Ashgrove_Senior_Living",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-587.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-587.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Ashgrove Senior Living Co."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 5% over the fees in effect",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Payment Terms Net 45 days",
+        "file": "Order_Form_OF-2024-587.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-09-01",
+          "end": "2027-08-31",
+          "quantity": {
+            "value": 390.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 390 Users $27.50 per User per month",
+            "file": "Order_Form_OF-2024-587.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 27.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 390 Users $27.50 per User per month",
+            "file": "Order_Form_OF-2024-587.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-587.pdf",
+          "why": "The signed Order Form OF-2024-587 sets quantity and price for the 36-month term ending August 31, 2027, under the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The Order Form's Net 45 payment terms override the Master Subscription Agreement's default of 30 days, because the Agreement applies 30 days only unless an Order Form states otherwise.",
+        "The subscription term ends August 31, 2027, after 2025-12-31, so no renewal line is added; the Agreement's 5% automatic renewal increase would apply at that time.",
+        "Elena Ruiz signed the Master Subscription Agreement as COO but the Order Form as VP Operations; the title is inconsistent between the two documents.",
+        "The Order Form says it is invoiced quarterly in advance, and no implementation or other one-time fees appear in the folder."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4223,
+        "out": 1387,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "24_Mirefield_Staffing": {
+      "folder": "24_Mirefield_Staffing",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-150.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-150.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Mirefield Partners Holdings, LLC",
+        "Mirefield Staffing"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 3% over the fees in effect",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Payment Terms Net 45 days",
+        "file": "Order_Form_OF-2024-150.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2024-10-01",
+          "end": "2027-09-30",
+          "quantity": {
+            "value": 480.0,
+            "quote": "Corvane Scheduler, Professional Edition 480 Users $16.50 per User per month",
+            "file": "Order_Form_OF-2024-150.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 16.5,
+            "quote": "Corvane Scheduler, Professional Edition 480 Users $16.50 per User per month",
+            "file": "Order_Form_OF-2024-150.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": {
+            "value": 15.0,
+            "quote": "Customer receives a 15% discount on Subscription Fees for service periods ending on",
+            "file": "Order_Form_OF-2024-150.pdf",
+            "page": 1
+          },
+          "discount_end": "2025-09-30",
+          "discount_end_quote": "or before September 30, 2025.",
+          "discount_end_file": "Order_Form_OF-2024-150.pdf",
+          "discount_end_page": 1,
+          "governing_file": "Order_Form_OF-2024-150.pdf",
+          "why": "The signed Order Form OF-2024-150 sets the quantity, price and 36-month term under the signed Master Subscription Agreement, and no amendment changes it."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The Master Subscription Agreement sets payment at 30 days unless an Order Form states otherwise; Order Form OF-2024-150 states Net 45 days, which controls under the order of precedence clause.",
+        "The subscription term ends September 30, 2027, after 2025-12-31, so no renewal line is added; on renewal the MSA's automatic 12-month renewal with a 3% increase would apply absent 60 days' notice of non-renewal.",
+        "No implementation services or other one-time fees appear in the signed documents.",
+        "Billing is quarterly in advance; the 15% promotional discount applies only to service periods ending on or before September 30, 2025."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4323,
+        "out": 1480,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "25_Northvale_Dental_Partners": {
+      "folder": "25_Northvale_Dental_Partners",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-394.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-394.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Northvale Dental Partners, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 45.0,
+        "quote": "Net 45 days",
+        "file": "Order_Form_OF-2023-394.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2023-07-01",
+          "end": "2026-06-30",
+          "quantity": {
+            "value": 250.0,
+            "quote": "250 Users",
+            "file": "Order_Form_OF-2023-394.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 12.5,
+            "quote": "$12.50 per User per month",
+            "file": "Order_Form_OF-2023-394.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2023-394.pdf",
+          "why": "The signed Order Form OF-2023-394 sets the quantity and price for this subscription under the Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The Master Subscription Agreement sets invoices due within 30 days unless an Order Form states otherwise; Order Form OF-2023-394 states Net 45 days, which controls under the order of precedence clause.",
+        "The subscription term ends June 30, 2026, which is after 2025-12-31, so no renewal line was added even though the Master Subscription Agreement provides automatic 12-month renewals with a 5% increase.",
+        "Marcus Bell signed the Master Subscription Agreement as COO but signed the Order Form as VP Operations; this title inconsistency does not affect billing but may warrant confirmation."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4219,
+        "out": 1084,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "26_Fenwick_Facility_Services": {
+      "folder": "26_Fenwick_Facility_Services",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2023-227.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2023-227.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Fenwick Facility Services Corp."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Net 30 days",
+        "file": "Order_Form_OF-2023-227.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-PRO",
+          "kind": "initial",
+          "start": "2023-08-01",
+          "end": "2026-07-31",
+          "quantity": {
+            "value": 360.0,
+            "quote": "360 Users",
+            "file": "Order_Form_OF-2023-227.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 13.0,
+            "quote": "$13.00 per User per month",
+            "file": "Order_Form_OF-2023-227.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": {
+            "value": 15.0,
+            "quote": "Customer receives a 15% discount on Subscription Fees",
+            "file": "Order_Form_OF-2023-227.pdf",
+            "page": 1
+          },
+          "discount_end": "2025-04-30",
+          "discount_end_quote": "or before April 30, 2025",
+          "discount_end_file": "Order_Form_OF-2023-227.pdf",
+          "discount_end_page": 1,
+          "governing_file": "Order_Form_OF-2023-227.pdf",
+          "why": "The signed Order Form OF-2023-227 sets the quantity and price under the signed Master Subscription Agreement, and no amendment changes it."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The 36-month term ends July 31, 2026, after 2025-12-31, so no renewal line was added even though the Agreement auto-renews with a 4% increase.",
+        "The 15% discount covers service periods ending on or before April 30, 2025; with quarterly billing from August 1, 2023, this lines up with the quarter ending April 30, 2025.",
+        "No implementation or other one-time fees appear in the signed documents."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4263,
+        "out": 1346,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "27_Dunmore_Urgent_Care": {
+      "folder": "27_Dunmore_Urgent_Care",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-923.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-923.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Dunmore Urgent Care, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 3% over the fees in effect",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2024-923.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-02-01",
+          "end": "2027-01-31",
+          "quantity": {
+            "value": 360.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 360 Users $25.50 per User per month",
+            "file": "Order_Form_OF-2024-923.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 25.5,
+            "quote": "Corvane Scheduler, Enterprise Edition 360 Users $25.50 per User per month",
+            "file": "Order_Form_OF-2024-923.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": {
+            "value": 20.0,
+            "quote": "Customer receives a 20% discount on Subscription Fees for service periods ending",
+            "file": "Order_Form_OF-2024-923.pdf",
+            "page": 1
+          },
+          "discount_end": "2025-02-28",
+          "discount_end_quote": "on or before February 28, 2025.",
+          "discount_end_file": "Order_Form_OF-2024-923.pdf",
+          "discount_end_page": 1,
+          "governing_file": "Order_Form_OF-2024-923.pdf",
+          "why": "The signed Order Form OF-2024-923 sets the quantity, price and discount for this subscription under the Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The 36-month term ends January 31, 2027, after 2025-12-31, so no renewal line is included even though the MSA auto-renews with a 3% increase.",
+        "The 20% promotional discount covers service periods ending on or before February 28, 2025, so monthly billing from March 2025 onward is at the full $25.50 per user price.",
+        "Chris Moreno signed the MSA as VP Operations but signed the Order Form as CFO; this does not affect billing but may need a check on signing authority."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4272,
+        "out": 1345,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "28_Stonecrest_Veterinary_Group": {
+      "folder": "28_Stonecrest_Veterinary_Group",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-153.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-153.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Stonecrest Enterprises Holdings, LLC",
+        "Stonecrest Veterinary Group"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "each Order Form renews automatically for successive 12-month terms",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Net 30 days",
+        "file": "Order_Form_OF-2024-153.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-07-01",
+          "end": "2027-06-30",
+          "quantity": {
+            "value": 210.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 210 Users $19.00 per User per month",
+            "file": "Order_Form_OF-2024-153.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 19.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 210 Users $19.00 per User per month",
+            "file": "Order_Form_OF-2024-153.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-153.pdf",
+          "why": "The signed Order Form OF-2024-153 sets the quantity and price for the 36-month term starting July 1, 2024, under the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The initial term ends June 30, 2027, after 2025-12-31, so no renewal line was added even though the Master Subscription Agreement provides for automatic 12-month renewals with a 3% increase.",
+        "No implementation or other one-time fees appear in the signed documents.",
+        "The Customer signatory is titled COO on the Master Subscription Agreement but VP Operations on the Order Form; both are signed by Sam Keller."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4310,
+        "out": 1222,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "29_Brightmere_Hotels": {
+      "folder": "29_Brightmere_Hotels",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2025-524.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2025-524.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Brightmere Enterprises Holdings, LLC",
+        "Brightmere Hotels"
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 5% over the fees in effect",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2025-524.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2025-06-01",
+          "end": "2028-05-31",
+          "quantity": {
+            "value": 360.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 360 Users $28.00 per User per month",
+            "file": "Order_Form_OF-2025-524.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 28.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 360 Users $28.00 per User per month",
+            "file": "Order_Form_OF-2025-524.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2025-524.pdf",
+          "why": "The order form, signed by both parties and governed by the signed Master Subscription Agreement, sets the quantity and price for the 36-month subscription term."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [
+        {
+          "item": "CVN-IMPL",
+          "amount": {
+            "value": 15000.0,
+            "quote": "Implementation Services. The one-time Implementation Services fee of $15,000.00 is invoiced on the",
+            "file": "Order_Form_OF-2025-524.pdf",
+            "page": 1
+          },
+          "date": "2025-06-01"
+        }
+      ],
+      "notes": [
+        "The subscription term ends May 31, 2028, which is after 2025-12-31, so no renewal line was added even though the Master Subscription Agreement provides for automatic 12-month renewals at a 5% increase."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4343,
+        "out": 1319,
+        "model": "claude-opus-5-5"
+      }
+    },
+    "30_Banfield_Cleaning": {
+      "folder": "30_Banfield_Cleaning",
+      "files": [
+        "Master_Subscription_Agreement.pdf",
+        "Order_Form_OF-2024-365.pdf"
+      ],
+      "signed": {
+        "Master_Subscription_Agreement.pdf": true,
+        "Order_Form_OF-2024-365.pdf": true
+      },
+      "prompt_version": "read-v2.1 / match-v2.2",
+      "legal_names": [
+        "Banfield Cleaning, Inc."
+      ],
+      "auto_renews": true,
+      "auto_renew_quote": "automatically for successive 12-month terms. Fees for each renewal term increase by 3% over the fees in effect",
+      "payment_net_days": {
+        "value": 30.0,
+        "quote": "Payment Terms Net 30 days",
+        "file": "Order_Form_OF-2024-365.pdf",
+        "page": 1
+      },
+      "lines": [
+        {
+          "item": "CVN-SCH-ENT",
+          "kind": "initial",
+          "start": "2024-01-01",
+          "end": "2026-12-31",
+          "quantity": {
+            "value": 280.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 280 Users $19.00 per User per month",
+            "file": "Order_Form_OF-2024-365.pdf",
+            "page": 1
+          },
+          "unit_price": {
+            "value": 19.0,
+            "quote": "Corvane Scheduler, Enterprise Edition 280 Users $19.00 per User per month",
+            "file": "Order_Form_OF-2024-365.pdf",
+            "page": 1
+          },
+          "increase_pct": null,
+          "discount_pct": null,
+          "discount_end": null,
+          "discount_end_quote": null,
+          "discount_end_file": null,
+          "discount_end_page": null,
+          "governing_file": "Order_Form_OF-2024-365.pdf",
+          "why": "The signed Order Form OF-2024-365 sets the quantity and price under the signed Master Subscription Agreement."
+        }
+      ],
+      "unsigned_lines": [],
+      "one_time_fees": [],
+      "notes": [
+        "The Order Form term ends December 31, 2026, after 2025-12-31, so no renewal line is added even though the Master Subscription Agreement auto-renews with a 3% increase.",
+        "No implementation or other one-time fees appear in the folder."
+      ],
+      "dropped": [],
+      "usage": {
+        "in": 4205,
+        "out": 1117,
+        "model": "claude-opus-5-5"
+      }
+    }
+  },
+  "gate": {
+    "uncited_findings": [],
+    "decoy_flags": [],
+    "wrong_merges": [],
+    "summary_problems": [],
+    "passed": true
+  },
+  "score": {
+    "planted": 16,
+    "caught": 16,
+    "caught_wrong_amount": [],
+    "missed": [],
+    "decoys": 7,
+    "decoy_flags": [],
+    "false_flags": [],
+    "entities": 31,
+    "entities_split": [],
+    "wrong_merges": [],
+    "questions_expected": 2,
+    "questions_found": 2,
+    "key_totals": {
+      "revenue": 100811.2,
+      "cash": 14290.0,
+      "arr": 146472.0
+    }
+  }
+}

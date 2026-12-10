@@ -1,0 +1,28 @@
+CORVANE SOFTWARE, INC.
+ORDER FORM OF-2024-888
+(Fictional document created for a demo. Not a real company or contract.)
+
+Customer: Ivywood Assisted Living ("Customer")
+Start Date: May 1, 2024
+Initial Term: 36 months
+
+1. SUBSCRIPTION
+Product: Corvane Scheduler, Multi-Site Edition.
+Committed quantity: 240 Authorized Users.
+Subscription Fees are $21.00 per Authorized User per month.
+Customer is billed for the committed quantity each month, whether or not all Authorized Users are active.
+Customer may exceed the committed quantity by up to 10% in any month at no additional charge. Each Authorized User above that level is billed at $23.10 for that month.
+
+2. PRICING ADJUSTMENTS
+The per-user fee will not change during the Initial Term.
+No discounts apply.
+
+3. BILLING AND PAYMENT
+Fees are invoiced monthly in arrears, on the first day of the following month.
+Payment is due within 30 days of the invoice date.
+
+4. GENERAL
+This Order Form is governed by the Corvane Master Subscription Agreement. If this Order Form and the Master Subscription Agreement conflict, this Order Form controls. Any amendment must be in writing and signed by both parties.
+
+Signed for Corvane Software, Inc.: J. Ortega, VP Finance
+Signed for Customer: authorized signatory

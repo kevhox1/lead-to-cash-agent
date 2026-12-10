@@ -1,0 +1,28 @@
+CORVANE SOFTWARE, INC.
+ORDER FORM OF-2024-758
+(Fictional document created for a demo. Not a real company or contract.)
+
+Customer: Dunmore Urgent Care ("Customer")
+Start Date: January 1, 2024
+Initial Term: 36 months
+
+1. SUBSCRIPTION
+Product: Corvane Scheduler, Multi-Site Edition.
+Customer may have up to 140 Authorized Users under this Order Form.
+Customer will pay $27.00 per Authorized User per month for the Subscription.
+Customer is billed for the committed quantity each month, whether or not all Authorized Users are active.
+Any month in which active users exceed the committed quantity, each additional user is charged $29.70.
+
+2. PRICING ADJUSTMENTS
+Pricing is fixed for the Initial Term.
+No discounts apply.
+
+3. BILLING AND PAYMENT
+Fees are invoiced monthly in arrears, on the first day of the following month.
+Payment is due within 30 days of the invoice date.
+
+4. GENERAL
+This Order Form is governed by the Corvane Master Subscription Agreement. If this Order Form and the Master Subscription Agreement conflict, this Order Form controls. Any amendment must be in writing and signed by both parties.
+
+Signed for Corvane Software, Inc.: J. Ortega, VP Finance
+Signed for Customer: authorized signatory

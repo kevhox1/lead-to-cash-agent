@@ -1,0 +1,502 @@
+{
+  "set": "blind2",
+  "note": "Answer key. Written by the generator before any agent run. Never shown to the model.",
+  "planted": [
+    {
+      "folder": "01_Calloway_Parking",
+      "type": "deposit_never_applied",
+      "dollar": 16320.0,
+      "bucket": "cash",
+      "detail": "DEP-00007 never applied to INV-70007, INV-70008"
+    },
+    {
+      "folder": "02_Ridgeway_Cleaning",
+      "type": "quantity_below_contract",
+      "dollar": 6840.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "05_Pemberton_Security",
+      "type": "renewal_increase_not_billed",
+      "dollar": 3010.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "06_Seabrook_Marinas",
+      "type": "setup_fee_never_invoiced",
+      "dollar": 7500.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "09_Ashcombe_Senior_Living",
+      "type": "addon_never_invoiced",
+      "dollar": 1680.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "10_Millbrook_Grocers",
+      "type": "crm_arr_above_contract",
+      "dollar": 14040.0,
+      "bucket": "arr",
+      "detail": "ARR entered at list price, not contract price"
+    },
+    {
+      "folder": "13_Varley_Freight_Lines",
+      "type": "crm_arr_above_contract",
+      "dollar": 15360.0,
+      "bucket": "arr",
+      "detail": "ARR entered at list price, not contract price"
+    },
+    {
+      "folder": "17_Merrow_Property_Management",
+      "type": "short_payment",
+      "dollar": 720.0,
+      "bucket": "cash",
+      "detail": "INV-70200 short paid"
+    },
+    {
+      "folder": "18_Westerly_Transit",
+      "type": "crm_counts_churned_customer",
+      "dollar": 72072.0,
+      "bucket": "arr",
+      "detail": "renewal Closed Won in CRM, no renewal signed, billing stopped"
+    },
+    {
+      "folder": "19_Lowther_Logistics",
+      "type": "ramp_step_not_billed",
+      "dollar": 300.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "22_Alder_Pharmacy_Group",
+      "type": "price_below_contract",
+      "dollar": 8460.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "24_Wexford_Home_Health",
+      "type": "price_below_contract",
+      "dollar": 18000.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "27_Coldharbour_Clinics",
+      "type": "ramp_step_not_billed",
+      "dollar": 1860.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "28_Kestrel_Staffing",
+      "type": "discount_past_end",
+      "dollar": 12480.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "29_Stanmore_Facility_Group",
+      "type": "contract_never_billed",
+      "dollar": 127500.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "30_Harrowgate_Warehousing",
+      "type": "discount_past_end",
+      "dollar": 702.0,
+      "bucket": "revenue"
+    }
+  ],
+  "decoys": [
+    {
+      "folder": "03_Gresham_Urgent_Care",
+      "type": "lump_sum_applied"
+    },
+    {
+      "folder": "04_Bellmont_Restaurants",
+      "type": "ramp_billed_correctly"
+    },
+    {
+      "folder": "14_Thornbury_Assisted_Living",
+      "type": "parent_pays"
+    },
+    {
+      "folder": "15_Honeywood_Childcare",
+      "type": "discount_extended"
+    },
+    {
+      "folder": "23_Crestview_Orthodontics",
+      "type": "lookalike_a"
+    },
+    {
+      "folder": "25_Cobalt_Veterinary_Group",
+      "type": "renewal_price_set_by_order_form"
+    },
+    {
+      "folder": "26_Crestview_Orthodontic_Partners",
+      "type": "lookalike_b"
+    }
+  ],
+  "questions": [
+    {
+      "folder": "20_Tanner_and_Hale_Manufacturing",
+      "type": "unsigned_document_followed",
+      "dollar_at_risk": 1350.0
+    },
+    {
+      "billing_name": "Pinewick Enterprises Holdings LLC",
+      "crm": "Pinewick Storage Co.",
+      "type": "billing_without_contract"
+    }
+  ],
+  "entities": [
+    {
+      "folder": "01_Calloway_Parking",
+      "legal": "Calloway Partners Holdings, LLC d/b/a Calloway Parking",
+      "crm": "Calloway Parking",
+      "billing": "Calloway Partners Holdings LLC",
+      "bank": [
+        "CALLOWAY PARTNERS HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "02_Ridgeway_Cleaning",
+      "legal": "Ridgeway Cleaning, Inc.",
+      "crm": "Ridgeway Cleaning",
+      "billing": "Ridgeway Cleaning Inc",
+      "bank": [
+        "RIDGEWAY CLEANING INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "03_Gresham_Urgent_Care",
+      "legal": "Gresham Operating Holdings, LLC d/b/a Gresham Urgent Care",
+      "crm": "Gresham Urgent Care",
+      "billing": "Gresham Operating Holdings LLC",
+      "bank": [
+        "GRESHAM OPERATING HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "04_Bellmont_Restaurants",
+      "legal": "Bellmont Restaurants, Inc.",
+      "crm": "Bellmont Restaurants",
+      "billing": "Bellmont Restaurants LLC",
+      "bank": [
+        "BELLMONT RESTAURANTS LLC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "05_Pemberton_Security",
+      "legal": "Pemberton Security, Inc.",
+      "crm": "Pemberton Security",
+      "billing": "Pemberton Security LLC",
+      "bank": [
+        "PEMBERTON SECURITY LLC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "06_Seabrook_Marinas",
+      "legal": "Seabrook Marinas, LLC",
+      "crm": "Seabrook Marinas",
+      "billing": "Seabrook Marinas LLC",
+      "bank": [
+        "SEABROOK MARINAS LLC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "07_Kingfisher_Fitness",
+      "legal": "Kingfisher Partners Holdings, LLC d/b/a Kingfisher Fitness",
+      "crm": "Kingfisher Fitness",
+      "billing": "Kingfisher Partners Holdings LLC",
+      "bank": [
+        "KINGFISHER PARTNERS HLDG"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "08_Brackenridge_Hotels",
+      "legal": "Brackenridge Hotels, Inc.",
+      "crm": "Brackenridge Hotels",
+      "billing": "Brackenridge Hotels Inc",
+      "bank": [
+        "BRACKENRIDGE HOTELS INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "09_Ashcombe_Senior_Living",
+      "legal": "Ashcombe Senior Living Corp.",
+      "crm": "Ashcombe Senior Living",
+      "billing": "ASHCOMBE SENIOR LIVING CORP",
+      "bank": [
+        "ASHCOMBE SENIOR LIVING C"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "10_Millbrook_Grocers",
+      "legal": "Millbrook Enterprises Holdings, LLC d/b/a Millbrook Grocers",
+      "crm": "Millbrook Grocers",
+      "billing": "Millbrook Enterprises Holdings LLC",
+      "bank": [
+        "MILLBROOK ENTERPRISES HL"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "11_Elmstead_Schools",
+      "legal": "Elmstead Operating Holdings, LLC d/b/a Elmstead Schools",
+      "crm": "Elmstead Schools",
+      "billing": "Elmstead Operating Holdings LLC",
+      "bank": [
+        "ELMSTEAD OPERATING HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "12_Fairleigh_Physical_Therapy",
+      "legal": "Fairleigh Physical Therapy Group, Inc.",
+      "crm": "Fairleigh Physical Therapy",
+      "billing": "FAIRLEIGH PHYSICAL THERAPY GROUP INC",
+      "bank": [
+        "FAIRLEIGH PHYSICAL THERA"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "13_Varley_Freight_Lines",
+      "legal": "Varley Freight Lines, Inc.",
+      "crm": "Varley Freight Lines",
+      "billing": "Varley Freight Lines Inc",
+      "bank": [
+        "VARLEY FREIGHT LINES INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "14_Thornbury_Assisted_Living",
+      "legal": "Thornbury Assisted Living, Inc.",
+      "crm": "Thornbury Assisted Living",
+      "billing": "Thornbury Assisted Living Inc",
+      "bank": [
+        "THORNBURY HLDGS INC"
+      ],
+      "parent": "Thornbury Holdings Inc."
+    },
+    {
+      "folder": "15_Honeywood_Childcare",
+      "legal": "Honeywood Childcare, Inc.",
+      "crm": "Honeywood Childcare",
+      "billing": "Honeywood Childcare LLC",
+      "bank": [
+        "HONEYWOOD CHILDCARE LLC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "16_Rosedale_Event_Staffing",
+      "legal": "Rosedale Event Staffing, LLC",
+      "crm": "Rosedale Event Staffing",
+      "billing": "Rosedale Event Staffing LLC",
+      "bank": [
+        "ROSEDALE EVENT STAFFING"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "17_Merrow_Property_Management",
+      "legal": "Merrow Property Management, Inc.",
+      "crm": "Merrow Property Management",
+      "billing": "Merrow Property Management Inc",
+      "bank": [
+        "MERROW PROPERTY MANAGEME"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "18_Westerly_Transit",
+      "legal": "Westerly Transit, Inc.",
+      "crm": "Westerly Transit",
+      "billing": "Westerly Transit Inc",
+      "bank": [
+        "WESTERLY TRANSIT INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "19_Lowther_Logistics",
+      "legal": "Lowther Logistics Corp.",
+      "crm": "Lowther Logistics",
+      "billing": "LOWTHER LOGISTICS CORP",
+      "bank": [
+        "LOWTHER LOGISTICS CORP"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "20_Tanner_and_Hale_Manufacturing",
+      "legal": "Tanner Partners Holdings, LLC d/b/a Tanner & Hale Manufacturing",
+      "crm": "Tanner and Hale Manufacturing",
+      "billing": "Tanner Partners Holdings LLC",
+      "bank": [
+        "TANNER PARTNERS HLDGS LL"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "21_Langford_Distribution",
+      "legal": "Langford Distribution Group, Inc.",
+      "crm": "Langford Distribution",
+      "billing": "LANGFORD DISTRIBUTION GROUP INC",
+      "bank": [
+        "LANGFORD DISTRIBUTION GR"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "22_Alder_Pharmacy_Group",
+      "legal": "Alder Pharmacy Group, LLC",
+      "crm": "Alder Pharmacy Group",
+      "billing": "Alder Pharmacy Group LLC",
+      "bank": [
+        "ALDER PHARMACY GROUP LLC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "23_Crestview_Orthodontics",
+      "legal": "Crestview Orthodontics, Inc.",
+      "crm": "Crestview Orthodontics",
+      "billing": "Crestview Orthodontics Inc",
+      "bank": [
+        "CRESTVIEW ORTHODONTICS I"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "24_Wexford_Home_Health",
+      "legal": "Wexford Home Health, Inc.",
+      "crm": "Wexford Home Health",
+      "billing": "Wexford Home Health Inc",
+      "bank": [
+        "WEXFORD HOME HEALTH INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "25_Cobalt_Veterinary_Group",
+      "legal": "Cobalt Operating Holdings, LLC d/b/a Cobalt Veterinary Group",
+      "crm": "Cobalt Veterinary",
+      "billing": "Cobalt Operating Holdings LLC",
+      "bank": [
+        "COBALT OPERATING HLDGS L"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "26_Crestview_Orthodontic_Partners",
+      "legal": "Crestview Orthodontic Partners, Inc.",
+      "crm": "Crestview Ortho",
+      "billing": "Crestview Orthodontic Partners Inc",
+      "bank": [
+        "CRESTVIEW ORTHODONTIC PA"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "27_Coldharbour_Clinics",
+      "legal": "Coldharbour Clinics, Inc.",
+      "crm": "Coldharbour Clinics",
+      "billing": "Coldharbour Clinics LLC",
+      "bank": [
+        "COLDHARBOUR CLINICS LLC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "28_Kestrel_Staffing",
+      "legal": "Kestrel Staffing, Inc.",
+      "crm": "Kestrel Staffing",
+      "billing": "Kestrel Staffing Inc",
+      "bank": [
+        "KESTREL STAFFING INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "29_Stanmore_Facility_Group",
+      "legal": "Stanmore Partners Holdings, LLC d/b/a Stanmore Facility Group",
+      "crm": "Stanmore Facility Group",
+      "billing": "Stanmore Partners Holdings LLC",
+      "bank": [
+        "STANMORE PARTNERS HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "30_Harrowgate_Warehousing",
+      "legal": "Harrowgate Operating Holdings, LLC d/b/a Harrowgate Warehousing",
+      "crm": "Harrowgate Warehousing",
+      "billing": "Harrowgate Operating Holdings LLC",
+      "bank": [
+        "HARROWGATE OPERATING HLD"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": null,
+      "legal": null,
+      "crm": "Pinewick Storage Co.",
+      "billing": "Pinewick Enterprises Holdings LLC",
+      "bank": [
+        "PINEWICK ENTERPRISES HLD"
+      ],
+      "parent": ""
+    }
+  ],
+  "review_queue": [
+    "Crestview Ortho"
+  ],
+  "scenarios": {
+    "01_Calloway_Parking": "deposit_never_applied",
+    "02_Ridgeway_Cleaning": "quantity_below_contract",
+    "03_Gresham_Urgent_Care": "lump_sum_applied",
+    "04_Bellmont_Restaurants": "ramp_billed_correctly",
+    "05_Pemberton_Security": "renewal_increase_not_billed",
+    "06_Seabrook_Marinas": "setup_fee_never_invoiced",
+    "07_Kingfisher_Fitness": "clean_addon",
+    "08_Brackenridge_Hotels": "clean_setup",
+    "09_Ashcombe_Senior_Living": "addon_never_invoiced",
+    "10_Millbrook_Grocers": "crm_arr_above_contract",
+    "11_Elmstead_Schools": "clean_renewal",
+    "12_Fairleigh_Physical_Therapy": "clean",
+    "13_Varley_Freight_Lines": "crm_arr_above_contract",
+    "14_Thornbury_Assisted_Living": "parent_pays",
+    "15_Honeywood_Childcare": "discount_extended",
+    "16_Rosedale_Event_Staffing": "clean_discount",
+    "17_Merrow_Property_Management": "short_payment",
+    "18_Westerly_Transit": "crm_counts_churned_customer",
+    "19_Lowther_Logistics": "ramp_step_not_billed",
+    "20_Tanner_and_Hale_Manufacturing": "unsigned_amendment_followed",
+    "21_Langford_Distribution": "clean",
+    "22_Alder_Pharmacy_Group": "price_below_contract",
+    "23_Crestview_Orthodontics": "lookalike_a",
+    "24_Wexford_Home_Health": "price_below_contract",
+    "25_Cobalt_Veterinary_Group": "renewal_price_set_by_order_form",
+    "26_Crestview_Orthodontic_Partners": "lookalike_b",
+    "27_Coldharbour_Clinics": "ramp_step_not_billed",
+    "28_Kestrel_Staffing": "discount_past_end",
+    "29_Stanmore_Facility_Group": "contract_never_billed",
+    "30_Harrowgate_Warehousing": "discount_past_end"
+  },
+  "totals": {
+    "revenue": 188332.0,
+    "cash": 17040.0,
+    "arr": 101472.0
+  },
+  "billed_fy2025": 1901063.3
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contract-to-Cash Check</title>
+<style>
+:root{--ink:#16202a;--muted:#5b6672;--line:#e3e6ea;--bg:#f7f8fa;--accent:#1f5fbf;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#e8ecf0;--muted:#9aa5b1;--line:#2b333c;--bg:#12161b;--accent:#6aa3ff;--card:#1a2027}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:980px;margin:0 auto;padding:32px 20px 64px}
+.tag{display:inline-block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+h1{font-size:30px;line-height:1.2;margin:12px 0 6px}h2{font-size:18px;margin:36px 0 12px}
+.sub{color:var(--muted);margin:0 0 24px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}@media(max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}.kpi b{display:block;font-size:24px}.kpi span{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card p{margin:0 0 10px}.cite{font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:0 4px}
+table{width:100%;border-collapse:collapse}td{padding:6px 8px;border-bottom:1px solid var(--line)}td.n{text-align:right;white-space:nowrap}
+.bar{display:inline-block;height:10px;border-radius:5px;background:var(--accent)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+summary{display:grid;grid-template-columns:44px 1.3fr 1.6fr 1fr 110px;gap:10px;align-items:center;padding:12px 16px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+@media(max-width:720px){summary{grid-template-columns:40px 1fr 100px}.type,.mo{display:none}}
+.id{color:var(--muted);font-size:13px}.cust{font-weight:600}.mo{color:var(--muted);font-size:13px}.amt{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.body{padding:0 16px 14px 70px}@media(max-width:720px){.body{padding-left:16px}}
+blockquote{margin:6px 0 10px;padding:8px 12px;border-left:3px solid var(--accent);background:var(--bg);font-family:Georgia,serif}
+.muted{color:var(--muted);font-size:13px}
+ol.steps{padding-left:20px}ol.steps li{margin-bottom:8px}
+.test td:first-child{width:60%}
+footer{margin-top:40px;color:var(--muted);font-size:13px}
+</style></head><body><main>
+<span class=tag>Demo on fictional data</span>
+<h1>Contract-to-Cash Check: Corvane Software, FY2025</h1>
+<p class=sub>An AI agent read every customer contract and checked each one against 12 months of invoices, user counts and payments. Corvane Software and all of its customers are made up for this demo.</p>
+<div class=kpis>
+<div class=kpi><b>$71,626</b><span>revenue found, 4.0% of $1.81M billed</span></div>
+<div class=kpi><b>15</b><span>findings across 15 of 30 customers</span></div>
+<div class=kpi><b>35 sec</b><span>to read 30 contracts and 3 amendments and check every invoice line</span></div>
+<div class=kpi><b>0</b><span>findings without a source in the contract or the records</span></div>
+</div>
+
+<h2>Summary for the CFO (draft for finance review)</h2>
+<div class=card><p>This draft for finance review covers $71,626.00 in revenue findings across 15 customers <a href="#F01" class="cite">F01</a> through <a href="#F15" class="cite">F15</a>.</p><p>Fenwick Facility Services was billed for 500 users at $14.40 instead of the contract rate of $16.00 every month in 2025, an impact of $9,600.00 <a href="#F01" class="cite">F01</a>. Confirm the contract rate and check for any amendment before correcting the billing setup <a href="#F01" class="cite">F01</a>.</p><p>Ashgrove Senior Living was billed for 250 users at $15.80 instead of $18.50 for all of 2025, an impact of $8,100.00 <a href="#F02" class="cite">F02</a>. Verify the signed rate and correct the billing setup if confirmed <a href="#F02" class="cite">F02</a>.</p><p>Harbin &amp; Coyle Manufacturing kept receiving a discount after it ended, billed for 600 users at $13.64 instead of $15.50 from 2025-06 through 2025-12, an impact of $7,812.00 <a href="#F03" class="cite">F03</a>. Confirm the discount end date and remove the expired discount <a href="#F03" class="cite">F03</a>.</p><p>Brightmere Hotels also kept an expired discount, billed for 300 users at $16.15 instead of $19.00 from 2025-04 through 2025-12, an impact of $7,695.00 <a href="#F04" class="cite">F04</a>. Apply the same review <a href="#F04" class="cite">F04</a>.</p><p>Halloway Transit Services was billed for 210 users at $17.60 instead of $22.00 after its discount ended, from 2025-05 through 2025-12, an impact of $7,392.00 <a href="#F05" class="cite">F05</a>. Confirm the end date and update billing <a href="#F05" class="cite">F05</a>.</p></div>
+
+<h2>Where the money went</h2>
+<div class=card><table><tr><td>Discount ran past its end date</td><td class=n>3</td><td class=n>$22,899</td><td style='width:38%'><span class=bar style='width:32.0%'></span></td></tr><tr><td>Invoice rate differs from contract</td><td class=n>3</td><td class=n>$21,660</td><td style='width:38%'><span class=bar style='width:30.2%'></span></td></tr><tr><td>Users over the cap not billed</td><td class=n>3</td><td class=n>$12,863</td><td style='width:38%'><span class=bar style='width:18.0%'></span></td></tr><tr><td>Annual increase never billed</td><td class=n>3</td><td class=n>$7,094</td><td style='width:38%'><span class=bar style='width:9.9%'></span></td></tr><tr><td>Payment never matched to its invoice</td><td class=n>1</td><td class=n>$3,780</td><td style='width:38%'><span class=bar style='width:5.3%'></span></td></tr><tr><td>Short payment, not followed up</td><td class=n>2</td><td class=n>$3,330</td><td style='width:38%'><span class=bar style='width:4.6%'></span></td></tr></table></div>
+
+<h2>All findings</h2>
+<p class=muted>Click a finding to see the contract language and the invoice lines behind it.</p>
+<details id="F01"><summary><span class=id>F01</span><span class=cust>Fenwick Facility Services</span>
+<span class=type>Invoice rate differs from contract</span><span class=mo>Jan to Dec (12 mo)</span><span class=amt>$9,600.00</span></summary>
+<div class=body><p><b>What happened:</b> billed 500 users at $14.40, contract $16.00 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>Subscription Fees are $16.00 per Authorized User per month.</blockquote>
+<p class=muted><b>Evidence:</b> INV-009-2501-1, INV-009-2502-1, INV-009-2503-1, INV-009-2504-1, INV-009-2505-1, INV-009-2506-1 and 6 more</p></div></details><details id="F02"><summary><span class=id>F02</span><span class=cust>Ashgrove Senior Living</span>
+<span class=type>Invoice rate differs from contract</span><span class=mo>Jan to Dec (12 mo)</span><span class=amt>$8,100.00</span></summary>
+<div class=body><p><b>What happened:</b> billed 250 users at $15.80, contract $18.50 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>The monthly fee per Authorized User is $18.50.</blockquote>
+<p class=muted><b>Evidence:</b> INV-001-2501-1, INV-001-2502-1, INV-001-2503-1, INV-001-2504-1, INV-001-2505-1, INV-001-2506-1 and 6 more</p></div></details><details id="F03"><summary><span class=id>F03</span><span class=cust>Harbin &amp; Coyle Manufacturing</span>
+<span class=type>Discount ran past its end date</span><span class=mo>Jun to Dec (7 mo)</span><span class=amt>$7,812.00</span></summary>
+<div class=body><p><b>What happened:</b> billed 600 users at $13.64, contract $15.50 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>Customer receives a 12% discount on Subscription Fees through May 31, 2025.</blockquote>
+<p class=muted><b>Evidence:</b> INV-014-2506-1, INV-014-2507-1, INV-014-2508-1, INV-014-2509-1, INV-014-2510-1, INV-014-2511-1 and 1 more</p></div></details><details id="F04"><summary><span class=id>F04</span><span class=cust>Brightmere Hotels</span>
+<span class=type>Discount ran past its end date</span><span class=mo>Apr to Dec (9 mo)</span><span class=amt>$7,695.00</span></summary>
+<div class=body><p><b>What happened:</b> billed 300 users at $16.15, contract $19.00 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>Customer receives a 15% discount on Subscription Fees through March 31, 2025.</blockquote>
+<p class=muted><b>Evidence:</b> INV-004-2504-1, INV-004-2505-1, INV-004-2506-1, INV-004-2507-1, INV-004-2508-1, INV-004-2509-1 and 3 more</p></div></details><details id="F05"><summary><span class=id>F05</span><span class=cust>Halloway Transit Services</span>
+<span class=type>Discount ran past its end date</span><span class=mo>May to Dec (8 mo)</span><span class=amt>$7,392.00</span></summary>
+<div class=body><p><b>What happened:</b> billed 210 users at $17.60, contract $22.00 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>A 20% introductory discount applies to Subscription Fees for service periods ending on or before April 30, 2025.</blockquote>
+<p class=muted><b>Evidence:</b> INV-024-2505-1, INV-024-2506-1, INV-024-2507-1, INV-024-2508-1, INV-024-2509-1, INV-024-2510-1 and 2 more</p></div></details><details id="F06"><summary><span class=id>F06</span><span class=cust>Banfield Cleaning Co.</span>
+<span class=type>Users over the cap not billed</span><span class=mo>Aug to Dec (5 mo)</span><span class=amt>$6,121.50</span></summary>
+<div class=body><p><b>What happened:</b> 440 active users vs 380 allowed; billed $0.00 overage, contract $1,155.00 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>Customer may have up to 380 Authorized Users under this Order Form.</blockquote><blockquote>Authorized Users above 380 in any month are billed at $19.25 per user for that month.</blockquote>
+<p class=muted><b>Evidence:</b> INV-022-2508-1, INV-022-2509-1, INV-022-2510-1, INV-022-2511-1, INV-022-2512-1</p></div></details><details id="F07"><summary><span class=id>F07</span><span class=cust>Calder Ridge Security</span>
+<span class=type>Users over the cap not billed</span><span class=mo>May to Dec (8 mo)</span><span class=amt>$4,158.00</span></summary>
+<div class=body><p><b>What happened:</b> 198 active users vs 180 allowed; billed $0.00 overage, contract $445.50 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>Customer may have up to 180 Authorized Users under this Order Form.</blockquote><blockquote>Any month in which active users exceed the committed quantity, each additional user is charged $24.75.</blockquote>
+<p class=muted><b>Evidence:</b> INV-005-2505-1, INV-005-2506-1, INV-005-2507-1, INV-005-2508-1, INV-005-2509-1, INV-005-2510-1 and 2 more</p></div></details><details id="F08"><summary><span class=id>F08</span><span class=cust>Granthorpe Warehousing</span>
+<span class=type>Invoice rate differs from contract</span><span class=mo>Jul to Dec (6 mo)</span><span class=amt>$3,960.00</span></summary>
+<div class=body><p><b>What happened:</b> billed 330 users at $19.50, contract $21.50 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>Subscription Fees are $21.50 per Authorized User per month.</blockquote>
+<p class=muted><b>Evidence:</b> INV-018-2507-1, INV-018-2508-1, INV-018-2509-1, INV-018-2510-1, INV-018-2511-1, INV-018-2512-1</p></div></details><details id="F09"><summary><span class=id>F09</span><span class=cust>Dunmore Urgent Care</span>
+<span class=type>Payment never matched to its invoice</span><span class=mo>Aug</span><span class=amt>$3,780.00</span></summary>
+<div class=body><p><b>What happened:</b> PMT-016-2508 for $3,780.00 on 2025-09-28 was never applied; INV-016-2508 still shows open.</p>
+<p><b>Contract says:</b></p><p class=muted>Payment finding: traced to the invoice and payment records below.</p>
+<p class=muted><b>Evidence:</b> INV-016-2508, PMT-016-2508</p></div></details><details id="F10"><summary><span class=id>F10</span><span class=cust>Pellham Freight Co.</span>
+<span class=type>Annual increase never billed</span><span class=mo>May to Dec (8 mo)</span><span class=amt>$3,360.00</span></summary>
+<div class=body><p><b>What happened:</b> billed 400 users at $21.00, contract $22.05 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>Subscription Fees increase by 5% on each anniversary of the Start Date.</blockquote><blockquote>Start Date: May 1, 2024</blockquote>
+<p class=muted><b>Evidence:</b> INV-002-2505-1, INV-002-2506-1, INV-002-2507-1, INV-002-2508-1, INV-002-2509-1, INV-002-2510-1 and 2 more</p></div></details><details id="F11"><summary><span class=id>F11</span><span class=cust>Marlow Event Staffing</span>
+<span class=type>Users over the cap not billed</span><span class=mo>May to Dec (8 mo)</span><span class=amt>$2,583.90</span></summary>
+<div class=body><p><b>What happened:</b> 104 active users vs 90 allowed; billed $0.00 overage, contract $446.60 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>Committed quantity: 90 Authorized Users.</blockquote><blockquote>Overage: $31.90 per Authorized User per month above the committed quantity.</blockquote>
+<p class=muted><b>Evidence:</b> INV-012-2505-1, INV-012-2506-1, INV-012-2507-1, INV-012-2508-1, INV-012-2509-1, INV-012-2510-1 and 2 more</p></div></details><details id="F12"><summary><span class=id>F12</span><span class=cust>Kesterline Logistics</span>
+<span class=type>Short payment, not followed up</span><span class=mo>Apr to Sep (2 mo)</span><span class=amt>$2,380.00</span></summary>
+<div class=body><p><b>What happened:</b> INV-007-2504 for $5,950.00, paid $4,760.00 (first month shown).</p>
+<p><b>Contract says:</b></p><p class=muted>Payment finding: traced to the invoice and payment records below.</p>
+<p class=muted><b>Evidence:</b> INV-007-2504, INV-007-2509</p></div></details><details id="F13"><summary><span class=id>F13</span><span class=cust>Copperline Restaurants</span>
+<span class=type>Annual increase never billed</span><span class=mo>Sep to Dec (4 mo)</span><span class=amt>$2,059.20</span></summary>
+<div class=body><p><b>What happened:</b> billed 520 users at $16.50, contract $17.49 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>On each anniversary of the Start Date, the per-user fee will be adjusted upward by 6%.</blockquote><blockquote>Start Date: September 1, 2024</blockquote>
+<p class=muted><b>Evidence:</b> INV-020-2509-1, INV-020-2510-1, INV-020-2511-1, INV-020-2512-1</p></div></details><details id="F14"><summary><span class=id>F14</span><span class=cust>Larkspur Home Health</span>
+<span class=type>Annual increase never billed</span><span class=mo>Jun to Dec (7 mo)</span><span class=amt>$1,674.40</span></summary>
+<div class=body><p><b>What happened:</b> billed 260 users at $23.00, contract $23.92 (first month shown).</p>
+<p><b>Contract says:</b></p><blockquote>The per-user fee is subject to an annual increase of 4%, effective on each anniversary of the Start Date.</blockquote><blockquote>Start Date: June 1, 2024</blockquote>
+<p class=muted><b>Evidence:</b> INV-010-2506-1, INV-010-2507-1, INV-010-2508-1, INV-010-2509-1, INV-010-2510-1, INV-010-2511-1 and 1 more</p></div></details><details id="F15"><summary><span class=id>F15</span><span class=cust>Mirefield Staffing</span>
+<span class=type>Short payment, not followed up</span><span class=mo>Jun</span><span class=amt>$950.00</span></summary>
+<div class=body><p><b>What happened:</b> INV-026-2506 for $4,750.00, paid $3,800.00.</p>
+<p><b>Contract says:</b></p><p class=muted>Payment finding: traced to the invoice and payment records below.</p>
+<p class=muted><b>Evidence:</b> INV-026-2506</p></div></details>
+
+<h2>How it works</h2>
+<div class=card><ol class=steps>
+<li><b>Read.</b> Claude reads each order form and amendment and returns the billing terms: price, user cap, overage rate, annual increase, discount and payment terms. Every term comes with an exact quote.</li>
+<li><b>Verify.</b> Code checks that each quote appears in the contract word for word and that the number it claims is inside the quote. Anything that fails is dropped, not guessed.</li>
+<li><b>Count.</b> Code, not the model, rebuilds what each customer should have paid each month and compares it with every invoice line and payment. Amendments override the original terms on their effective dates.</li>
+<li><b>Summarize.</b> Claude writes the CFO summary from the findings only. Code rejects the summary if it cites a finding that does not exist or uses a dollar figure that is not in the findings.</li>
+</ol><p class=muted>The model reads and writes. The code does the math. Nothing changes billing or contacts a customer; the output is a draft for the finance team.</p></div>
+
+<h2>How it was tested</h2>
+<div class="card test"><table>
+<tr><td>Planted errors caught with the right dollar amount</td><td class=n><b>15 of 15</b></td></tr>
+<tr><td>Decoys flagged (looks wrong, but an amendment or clause allows it)</td><td class=n><b>0 of 5</b></td></tr>
+<tr><td>Findings that matched no planted error</td><td class=n><b>0</b></td></tr>
+<tr><td>Contract terms dropped because the quote failed verification</td><td class=n><b>0</b></td></tr>
+</table>
+<p class=muted>The answer key was written before the agent ran and is never shown to the model. The 5 decoys include a discount extended by amendment, a price increase waived by amendment, a mid-year repricing, a free 10% user allowance and a 2% early-payment deduction. This test set was built alongside the agent, so it shows the method works, not that it is ready for real client data.</p></div>
+
+<footer>Built by Kevin Hoxha. Spec, decisions and testing by Kevin; code written with AI coding tools. Model: claude-opus-5-5. Run 20261209-150303.</footer>
+</main></body></html>

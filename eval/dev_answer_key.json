@@ -1,0 +1,502 @@
+{
+  "set": "dev",
+  "note": "Answer key. Written by the generator before any agent run. Never shown to the model.",
+  "planted": [
+    {
+      "folder": "01_Ainsley_Property_Management",
+      "type": "crm_counts_churned_customer",
+      "dollar": 115752.0,
+      "bucket": "arr",
+      "detail": "renewal Closed Won in CRM, no renewal signed, billing stopped"
+    },
+    {
+      "folder": "03_Penrose_Pharmacy_Group",
+      "type": "contract_never_billed",
+      "dollar": 46200.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "05_Ellery_Fitness_Clubs",
+      "type": "ramp_step_not_billed",
+      "dollar": 1500.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "06_Pellham_Freight",
+      "type": "renewal_increase_not_billed",
+      "dollar": 198.4,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "08_Harbin_and_Coyle_Manufacturing",
+      "type": "addon_never_invoiced",
+      "dollar": 3040.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "11_Silverbirch_Schools_Network",
+      "type": "price_below_contract",
+      "dollar": 12000.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "12_Granthorpe_Warehousing",
+      "type": "crm_arr_above_contract",
+      "dollar": 20640.0,
+      "bucket": "arr",
+      "detail": "ARR entered at list price, not contract price"
+    },
+    {
+      "folder": "13_Larkspur_Home_Health",
+      "type": "price_below_contract",
+      "dollar": 4860.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "15_Copperline_Restaurants",
+      "type": "ramp_step_not_billed",
+      "dollar": 9680.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "17_Calder_Ridge_Security",
+      "type": "quantity_below_contract",
+      "dollar": 6660.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "19_Tidewell_Marinas",
+      "type": "deposit_never_applied",
+      "dollar": 13440.0,
+      "bucket": "cash",
+      "detail": "DEP-00107 never applied to INV-10197, INV-10198"
+    },
+    {
+      "folder": "22_Rookwood_Distribution",
+      "type": "setup_fee_never_invoiced",
+      "dollar": 7500.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "24_Mirefield_Staffing",
+      "type": "discount_past_end",
+      "dollar": 3556.8,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "26_Fenwick_Facility_Services",
+      "type": "discount_past_end",
+      "dollar": 5616.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "28_Stonecrest_Veterinary_Group",
+      "type": "crm_arr_above_contract",
+      "dollar": 10080.0,
+      "bucket": "arr",
+      "detail": "ARR entered at list price, not contract price"
+    },
+    {
+      "folder": "30_Banfield_Cleaning",
+      "type": "short_payment",
+      "dollar": 850.0,
+      "bucket": "cash",
+      "detail": "INV-10336 short paid"
+    }
+  ],
+  "decoys": [
+    {
+      "folder": "02_Westbrook_Physical_Therapy",
+      "type": "ramp_billed_correctly"
+    },
+    {
+      "folder": "10_Northvale_Dental_Group",
+      "type": "lookalike_b"
+    },
+    {
+      "folder": "16_Redstone_Parking_Systems",
+      "type": "discount_extended"
+    },
+    {
+      "folder": "18_Kesterline_Logistics",
+      "type": "parent_pays"
+    },
+    {
+      "folder": "20_Marlow_Event_Staffing",
+      "type": "lump_sum_applied"
+    },
+    {
+      "folder": "21_Halloway_Transit_Services",
+      "type": "renewal_price_set_by_order_form"
+    },
+    {
+      "folder": "25_Northvale_Dental_Partners",
+      "type": "lookalike_a"
+    }
+  ],
+  "questions": [
+    {
+      "folder": "04_Juniper_Lane_Childcare",
+      "type": "unsigned_document_followed",
+      "dollar_at_risk": 8820.0
+    },
+    {
+      "billing_name": "Glenmoor Car Wash Co. Inc",
+      "crm": "Glenmoor Car Wash Co.",
+      "type": "billing_without_contract"
+    }
+  ],
+  "entities": [
+    {
+      "folder": "01_Ainsley_Property_Management",
+      "legal": "Ainsley Property Management Co.",
+      "crm": "Ainsley Property Management",
+      "billing": "AINSLEY PROPERTY MANAGEMENT CO",
+      "bank": [
+        "AINSLEY PROPERTY MANAGEM"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "02_Westbrook_Physical_Therapy",
+      "legal": "Westbrook Physical Therapy Group, Inc.",
+      "crm": "Westbrook Physical Therapy",
+      "billing": "WESTBROOK PHYSICAL THERAPY GROUP INC",
+      "bank": [
+        "WESTBROOK PHYSICAL THERA"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "03_Penrose_Pharmacy_Group",
+      "legal": "Penrose Pharmacy Group, Inc.",
+      "crm": "Penrose Pharmacy Group",
+      "billing": "Penrose Pharmacy Group Inc",
+      "bank": [
+        "PENROSE PHARMACY GROUP I"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "04_Juniper_Lane_Childcare",
+      "legal": "Juniper Enterprises Holdings, LLC d/b/a Juniper Lane Childcare",
+      "crm": "Juniper Lane Childcare",
+      "billing": "Juniper Enterprises Holdings LLC",
+      "bank": [
+        "JUNIPER ENTERPRISES HLDG"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "05_Ellery_Fitness_Clubs",
+      "legal": "Ellery Fitness Clubs, Inc.",
+      "crm": "Ellery Fitness Clubs",
+      "billing": "Ellery Fitness Clubs LLC",
+      "bank": [
+        "ELLERY FITNESS CLUBS LLC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "06_Pellham_Freight",
+      "legal": "Pellham Freight, Inc.",
+      "crm": "Pellham Freight",
+      "billing": "Pellham Freight Inc",
+      "bank": [
+        "PELLHAM FREIGHT INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "07_Quillfield_Grocers",
+      "legal": "Quillfield Enterprises Holdings, LLC d/b/a Quillfield Grocers",
+      "crm": "Quillfield Grocers",
+      "billing": "Quillfield Enterprises Holdings LLC",
+      "bank": [
+        "QUILLFIELD ENTERPRISES H"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "08_Harbin_and_Coyle_Manufacturing",
+      "legal": "Harbin & Coyle Manufacturing, Inc.",
+      "crm": "Harbin & Coyle Manufacturing",
+      "billing": "Harbin and Coyle Manufacturing Inc",
+      "bank": [
+        "HARBIN AND COYLE MANUFAC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "09_Orchard_Bay_Clinics",
+      "legal": "Orchard Partners Holdings, LLC d/b/a Orchard Bay Clinics",
+      "crm": "Orchard Bay Clinics",
+      "billing": "Orchard Partners Holdings LLC",
+      "bank": [
+        "ORCHARD PARTNERS HLDGS L"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "10_Northvale_Dental_Group",
+      "legal": "Northvale Dental Group, Inc.",
+      "crm": "Northvale Dental",
+      "billing": "Northvale Dental Group Inc",
+      "bank": [
+        "NORTHVALE DENTAL GROUP I"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "11_Silverbirch_Schools_Network",
+      "legal": "Silverbirch Schools Network, Inc.",
+      "crm": "Silverbirch Schools Network",
+      "billing": "Silverbirch Schools Network Inc",
+      "bank": [
+        "SILVERBIRCH SCHOOLS NETW"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "12_Granthorpe_Warehousing",
+      "legal": "Granthorpe Warehousing, LLC",
+      "crm": "Granthorpe Warehousing",
+      "billing": "Granthorpe Warehousing LLC",
+      "bank": [
+        "GRANTHORPE WAREHOUSING L"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "13_Larkspur_Home_Health",
+      "legal": "Larkspur Home Health, Inc.",
+      "crm": "Larkspur Home Health",
+      "billing": "Larkspur Home Health Inc",
+      "bank": [
+        "LARKSPUR HOME HEALTH INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "14_Ivywood_Assisted_Living",
+      "legal": "Ivywood Assisted Living, Inc.",
+      "crm": "Ivywood Assisted Living",
+      "billing": "Ivywood Assisted Living Inc",
+      "bank": [
+        "IVYWOOD ASSISTED LIVING"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "15_Copperline_Restaurants",
+      "legal": "Copperline Partners Holdings, LLC d/b/a Copperline Restaurants",
+      "crm": "Copperline Restaurants",
+      "billing": "Copperline Partners Holdings LLC",
+      "bank": [
+        "COPPERLINE PARTNERS HLDG"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "16_Redstone_Parking_Systems",
+      "legal": "Redstone Operating Holdings, LLC d/b/a Redstone Parking Systems",
+      "crm": "Redstone Parking Systems",
+      "billing": "Redstone Operating Holdings LLC",
+      "bank": [
+        "REDSTONE OPERATING HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "17_Calder_Ridge_Security",
+      "legal": "Calder Ridge Security, Inc.",
+      "crm": "Calder Ridge Security",
+      "billing": "Calder Ridge Security Inc",
+      "bank": [
+        "CALDER RIDGE SECURITY IN"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "18_Kesterline_Logistics",
+      "legal": "Kesterline Logistics, Inc.",
+      "crm": "Kesterline Logistics",
+      "billing": "Kesterline Logistics Inc",
+      "bank": [
+        "KESTERLINE HLDGS INC"
+      ],
+      "parent": "Kesterline Holdings Inc."
+    },
+    {
+      "folder": "19_Tidewell_Marinas",
+      "legal": "Tidewell Enterprises Holdings, LLC d/b/a Tidewell Marinas",
+      "crm": "Tidewell Marinas",
+      "billing": "Tidewell Enterprises Holdings LLC",
+      "bank": [
+        "TIDEWELL ENTERPRISES HLD"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "20_Marlow_Event_Staffing",
+      "legal": "Marlow Operating Holdings, LLC d/b/a Marlow Event Staffing",
+      "crm": "Marlow Event Staffing",
+      "billing": "Marlow Operating Holdings LLC",
+      "bank": [
+        "MARLOW OPERATING HLDGS L"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "21_Halloway_Transit_Services",
+      "legal": "Halloway Operating Holdings, LLC d/b/a Halloway Transit Services",
+      "crm": "Halloway Transit Services",
+      "billing": "Halloway Operating Holdings LLC",
+      "bank": [
+        "HALLOWAY OPERATING HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "22_Rookwood_Distribution",
+      "legal": "Rookwood Distribution Corp.",
+      "crm": "Rookwood Distribution",
+      "billing": "ROOKWOOD DISTRIBUTION CORP",
+      "bank": [
+        "ROOKWOOD DISTRIBUTION CO"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "23_Ashgrove_Senior_Living",
+      "legal": "Ashgrove Senior Living Co.",
+      "crm": "Ashgrove Senior Living",
+      "billing": "ASHGROVE SENIOR LIVING CO",
+      "bank": [
+        "ASHGROVE SENIOR LIVING C"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "24_Mirefield_Staffing",
+      "legal": "Mirefield Partners Holdings, LLC d/b/a Mirefield Staffing",
+      "crm": "Mirefield Staffing",
+      "billing": "Mirefield Partners Holdings LLC",
+      "bank": [
+        "MIREFIELD PARTNERS HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "25_Northvale_Dental_Partners",
+      "legal": "Northvale Dental Partners, Inc.",
+      "crm": "Northvale Dental Partners",
+      "billing": "Northvale Dental Partners LLC",
+      "bank": [
+        "NORTHVALE DENTAL PARTNER"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "26_Fenwick_Facility_Services",
+      "legal": "Fenwick Facility Services Corp.",
+      "crm": "Fenwick Facility Services",
+      "billing": "FENWICK FACILITY SERVICES CORP",
+      "bank": [
+        "FENWICK FACILITY SVCS CO"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "27_Dunmore_Urgent_Care",
+      "legal": "Dunmore Urgent Care, Inc.",
+      "crm": "Dunmore Urgent Care",
+      "billing": "Dunmore Urgent Care Inc",
+      "bank": [
+        "DUNMORE URGENT CARE INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "28_Stonecrest_Veterinary_Group",
+      "legal": "Stonecrest Enterprises Holdings, LLC d/b/a Stonecrest Veterinary Group",
+      "crm": "Stonecrest Veterinary",
+      "billing": "Stonecrest Enterprises Holdings LLC",
+      "bank": [
+        "STONECREST ENTERPRISES H"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "29_Brightmere_Hotels",
+      "legal": "Brightmere Enterprises Holdings, LLC d/b/a Brightmere Hotels",
+      "crm": "Brightmere Hotels",
+      "billing": "Brightmere Enterprises Holdings LLC",
+      "bank": [
+        "BRIGHTMERE ENTERPRISES H"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "30_Banfield_Cleaning",
+      "legal": "Banfield Cleaning, Inc.",
+      "crm": "Banfield Cleaning",
+      "billing": "Banfield Cleaning Inc",
+      "bank": [
+        "BANFIELD CLEANING INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": null,
+      "legal": null,
+      "crm": "Glenmoor Car Wash Co.",
+      "billing": "Glenmoor Car Wash Co. Inc",
+      "bank": [
+        "GLENMOOR CAR WASH CO INC"
+      ],
+      "parent": ""
+    }
+  ],
+  "review_queue": [
+    "Northvale Dental"
+  ],
+  "scenarios": {
+    "01_Ainsley_Property_Management": "crm_counts_churned_customer",
+    "02_Westbrook_Physical_Therapy": "ramp_billed_correctly",
+    "03_Penrose_Pharmacy_Group": "contract_never_billed",
+    "04_Juniper_Lane_Childcare": "unsigned_amendment_followed",
+    "05_Ellery_Fitness_Clubs": "ramp_step_not_billed",
+    "06_Pellham_Freight": "renewal_increase_not_billed",
+    "07_Quillfield_Grocers": "clean_addon",
+    "08_Harbin_and_Coyle_Manufacturing": "addon_never_invoiced",
+    "09_Orchard_Bay_Clinics": "clean_renewal",
+    "10_Northvale_Dental_Group": "lookalike_b",
+    "11_Silverbirch_Schools_Network": "price_below_contract",
+    "12_Granthorpe_Warehousing": "crm_arr_above_contract",
+    "13_Larkspur_Home_Health": "price_below_contract",
+    "14_Ivywood_Assisted_Living": "clean",
+    "15_Copperline_Restaurants": "ramp_step_not_billed",
+    "16_Redstone_Parking_Systems": "discount_extended",
+    "17_Calder_Ridge_Security": "quantity_below_contract",
+    "18_Kesterline_Logistics": "parent_pays",
+    "19_Tidewell_Marinas": "deposit_never_applied",
+    "20_Marlow_Event_Staffing": "lump_sum_applied",
+    "21_Halloway_Transit_Services": "renewal_price_set_by_order_form",
+    "22_Rookwood_Distribution": "setup_fee_never_invoiced",
+    "23_Ashgrove_Senior_Living": "clean",
+    "24_Mirefield_Staffing": "discount_past_end",
+    "25_Northvale_Dental_Partners": "lookalike_a",
+    "26_Fenwick_Facility_Services": "discount_past_end",
+    "27_Dunmore_Urgent_Care": "clean_discount",
+    "28_Stonecrest_Veterinary_Group": "crm_arr_above_contract",
+    "29_Brightmere_Hotels": "clean_setup",
+    "30_Banfield_Cleaning": "short_payment"
+  },
+  "totals": {
+    "revenue": 100811.2,
+    "cash": 14290.0,
+    "arr": 146472.0
+  },
+  "billed_fy2025": 2246188.0
+}

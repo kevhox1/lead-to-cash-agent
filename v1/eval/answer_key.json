@@ -1,0 +1,254 @@
+{
+  "note": "Answer key. Written before the agent runs. Never shown to the model.",
+  "data_as_of": "2026-02-15",
+  "service_year": 2025,
+  "total_billed": 1812609.6,
+  "planted_errors": [
+    {
+      "customer_id": "C001",
+      "customer": "Ashgrove Senior Living",
+      "type": "T1_rate",
+      "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 8100.0
+    },
+    {
+      "customer_id": "C002",
+      "customer": "Pellham Freight Co.",
+      "type": "T2_uplift",
+      "months": [
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 3360.0
+    },
+    {
+      "customer_id": "C004",
+      "customer": "Brightmere Hotels",
+      "type": "T3_discount",
+      "months": [
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 7695.0
+    },
+    {
+      "customer_id": "C005",
+      "customer": "Calder Ridge Security",
+      "type": "T4_overage",
+      "months": [
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 4158.0
+    },
+    {
+      "customer_id": "C007",
+      "customer": "Kesterline Logistics",
+      "type": "T5_short",
+      "months": [
+        "2025-04",
+        "2025-09"
+      ],
+      "dollar_impact": 2380.0
+    },
+    {
+      "customer_id": "C009",
+      "customer": "Fenwick Facility Services",
+      "type": "T1_rate",
+      "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 9600.0
+    },
+    {
+      "customer_id": "C010",
+      "customer": "Larkspur Home Health",
+      "type": "T2_uplift",
+      "months": [
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 1674.4
+    },
+    {
+      "customer_id": "C012",
+      "customer": "Marlow Event Staffing",
+      "type": "T4_overage",
+      "months": [
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 2583.9
+    },
+    {
+      "customer_id": "C014",
+      "customer": "Harbin & Coyle Manufacturing",
+      "type": "T3_discount",
+      "months": [
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 7812.0
+    },
+    {
+      "customer_id": "C016",
+      "customer": "Dunmore Urgent Care",
+      "type": "T5_unmatched",
+      "months": [
+        "2025-08"
+      ],
+      "dollar_impact": 3780.0
+    },
+    {
+      "customer_id": "C018",
+      "customer": "Granthorpe Warehousing",
+      "type": "T1_rate",
+      "months": [
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 3960.0
+    },
+    {
+      "customer_id": "C020",
+      "customer": "Copperline Restaurants",
+      "type": "T2_uplift",
+      "months": [
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 2059.2
+    },
+    {
+      "customer_id": "C022",
+      "customer": "Banfield Cleaning Co.",
+      "type": "T4_overage",
+      "months": [
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 6121.5
+    },
+    {
+      "customer_id": "C024",
+      "customer": "Halloway Transit Services",
+      "type": "T3_discount",
+      "months": [
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "dollar_impact": 7392.0
+    },
+    {
+      "customer_id": "C026",
+      "customer": "Mirefield Staffing",
+      "type": "T5_short",
+      "months": [
+        "2025-06"
+      ],
+      "dollar_impact": 950.0
+    }
+  ],
+  "decoys": [
+    {
+      "customer_id": "C006",
+      "customer": "Tamsworth Retail Group",
+      "type": "D_disc_ext"
+    },
+    {
+      "customer_id": "C013",
+      "customer": "Quillfield Grocers",
+      "type": "D_uplift_waive"
+    },
+    {
+      "customer_id": "C017",
+      "customer": "Ellery Fitness Clubs",
+      "type": "D_reprice"
+    },
+    {
+      "customer_id": "C021",
+      "customer": "Ivywood Assisted Living",
+      "type": "D_burst"
+    },
+    {
+      "customer_id": "C025",
+      "customer": "Penrose Pharmacy Group",
+      "type": "D_earlypay"
+    }
+  ],
+  "total_planted_impact": 71626.0
+}

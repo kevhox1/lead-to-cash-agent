@@ -1,0 +1,202 @@
+invoice_number,line,invoice_date,customer_id,customer_name,item,description,quantity,rate,months,amount,service_start,service_end,terms
+INV-10187,1,2024-02-01,CUS-5140,Kesterline Logistics Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,350,28.50,12,119700.00,2024-02-01,2025-01-31,Net 45
+INV-10108,1,2024-07-01,CUS-9903,Northvale Dental Group Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,19.00,12,116280.00,2024-07-01,2025-06-30,Net 30
+INV-10126,1,2024-07-01,CUS-6225,Larkspur Home Health Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,270,22.50,12,72900.00,2024-07-01,2025-06-30,Net 30
+INV-10228,1,2024-07-01,CUS-1711,Halloway Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,130,13.00,12,20280.00,2024-07-01,2025-06-30,Net 30
+INV-10115,1,2024-09-01,CUS-1235,Silverbirch Schools Network Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,400,25.00,12,120000.00,2024-09-01,2025-08-31,Net 30
+INV-10121,1,2024-09-01,CUS-8296,Granthorpe Warehousing LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,16.50,12,85140.00,2024-09-01,2025-08-31,Net 30
+INV-10072,1,2024-11-01,CUS-3902,Quillfield Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,27.50,3,29700.00,2024-11-01,2025-01-31,Net 45
+INV-10142,1,2024-11-01,CUS-7554,Copperline Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,440,20.00,3,26400.00,2024-11-01,2025-01-31,Net 45
+INV-10281,1,2024-11-01,CUS-8241,FENWICK FACILITY SERVICES CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),360,11.05,3,11934.00,2024-11-01,2025-01-31,Net 30
+INV-10001,1,2024-12-01,CUS-5454,AINSLEY PROPERTY MANAGEMENT CO,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,350,26.50,3,27825.00,2024-12-01,2025-02-28,Net 30
+INV-10009,1,2024-12-01,CUS-1707,WESTBROOK PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,280,12.00,3,10080.00,2024-12-01,2025-02-28,Net 45
+INV-10061,1,2024-12-01,CUS-7704,Pellham Freight Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,80,20.50,3,4920.00,2024-12-01,2025-02-28,Net 30
+INV-10096,1,2024-12-01,CUS-4645,Orchard Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,270,27.50,3,22275.00,2024-12-01,2025-02-28,Net 30
+INV-10242,1,2024-12-01,CUS-2092,ASHGROVE SENIOR LIVING CO,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,390,27.50,3,32175.00,2024-12-01,2025-02-28,Net 45
+INV-10025,1,2025-01-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,23.00,1,11270.00,2025-01-01,2025-01-31,Net 30
+INV-10043,1,2025-01-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-01-01,2025-01-31,Net 30
+INV-10080,1,2025-01-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-01-01,2025-01-31,Net 30
+INV-10133,1,2025-01-01,CUS-1748,Ivywood Assisted Living Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,190,23.50,3,13395.00,2025-01-01,2025-03-31,Net 30
+INV-10155,1,2025-01-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-01-01,2025-01-31,Net 45
+INV-10171,1,2025-01-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-01-01,2025-01-31,Net 45
+INV-10193,1,2025-01-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-01-01,2025-01-31,Net 45
+INV-10210,1,2025-01-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-01-01,2025-01-31,Net 45
+INV-10255,1,2025-01-01,CUS-1036,Mirefield Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),480,14.03,3,20203.20,2025-01-01,2025-03-31,Net 45
+INV-10263,1,2025-01-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-01-01,2025-01-31,Net 45
+INV-10291,1,2025-01-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (20% promotional discount),360,20.40,1,7344.00,2025-01-01,2025-01-31,Net 30
+INV-10308,1,2025-01-01,CUS-1980,Stonecrest Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,210,19.00,3,11970.00,2025-01-01,2025-03-31,Net 30
+INV-10334,1,2025-01-01,CUS-1139,Banfield Cleaning Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,280,19.00,3,15960.00,2025-01-01,2025-03-31,Net 30
+INV-10343,1,2025-01-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-01-01,2025-01-31,Net 30
+INV-10026,1,2025-02-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,23.00,1,11270.00,2025-02-01,2025-02-28,Net 30
+INV-10044,1,2025-02-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-02-01,2025-02-28,Net 30
+INV-10073,1,2025-02-01,CUS-3902,Quillfield Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,27.50,3,29700.00,2025-02-01,2025-04-30,Net 45
+INV-10081,1,2025-02-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-02-01,2025-02-28,Net 30
+INV-10143,1,2025-02-01,CUS-7554,Copperline Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,440,20.00,3,26400.00,2025-02-01,2025-04-30,Net 45
+INV-10156,1,2025-02-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-02-01,2025-02-28,Net 45
+INV-10172,1,2025-02-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-02-01,2025-02-28,Net 45
+INV-10188,1,2025-02-01,CUS-5140,Kesterline Logistics Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,350,28.50,12,119700.00,2025-02-01,2026-01-31,Net 45
+INV-10194,1,2025-02-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-02-01,2025-02-28,Net 45
+INV-10211,1,2025-02-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-02-01,2025-02-28,Net 45
+INV-10233,1,2025-02-01,CUS-4963,ROOKWOOD DISTRIBUTION CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,280,22.50,3,18900.00,2025-02-01,2025-04-30,Net 30
+INV-10264,1,2025-02-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-02-01,2025-02-28,Net 45
+INV-10282,1,2025-02-01,CUS-8241,FENWICK FACILITY SERVICES CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),360,11.05,3,11934.00,2025-02-01,2025-04-30,Net 30
+INV-10292,1,2025-02-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (20% promotional discount),360,20.40,1,7344.00,2025-02-01,2025-02-28,Net 30
+INV-10344,1,2025-02-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-02-01,2025-02-28,Net 30
+INV-10002,1,2025-03-01,CUS-5454,AINSLEY PROPERTY MANAGEMENT CO,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,350,26.50,3,27825.00,2025-03-01,2025-05-31,Net 30
+INV-10010,1,2025-03-01,CUS-1707,WESTBROOK PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,280,12.00,3,10080.00,2025-03-01,2025-05-31,Net 45
+INV-10027,1,2025-03-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,23.00,1,11270.00,2025-03-01,2025-03-31,Net 30
+INV-10045,1,2025-03-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-03-01,2025-03-31,Net 30
+INV-10062,1,2025-03-01,CUS-7704,Pellham Freight Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,80,20.50,3,4920.00,2025-03-01,2025-05-31,Net 30
+INV-10082,1,2025-03-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-03-01,2025-03-31,Net 30
+INV-10097,1,2025-03-01,CUS-4645,Orchard Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,270,28.60,3,23166.00,2025-03-01,2025-05-31,Net 30
+INV-10157,1,2025-03-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-03-01,2025-03-31,Net 45
+INV-10173,1,2025-03-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-03-01,2025-03-31,Net 45
+INV-10195,1,2025-03-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-03-01,2025-03-31,Net 45
+INV-10212,1,2025-03-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-03-01,2025-03-31,Net 45
+INV-10243,1,2025-03-01,CUS-2092,ASHGROVE SENIOR LIVING CO,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,390,27.50,3,32175.00,2025-03-01,2025-05-31,Net 45
+INV-10265,1,2025-03-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-03-01,2025-03-31,Net 45
+INV-10293,1,2025-03-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-03-01,2025-03-31,Net 30
+INV-10345,1,2025-03-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-03-01,2025-03-31,Net 30
+INV-10028,1,2025-04-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-04-01,2025-04-30,Net 30
+INV-10046,1,2025-04-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-04-01,2025-04-30,Net 30
+INV-10083,1,2025-04-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-04-01,2025-04-30,Net 30
+INV-10134,1,2025-04-01,CUS-1748,Ivywood Assisted Living Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,190,23.50,3,13395.00,2025-04-01,2025-06-30,Net 30
+INV-10158,1,2025-04-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-04-01,2025-04-30,Net 45
+INV-10174,1,2025-04-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-04-01,2025-04-30,Net 45
+INV-10196,1,2025-04-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-04-01,2025-04-30,Net 45
+INV-10213,1,2025-04-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-04-01,2025-04-30,Net 45
+INV-10256,1,2025-04-01,CUS-1036,Mirefield Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),480,14.03,3,20203.20,2025-04-01,2025-06-30,Net 45
+INV-10266,1,2025-04-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-04-01,2025-04-30,Net 45
+INV-10294,1,2025-04-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-04-01,2025-04-30,Net 30
+INV-10309,1,2025-04-01,CUS-1980,Stonecrest Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,210,19.00,3,11970.00,2025-04-01,2025-06-30,Net 30
+INV-10335,1,2025-04-01,CUS-1139,Banfield Cleaning Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,280,19.00,3,15960.00,2025-04-01,2025-06-30,Net 30
+INV-10346,1,2025-04-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-04-01,2025-04-30,Net 30
+INV-10029,1,2025-05-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-05-01,2025-05-31,Net 30
+INV-10047,1,2025-05-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-05-01,2025-05-31,Net 30
+INV-10074,1,2025-05-01,CUS-3902,Quillfield Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,27.50,3,29700.00,2025-05-01,2025-07-31,Net 45
+INV-10074,2,2025-05-01,CUS-3902,Quillfield Enterprises Holdings LLC,CVN-ANL,Corvane Analytics Add-On,140,3.00,3,1260.00,2025-05-01,2025-07-31,Net 45
+INV-10084,1,2025-05-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-05-01,2025-05-31,Net 30
+INV-10144,1,2025-05-01,CUS-7554,Copperline Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,440,20.00,3,26400.00,2025-05-01,2025-07-31,Net 45
+INV-10159,1,2025-05-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-05-01,2025-05-31,Net 45
+INV-10175,1,2025-05-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-05-01,2025-05-31,Net 45
+INV-10197,1,2025-05-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-05-01,2025-05-31,Net 45
+INV-10214,1,2025-05-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-05-01,2025-05-31,Net 45
+INV-10234,1,2025-05-01,CUS-4963,ROOKWOOD DISTRIBUTION CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,280,22.50,3,18900.00,2025-05-01,2025-07-31,Net 30
+INV-10267,1,2025-05-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-05-01,2025-05-31,Net 45
+INV-10283,1,2025-05-01,CUS-8241,FENWICK FACILITY SERVICES CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),360,11.05,3,11934.00,2025-05-01,2025-07-31,Net 30
+INV-10295,1,2025-05-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-05-01,2025-05-31,Net 30
+INV-10347,1,2025-05-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-05-01,2025-05-31,Net 30
+INV-10003,1,2025-06-01,CUS-5454,AINSLEY PROPERTY MANAGEMENT CO,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,350,26.50,3,27825.00,2025-06-01,2025-08-31,Net 30
+INV-10011,1,2025-06-01,CUS-1707,WESTBROOK PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,280,12.00,3,10080.00,2025-06-01,2025-08-31,Net 45
+INV-10030,1,2025-06-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-06-01,2025-06-30,Net 30
+INV-10048,1,2025-06-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-06-01,2025-06-30,Net 30
+INV-10063,1,2025-06-01,CUS-7704,Pellham Freight Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,80,20.50,3,4920.00,2025-06-01,2025-08-31,Net 30
+INV-10085,1,2025-06-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-06-01,2025-06-30,Net 30
+INV-10098,1,2025-06-01,CUS-4645,Orchard Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,270,28.60,3,23166.00,2025-06-01,2025-08-31,Net 30
+INV-10160,1,2025-06-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-06-01,2025-06-30,Net 45
+INV-10176,1,2025-06-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-06-01,2025-06-30,Net 45
+INV-10198,1,2025-06-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-06-01,2025-06-30,Net 45
+INV-10215,1,2025-06-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-06-01,2025-06-30,Net 45
+INV-10244,1,2025-06-01,CUS-2092,ASHGROVE SENIOR LIVING CO,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,390,27.50,3,32175.00,2025-06-01,2025-08-31,Net 45
+INV-10268,1,2025-06-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-06-01,2025-06-30,Net 45
+INV-10296,1,2025-06-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-06-01,2025-06-30,Net 30
+INV-10319,1,2025-06-01,CUS-4638,Brightmere Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,28.00,1,10080.00,2025-06-01,2025-06-30,Net 30
+INV-10319,2,2025-06-01,CUS-4638,Brightmere Enterprises Holdings LLC,CVN-IMPL,Implementation Services,1,15000.00,0,15000.00,2025-06-01,2025-06-01,Net 30
+INV-10348,1,2025-06-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-06-01,2025-06-30,Net 30
+INV-10031,1,2025-07-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-07-01,2025-07-31,Net 30
+INV-10049,1,2025-07-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-07-01,2025-07-31,Net 30
+INV-10086,1,2025-07-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-07-01,2025-07-31,Net 30
+INV-10109,1,2025-07-01,CUS-9903,Northvale Dental Group Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,19.00,12,116280.00,2025-07-01,2026-06-30,Net 30
+INV-10127,1,2025-07-01,CUS-6225,Larkspur Home Health Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,270,22.50,12,72900.00,2025-07-01,2026-06-30,Net 30
+INV-10135,1,2025-07-01,CUS-1748,Ivywood Assisted Living Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,190,23.50,3,13395.00,2025-07-01,2025-09-30,Net 30
+INV-10161,1,2025-07-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-07-01,2025-07-31,Net 45
+INV-10177,1,2025-07-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-07-01,2025-07-31,Net 45
+INV-10199,1,2025-07-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-07-01,2025-07-31,Net 45
+INV-10216,1,2025-07-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-07-01,2025-07-31,Net 45
+INV-10229,1,2025-07-01,CUS-1711,Halloway Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,130,13.50,12,21060.00,2025-07-01,2026-06-30,Net 30
+INV-10257,1,2025-07-01,CUS-1036,Mirefield Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),480,14.03,3,20203.20,2025-07-01,2025-09-30,Net 45
+INV-10269,1,2025-07-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-07-01,2025-07-31,Net 45
+INV-10297,1,2025-07-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-07-01,2025-07-31,Net 30
+INV-10310,1,2025-07-01,CUS-1980,Stonecrest Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,210,19.00,3,11970.00,2025-07-01,2025-09-30,Net 30
+INV-10320,1,2025-07-01,CUS-4638,Brightmere Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,28.00,1,10080.00,2025-07-01,2025-07-31,Net 30
+INV-10336,1,2025-07-01,CUS-1139,Banfield Cleaning Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,280,19.00,3,15960.00,2025-07-01,2025-09-30,Net 30
+INV-10349,1,2025-07-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-07-01,2025-07-31,Net 30
+INV-10032,1,2025-08-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-08-01,2025-08-31,Net 30
+INV-10050,1,2025-08-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-08-01,2025-08-31,Net 30
+INV-10075,1,2025-08-01,CUS-3902,Quillfield Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,27.50,3,29700.00,2025-08-01,2025-10-31,Net 45
+INV-10075,2,2025-08-01,CUS-3902,Quillfield Enterprises Holdings LLC,CVN-ANL,Corvane Analytics Add-On,140,3.00,3,1260.00,2025-08-01,2025-10-31,Net 45
+INV-10087,1,2025-08-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-08-01,2025-08-31,Net 30
+INV-10145,1,2025-08-01,CUS-7554,Copperline Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,440,20.00,3,26400.00,2025-08-01,2025-10-31,Net 45
+INV-10162,1,2025-08-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-08-01,2025-08-31,Net 45
+INV-10178,1,2025-08-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-08-01,2025-08-31,Net 45
+INV-10200,1,2025-08-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-08-01,2025-08-31,Net 45
+INV-10217,1,2025-08-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-08-01,2025-08-31,Net 45
+INV-10235,1,2025-08-01,CUS-4963,ROOKWOOD DISTRIBUTION CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,280,22.50,3,18900.00,2025-08-01,2025-10-31,Net 30
+INV-10270,1,2025-08-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-08-01,2025-08-31,Net 45
+INV-10284,1,2025-08-01,CUS-8241,FENWICK FACILITY SERVICES CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),360,11.05,3,11934.00,2025-08-01,2025-10-31,Net 30
+INV-10298,1,2025-08-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-08-01,2025-08-31,Net 30
+INV-10321,1,2025-08-01,CUS-4638,Brightmere Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,28.00,1,10080.00,2025-08-01,2025-08-31,Net 30
+INV-10350,1,2025-08-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-08-01,2025-08-31,Net 30
+INV-10012,1,2025-09-01,CUS-1707,WESTBROOK PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,280,12.00,3,10080.00,2025-09-01,2025-11-30,Net 45
+INV-10033,1,2025-09-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-09-01,2025-09-30,Net 30
+INV-10051,1,2025-09-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-09-01,2025-09-30,Net 30
+INV-10064,1,2025-09-01,CUS-7704,Pellham Freight Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,80,20.50,3,4920.00,2025-09-01,2025-11-30,Net 30
+INV-10088,1,2025-09-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-09-01,2025-09-30,Net 30
+INV-10099,1,2025-09-01,CUS-4645,Orchard Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,270,28.60,3,23166.00,2025-09-01,2025-11-30,Net 30
+INV-10116,1,2025-09-01,CUS-1235,Silverbirch Schools Network Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,400,25.00,12,120000.00,2025-09-01,2026-08-31,Net 30
+INV-10122,1,2025-09-01,CUS-8296,Granthorpe Warehousing LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,16.50,12,85140.00,2025-09-01,2026-08-31,Net 30
+INV-10163,1,2025-09-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-09-01,2025-09-30,Net 45
+INV-10179,1,2025-09-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-09-01,2025-09-30,Net 45
+INV-10201,1,2025-09-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-09-01,2025-09-30,Net 45
+INV-10218,1,2025-09-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-09-01,2025-09-30,Net 45
+INV-10245,1,2025-09-01,CUS-2092,ASHGROVE SENIOR LIVING CO,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,390,27.50,3,32175.00,2025-09-01,2025-11-30,Net 45
+INV-10271,1,2025-09-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-09-01,2025-09-30,Net 45
+INV-10299,1,2025-09-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-09-01,2025-09-30,Net 30
+INV-10322,1,2025-09-01,CUS-4638,Brightmere Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,28.00,1,10080.00,2025-09-01,2025-09-30,Net 30
+INV-10351,1,2025-09-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-09-01,2025-09-30,Net 30
+INV-10034,1,2025-10-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-10-01,2025-10-31,Net 30
+INV-10052,1,2025-10-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-10-01,2025-10-31,Net 30
+INV-10089,1,2025-10-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-10-01,2025-10-31,Net 30
+INV-10136,1,2025-10-01,CUS-1748,Ivywood Assisted Living Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,190,23.50,3,13395.00,2025-10-01,2025-12-31,Net 30
+INV-10164,1,2025-10-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-10-01,2025-10-31,Net 45
+INV-10180,1,2025-10-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-10-01,2025-10-31,Net 45
+INV-10202,1,2025-10-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-10-01,2025-10-31,Net 45
+INV-10219,1,2025-10-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-10-01,2025-10-31,Net 45
+INV-10258,1,2025-10-01,CUS-1036,Mirefield Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),480,14.03,3,20203.20,2025-10-01,2025-12-31,Net 45
+INV-10272,1,2025-10-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-10-01,2025-10-31,Net 45
+INV-10300,1,2025-10-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-10-01,2025-10-31,Net 30
+INV-10311,1,2025-10-01,CUS-1980,Stonecrest Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,210,19.00,3,11970.00,2025-10-01,2025-12-31,Net 30
+INV-10323,1,2025-10-01,CUS-4638,Brightmere Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,28.00,1,10080.00,2025-10-01,2025-10-31,Net 30
+INV-10337,1,2025-10-01,CUS-1139,Banfield Cleaning Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,280,19.00,3,15960.00,2025-10-01,2025-12-31,Net 30
+INV-10352,1,2025-10-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-10-01,2025-10-31,Net 30
+INV-10035,1,2025-11-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-11-01,2025-11-30,Net 30
+INV-10053,1,2025-11-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-11-01,2025-11-30,Net 30
+INV-10076,1,2025-11-01,CUS-3902,Quillfield Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,27.50,3,29700.00,2025-11-01,2026-01-31,Net 45
+INV-10076,2,2025-11-01,CUS-3902,Quillfield Enterprises Holdings LLC,CVN-ANL,Corvane Analytics Add-On,140,3.00,3,1260.00,2025-11-01,2026-01-31,Net 45
+INV-10090,1,2025-11-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-11-01,2025-11-30,Net 30
+INV-10146,1,2025-11-01,CUS-7554,Copperline Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,440,20.00,3,26400.00,2025-11-01,2026-01-31,Net 45
+INV-10165,1,2025-11-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-11-01,2025-11-30,Net 45
+INV-10181,1,2025-11-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-11-01,2025-11-30,Net 45
+INV-10203,1,2025-11-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-11-01,2025-11-30,Net 45
+INV-10220,1,2025-11-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-11-01,2025-11-30,Net 45
+INV-10236,1,2025-11-01,CUS-4963,ROOKWOOD DISTRIBUTION CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,280,22.50,3,18900.00,2025-11-01,2026-01-31,Net 30
+INV-10273,1,2025-11-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-11-01,2025-11-30,Net 45
+INV-10285,1,2025-11-01,CUS-8241,FENWICK FACILITY SERVICES CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (15% promotional discount),360,11.05,3,11934.00,2025-11-01,2026-01-31,Net 30
+INV-10301,1,2025-11-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-11-01,2025-11-30,Net 30
+INV-10324,1,2025-11-01,CUS-4638,Brightmere Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,28.00,1,10080.00,2025-11-01,2025-11-30,Net 30
+INV-10353,1,2025-11-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-11-01,2025-11-30,Net 30
+INV-10013,1,2025-12-01,CUS-1707,WESTBROOK PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,280,13.50,3,11340.00,2025-12-01,2026-02-28,Net 45
+INV-10036,1,2025-12-01,CUS-8555,Juniper Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,490,21.00,1,10290.00,2025-12-01,2025-12-31,Net 30
+INV-10054,1,2025-12-01,CUS-7560,Ellery Fitness Clubs LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,500,13.00,1,6500.00,2025-12-01,2025-12-31,Net 30
+INV-10065,1,2025-12-01,CUS-7704,Pellham Freight Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,80,20.50,3,4920.00,2025-12-01,2026-02-28,Net 30
+INV-10091,1,2025-12-01,CUS-8404,Harbin and Coyle Manufacturing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,19.50,1,7215.00,2025-12-01,2025-12-31,Net 30
+INV-10100,1,2025-12-01,CUS-4645,Orchard Partners Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,270,28.60,3,23166.00,2025-12-01,2026-02-28,Net 30
+INV-10166,1,2025-12-01,CUS-8952,Redstone Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (15% promotional discount),370,19.98,1,7392.60,2025-12-01,2025-12-31,Net 45
+INV-10182,1,2025-12-01,CUS-4718,Calder Ridge Security Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,18.50,1,1665.00,2025-12-01,2025-12-31,Net 45
+INV-10204,1,2025-12-01,CUS-7580,Tidewell Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,420,16.00,1,6720.00,2025-12-01,2025-12-31,Net 45
+INV-10221,1,2025-12-01,CUS-8989,Marlow Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,220,16.50,1,3630.00,2025-12-01,2025-12-31,Net 45
+INV-10246,1,2025-12-01,CUS-2092,ASHGROVE SENIOR LIVING CO,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,390,27.50,3,32175.00,2025-12-01,2026-02-28,Net 45
+INV-10274,1,2025-12-01,CUS-2501,Northvale Dental Partners LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,250,12.50,1,3125.00,2025-12-01,2025-12-31,Net 45
+INV-10302,1,2025-12-01,CUS-8013,Dunmore Urgent Care Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,25.50,1,9180.00,2025-12-01,2025-12-31,Net 30
+INV-10325,1,2025-12-01,CUS-4638,Brightmere Enterprises Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,360,28.00,1,10080.00,2025-12-01,2025-12-31,Net 30
+INV-10354,1,2025-12-01,CUS-7389,Glenmoor Car Wash Co. Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-12-01,2025-12-31,Net 30

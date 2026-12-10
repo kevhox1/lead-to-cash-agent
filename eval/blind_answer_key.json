@@ -1,0 +1,502 @@
+{
+  "set": "blind",
+  "note": "Answer key. Written by the generator before any agent run. Never shown to the model.",
+  "planted": [
+    {
+      "folder": "01_Tollgate_Grocers",
+      "type": "discount_past_end",
+      "dollar": 5880.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "02_Castellan_Security_Group",
+      "type": "quantity_below_contract",
+      "dollar": 5400.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "03_Ambrose_Dental_Care",
+      "type": "contract_never_billed",
+      "dollar": 8250.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "06_Lindqvist_Manufacturing",
+      "type": "crm_counts_churned_customer",
+      "dollar": 68355.0,
+      "bucket": "arr",
+      "detail": "renewal Closed Won in CRM, no renewal signed, billing stopped"
+    },
+    {
+      "folder": "08_Bramwell_Transit",
+      "type": "addon_never_invoiced",
+      "dollar": 3750.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "10_Ferncliff_Medical_Group",
+      "type": "discount_past_end",
+      "dollar": 3748.5,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "11_Wrenfield_Hospitality",
+      "type": "price_below_contract",
+      "dollar": 2340.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "12_Oakhurst_Facility_Partners",
+      "type": "ramp_step_not_billed",
+      "dollar": 4950.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "13_Selby_Childcare_Centers",
+      "type": "crm_arr_above_contract",
+      "dollar": 10080.0,
+      "bucket": "arr",
+      "detail": "ARR entered at list price, not contract price"
+    },
+    {
+      "folder": "14_Moorgate_Distribution",
+      "type": "crm_arr_above_contract",
+      "dollar": 15000.0,
+      "bucket": "arr",
+      "detail": "implementation fee counted as ARR"
+    },
+    {
+      "folder": "15_Marchetti_Restaurant_Group",
+      "type": "short_payment",
+      "dollar": 1240.0,
+      "bucket": "cash",
+      "detail": "INV-50165 short paid"
+    },
+    {
+      "folder": "17_Easterly_Marine_Services",
+      "type": "deposit_never_applied",
+      "dollar": 30240.0,
+      "bucket": "cash",
+      "detail": "DEP-00108 never applied to INV-50200, INV-50201"
+    },
+    {
+      "folder": "19_Thistledown_Care_Homes",
+      "type": "price_below_contract",
+      "dollar": 6240.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "24_Hartwell_Event_Services",
+      "type": "setup_fee_never_invoiced",
+      "dollar": 18500.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "27_Dunstan_Veterinary_Partners",
+      "type": "renewal_increase_not_billed",
+      "dollar": 600.0,
+      "bucket": "revenue"
+    },
+    {
+      "folder": "30_Ravensworth_Schools",
+      "type": "ramp_step_not_billed",
+      "dollar": 840.0,
+      "bucket": "revenue"
+    }
+  ],
+  "decoys": [
+    {
+      "folder": "05_Granger_Property_Services",
+      "type": "parent_pays"
+    },
+    {
+      "folder": "07_Summit_Ridge_Veterinary_Hospital",
+      "type": "lookalike_b"
+    },
+    {
+      "folder": "09_Pinecroft_Home_Care",
+      "type": "ramp_billed_correctly"
+    },
+    {
+      "folder": "16_Ashby_Physical_Therapy",
+      "type": "lump_sum_applied"
+    },
+    {
+      "folder": "18_Sablewood_Retail",
+      "type": "renewal_price_set_by_order_form"
+    },
+    {
+      "folder": "25_Corran_Fitness",
+      "type": "discount_extended"
+    },
+    {
+      "folder": "26_Summit_Ridge_Veterinary_Clinic",
+      "type": "lookalike_a"
+    }
+  ],
+  "questions": [
+    {
+      "folder": "21_Northcote_Urgent_Care",
+      "type": "unsigned_document_followed",
+      "dollar_at_risk": 4725.0
+    },
+    {
+      "billing_name": "Fairhaven Laundry Services LLC",
+      "crm": "Fairhaven Laundry Services",
+      "type": "billing_without_contract"
+    }
+  ],
+  "entities": [
+    {
+      "folder": "01_Tollgate_Grocers",
+      "legal": "Tollgate Grocers, Inc.",
+      "crm": "Tollgate Grocers",
+      "billing": "Tollgate Grocers Inc",
+      "bank": [
+        "TOLLGATE GROCERS INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "02_Castellan_Security_Group",
+      "legal": "Castellan Security Group, Inc.",
+      "crm": "Castellan Security Group",
+      "billing": "Castellan Security Group Inc",
+      "bank": [
+        "CASTELLAN SECURITY GROUP"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "03_Ambrose_Dental_Care",
+      "legal": "Ambrose Dental Care, Inc.",
+      "crm": "Ambrose Dental Care",
+      "billing": "Ambrose Dental Care Inc",
+      "bank": [
+        "AMBROSE DENTAL CARE INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "04_Gallowgate_Logistics",
+      "legal": "Gallowgate Operating Holdings, LLC d/b/a Gallowgate Logistics",
+      "crm": "Gallowgate Logistics",
+      "billing": "Gallowgate Operating Holdings LLC",
+      "bank": [
+        "GALLOWGATE OPERATING HLD"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "05_Granger_Property_Services",
+      "legal": "Granger Property Services, Inc.",
+      "crm": "Granger Property Services",
+      "billing": "Granger Property Services Inc",
+      "bank": [
+        "GRANGER HLDGS INC"
+      ],
+      "parent": "Granger Holdings Inc."
+    },
+    {
+      "folder": "06_Lindqvist_Manufacturing",
+      "legal": "Lindqvist Manufacturing, Inc.",
+      "crm": "Lindqvist Manufacturing",
+      "billing": "Lindqvist Manufacturing Inc",
+      "bank": [
+        "LINDQVIST MANUFACTURING"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "07_Summit_Ridge_Veterinary_Hospital",
+      "legal": "Summit Ridge Veterinary Hospital, Inc.",
+      "crm": "Summit Ridge Veterinary",
+      "billing": "Summit Ridge Veterinary Hospital LLC",
+      "bank": [
+        "SUMMIT RIDGE VETERINARY"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "08_Bramwell_Transit",
+      "legal": "Bramwell Transit Group, Inc.",
+      "crm": "Bramwell Transit",
+      "billing": "BRAMWELL TRANSIT GROUP INC",
+      "bank": [
+        "BRAMWELL TRANSIT GROUP I"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "09_Pinecroft_Home_Care",
+      "legal": "Pinecroft Home Care, Inc.",
+      "crm": "Pinecroft Home Care",
+      "billing": "Pinecroft Home Care Inc",
+      "bank": [
+        "PINECROFT HOME CARE INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "10_Ferncliff_Medical_Group",
+      "legal": "Ferncliff Medical Group, Inc.",
+      "crm": "Ferncliff Medical Group",
+      "billing": "Ferncliff Medical Group Inc",
+      "bank": [
+        "FERNCLIFF MEDICAL GROUP"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "11_Wrenfield_Hospitality",
+      "legal": "Wrenfield Partners Holdings, LLC d/b/a Wrenfield Hospitality",
+      "crm": "Wrenfield Hospitality",
+      "billing": "Wrenfield Partners Holdings LLC",
+      "bank": [
+        "WRENFIELD PARTNERS HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "12_Oakhurst_Facility_Partners",
+      "legal": "Oakhurst Facility Partners, Inc.",
+      "crm": "Oakhurst Facility Partners",
+      "billing": "Oakhurst Facility Partners Inc",
+      "bank": [
+        "OAKHURST FACILITY PARTNE"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "13_Selby_Childcare_Centers",
+      "legal": "Selby Operating Holdings, LLC d/b/a Selby Childcare Centers",
+      "crm": "Selby Childcare Centers",
+      "billing": "Selby Operating Holdings LLC",
+      "bank": [
+        "SELBY OPERATING HLDGS LL"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "14_Moorgate_Distribution",
+      "legal": "Moorgate Distribution, Inc.",
+      "crm": "Moorgate Distribution",
+      "billing": "Moorgate Distribution Inc",
+      "bank": [
+        "MOORGATE DISTRIBUTION IN"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "15_Marchetti_Restaurant_Group",
+      "legal": "Marchetti Restaurant Group, LLC",
+      "crm": "Marchetti Restaurant",
+      "billing": "Marchetti Restaurant Group Inc",
+      "bank": [
+        "MARCHETTI RESTAURANT GRO"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "16_Ashby_Physical_Therapy",
+      "legal": "Ashby Physical Therapy, LLC",
+      "crm": "Ashby Physical Therapy",
+      "billing": "Ashby Physical Therapy LLC",
+      "bank": [
+        "ASHBY PHYSICAL THERAPY L"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "17_Easterly_Marine_Services",
+      "legal": "Easterly Marine Services, Inc.",
+      "crm": "Easterly Marine Services",
+      "billing": "Easterly Marine Services Inc",
+      "bank": [
+        "EASTERLY MARINE SVCS INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "18_Sablewood_Retail",
+      "legal": "Sablewood Retail, Inc.",
+      "crm": "Sablewood Retail",
+      "billing": "Sablewood Retail Inc",
+      "bank": [
+        "SABLEWOOD RETAIL INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "19_Thistledown_Care_Homes",
+      "legal": "Thistledown Care Homes Group, Inc.",
+      "crm": "Thistledown Care Homes",
+      "billing": "THISTLEDOWN CARE HOMES GROUP INC",
+      "bank": [
+        "THISTLEDOWN CARE HOMES G"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "20_Whitlock_Staffing",
+      "legal": "Whitlock Staffing, Inc.",
+      "crm": "Whitlock Staffing",
+      "billing": "Whitlock Staffing Inc",
+      "bank": [
+        "WHITLOCK STAFFING INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "21_Northcote_Urgent_Care",
+      "legal": "Northcote Urgent Care, LLC",
+      "crm": "Northcote Urgent Care",
+      "billing": "Northcote Urgent Care Inc",
+      "bank": [
+        "NORTHCOTE URGENT CARE IN"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "22_Kingsmere_Warehousing",
+      "legal": "Kingsmere Partners Holdings, LLC d/b/a Kingsmere Warehousing",
+      "crm": "Kingsmere Warehousing",
+      "billing": "Kingsmere Partners Holdings LLC",
+      "bank": [
+        "KINGSMERE PARTNERS HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "23_Holloway_Cleaning_Services",
+      "legal": "Holloway Cleaning Services, LLC",
+      "crm": "Holloway Cleaning Services",
+      "billing": "Holloway Cleaning Services LLC",
+      "bank": [
+        "HOLLOWAY CLEANING SVCS L"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "24_Hartwell_Event_Services",
+      "legal": "Hartwell Event Services, Inc.",
+      "crm": "Hartwell Event Svcs",
+      "billing": "Hartwell Event Services Inc",
+      "bank": [
+        "HARTWELL EVENT SVCS INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "25_Corran_Fitness",
+      "legal": "Corran Fitness, Inc.",
+      "crm": "Corran Fitness",
+      "billing": "Corran Fitness Inc",
+      "bank": [
+        "CORRAN FITNESS INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "26_Summit_Ridge_Veterinary_Clinic",
+      "legal": "Summit Ridge Veterinary Clinic, LLC",
+      "crm": "Summit Ridge Veterinary Clinic",
+      "billing": "Summit Ridge Veterinary Clinic LLC",
+      "bank": [
+        "SUMMIT RIDGE VETERINARY"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "27_Dunstan_Veterinary_Partners",
+      "legal": "Dunstan Operating Holdings, LLC d/b/a Dunstan Veterinary Partners",
+      "crm": "Dunstan Veterinary Partners",
+      "billing": "Dunstan Operating Holdings LLC",
+      "bank": [
+        "DUNSTAN OPERATING HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "28_Kilbride_Parking",
+      "legal": "Kilbride Parking, Inc.",
+      "crm": "Kilbride Parking",
+      "billing": "Kilbride Parking Inc",
+      "bank": [
+        "KILBRIDE PARKING INC"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "29_Briarwood_Pharmacy",
+      "legal": "Briarwood Partners Holdings, LLC d/b/a Briarwood Pharmacy",
+      "crm": "Briarwood Pharmacy",
+      "billing": "Briarwood Partners Holdings LLC",
+      "bank": [
+        "BRIARWOOD PARTNERS HLDGS"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": "30_Ravensworth_Schools",
+      "legal": "Ravensworth Partners Holdings, LLC d/b/a Ravensworth Schools",
+      "crm": "Ravensworth Schools",
+      "billing": "Ravensworth Partners Holdings LLC",
+      "bank": [
+        "RAVENSWORTH PARTNERS HLD"
+      ],
+      "parent": ""
+    },
+    {
+      "folder": null,
+      "legal": null,
+      "crm": "Fairhaven Laundry Services",
+      "billing": "Fairhaven Laundry Services LLC",
+      "bank": [
+        "FAIRHAVEN LAUNDRY SVCS L"
+      ],
+      "parent": ""
+    }
+  ],
+  "review_queue": [
+    "Summit Ridge Veterinary"
+  ],
+  "scenarios": {
+    "01_Tollgate_Grocers": "discount_past_end",
+    "02_Castellan_Security_Group": "quantity_below_contract",
+    "03_Ambrose_Dental_Care": "contract_never_billed",
+    "04_Gallowgate_Logistics": "clean_discount",
+    "05_Granger_Property_Services": "parent_pays",
+    "06_Lindqvist_Manufacturing": "crm_counts_churned_customer",
+    "07_Summit_Ridge_Veterinary_Hospital": "lookalike_b",
+    "08_Bramwell_Transit": "addon_never_invoiced",
+    "09_Pinecroft_Home_Care": "ramp_billed_correctly",
+    "10_Ferncliff_Medical_Group": "discount_past_end",
+    "11_Wrenfield_Hospitality": "price_below_contract",
+    "12_Oakhurst_Facility_Partners": "ramp_step_not_billed",
+    "13_Selby_Childcare_Centers": "crm_arr_above_contract",
+    "14_Moorgate_Distribution": "crm_arr_above_contract",
+    "15_Marchetti_Restaurant_Group": "short_payment",
+    "16_Ashby_Physical_Therapy": "lump_sum_applied",
+    "17_Easterly_Marine_Services": "deposit_never_applied",
+    "18_Sablewood_Retail": "renewal_price_set_by_order_form",
+    "19_Thistledown_Care_Homes": "price_below_contract",
+    "20_Whitlock_Staffing": "clean",
+    "21_Northcote_Urgent_Care": "unsigned_amendment_followed",
+    "22_Kingsmere_Warehousing": "clean_setup",
+    "23_Holloway_Cleaning_Services": "clean",
+    "24_Hartwell_Event_Services": "setup_fee_never_invoiced",
+    "25_Corran_Fitness": "discount_extended",
+    "26_Summit_Ridge_Veterinary_Clinic": "lookalike_a",
+    "27_Dunstan_Veterinary_Partners": "renewal_increase_not_billed",
+    "28_Kilbride_Parking": "clean_renewal",
+    "29_Briarwood_Pharmacy": "clean_addon",
+    "30_Ravensworth_Schools": "ramp_step_not_billed"
+  },
+  "totals": {
+    "revenue": 60498.5,
+    "cash": 31480.0,
+    "arr": 93435.0
+  },
+  "billed_fy2025": 1746068.0
+}

@@ -1,0 +1,373 @@
+invoice_id,line_id,customer_id,invoice_date,service_period,line_type,description,quantity,unit_price,amount
+INV-001-2501,INV-001-2501-1,C001,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2502,INV-001-2502-1,C001,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2503,INV-001-2503-1,C001,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2504,INV-001-2504-1,C001,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2505,INV-001-2505-1,C001,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2506,INV-001-2506-1,C001,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2507,INV-001-2507-1,C001,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2508,INV-001-2508-1,C001,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2509,INV-001-2509-1,C001,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2510,INV-001-2510-1,C001,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2511,INV-001-2511-1,C001,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-001-2512,INV-001-2512-1,C001,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,250,15.80,3950.00
+INV-002-2501,INV-002-2501-1,C002,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2502,INV-002-2502-1,C002,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2503,INV-002-2503-1,C002,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2504,INV-002-2504-1,C002,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2505,INV-002-2505-1,C002,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2506,INV-002-2506-1,C002,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2507,INV-002-2507-1,C002,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2508,INV-002-2508-1,C002,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2509,INV-002-2509-1,C002,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2510,INV-002-2510-1,C002,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2511,INV-002-2511-1,C002,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-002-2512,INV-002-2512-1,C002,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,400,21.00,8400.00
+INV-003-2501,INV-003-2501-1,C003,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2502,INV-003-2502-1,C003,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2503,INV-003-2503-1,C003,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2504,INV-003-2504-1,C003,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2505,INV-003-2505-1,C003,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2506,INV-003-2506-1,C003,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2507,INV-003-2507-1,C003,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2508,INV-003-2508-1,C003,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2509,INV-003-2509-1,C003,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2510,INV-003-2510-1,C003,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2511,INV-003-2511-1,C003,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-003-2512,INV-003-2512-1,C003,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,120,26.00,3120.00
+INV-004-2501,INV-004-2501-1,C004,2025-02-01,2025-01,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2502,INV-004-2502-1,C004,2025-03-01,2025-02,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2503,INV-004-2503-1,C004,2025-04-01,2025-03,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2504,INV-004-2504-1,C004,2025-05-01,2025-04,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2505,INV-004-2505-1,C004,2025-06-01,2025-05,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2506,INV-004-2506-1,C004,2025-07-01,2025-06,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2507,INV-004-2507-1,C004,2025-08-01,2025-07,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2508,INV-004-2508-1,C004,2025-09-01,2025-08,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2509,INV-004-2509-1,C004,2025-10-01,2025-09,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2510,INV-004-2510-1,C004,2025-11-01,2025-10,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2511,INV-004-2511-1,C004,2025-12-01,2025-11,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-004-2512,INV-004-2512-1,C004,2026-01-01,2025-12,subscription,"Corvane Scheduler subscription (list $19.00, 15% discount)",300,16.15,4845.00
+INV-005-2501,INV-005-2501-1,C005,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2502,INV-005-2502-1,C005,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2503,INV-005-2503-1,C005,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2504,INV-005-2504-1,C005,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2505,INV-005-2505-1,C005,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2506,INV-005-2506-1,C005,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2507,INV-005-2507-1,C005,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2508,INV-005-2508-1,C005,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2509,INV-005-2509-1,C005,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2510,INV-005-2510-1,C005,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2511,INV-005-2511-1,C005,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-005-2512,INV-005-2512-1,C005,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,180,22.50,4050.00
+INV-006-2501,INV-006-2501-1,C006,2025-02-01,2025-01,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2502,INV-006-2502-1,C006,2025-03-01,2025-02,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2503,INV-006-2503-1,C006,2025-04-01,2025-03,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2504,INV-006-2504-1,C006,2025-05-01,2025-04,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2505,INV-006-2505-1,C006,2025-06-01,2025-05,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2506,INV-006-2506-1,C006,2025-07-01,2025-06,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2507,INV-006-2507-1,C006,2025-08-01,2025-07,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2508,INV-006-2508-1,C006,2025-09-01,2025-08,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2509,INV-006-2509-1,C006,2025-10-01,2025-09,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2510,INV-006-2510-1,C006,2025-11-01,2025-10,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2511,INV-006-2511-1,C006,2025-12-01,2025-11,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-006-2512,INV-006-2512-1,C006,2026-01-01,2025-12,subscription,"Corvane Scheduler subscription (list $20.00, 10% discount)",220,18.00,3960.00
+INV-007-2501,INV-007-2501-1,C007,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2502,INV-007-2502-1,C007,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2503,INV-007-2503-1,C007,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2504,INV-007-2504-1,C007,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2505,INV-007-2505-1,C007,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2506,INV-007-2506-1,C007,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2507,INV-007-2507-1,C007,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2508,INV-007-2508-1,C007,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2509,INV-007-2509-1,C007,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2510,INV-007-2510-1,C007,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2511,INV-007-2511-1,C007,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-007-2512,INV-007-2512-1,C007,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,350,17.00,5950.00
+INV-008-2501,INV-008-2501-1,C008,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2502,INV-008-2502-1,C008,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2503,INV-008-2503-1,C008,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2504,INV-008-2504-1,C008,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2505,INV-008-2505-1,C008,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2505,INV-008-2505-2,C008,2025-06-01,2025-05,overage,Authorized Users above committed quantity,13,26.40,343.20
+INV-008-2506,INV-008-2506-1,C008,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2506,INV-008-2506-2,C008,2025-07-01,2025-06,overage,Authorized Users above committed quantity,10,26.40,264.00
+INV-008-2507,INV-008-2507-1,C008,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2507,INV-008-2507-2,C008,2025-08-01,2025-07,overage,Authorized Users above committed quantity,15,26.40,396.00
+INV-008-2508,INV-008-2508-1,C008,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2508,INV-008-2508-2,C008,2025-09-01,2025-08,overage,Authorized Users above committed quantity,10,26.40,264.00
+INV-008-2509,INV-008-2509-1,C008,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2509,INV-008-2509-2,C008,2025-10-01,2025-09,overage,Authorized Users above committed quantity,25,26.40,660.00
+INV-008-2510,INV-008-2510-1,C008,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2510,INV-008-2510-2,C008,2025-11-01,2025-10,overage,Authorized Users above committed quantity,15,26.40,396.00
+INV-008-2511,INV-008-2511-1,C008,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2511,INV-008-2511-2,C008,2025-12-01,2025-11,overage,Authorized Users above committed quantity,10,26.40,264.00
+INV-008-2512,INV-008-2512-1,C008,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,150,24.00,3600.00
+INV-008-2512,INV-008-2512-2,C008,2026-01-01,2025-12,overage,Authorized Users above committed quantity,22,26.40,580.80
+INV-009-2501,INV-009-2501-1,C009,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2502,INV-009-2502-1,C009,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2503,INV-009-2503-1,C009,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2504,INV-009-2504-1,C009,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2505,INV-009-2505-1,C009,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2506,INV-009-2506-1,C009,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2507,INV-009-2507-1,C009,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2508,INV-009-2508-1,C009,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2509,INV-009-2509-1,C009,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2510,INV-009-2510-1,C009,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2511,INV-009-2511-1,C009,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-009-2512,INV-009-2512-1,C009,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,500,14.40,7200.00
+INV-010-2501,INV-010-2501-1,C010,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2502,INV-010-2502-1,C010,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2503,INV-010-2503-1,C010,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2504,INV-010-2504-1,C010,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2505,INV-010-2505-1,C010,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2506,INV-010-2506-1,C010,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2507,INV-010-2507-1,C010,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2508,INV-010-2508-1,C010,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2509,INV-010-2509-1,C010,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2510,INV-010-2510-1,C010,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2511,INV-010-2511-1,C010,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-010-2512,INV-010-2512-1,C010,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,260,23.00,5980.00
+INV-011-2501,INV-011-2501-1,C011,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,200,20.00,4000.00
+INV-011-2502,INV-011-2502-1,C011,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,200,20.00,4000.00
+INV-011-2503,INV-011-2503-1,C011,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,200,20.00,4000.00
+INV-011-2504,INV-011-2504-1,C011,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-011-2505,INV-011-2505-1,C011,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-011-2506,INV-011-2506-1,C011,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-011-2507,INV-011-2507-1,C011,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-011-2508,INV-011-2508-1,C011,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-011-2509,INV-011-2509-1,C011,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-011-2510,INV-011-2510-1,C011,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-011-2511,INV-011-2511-1,C011,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-011-2512,INV-011-2512-1,C011,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,200,21.00,4200.00
+INV-012-2501,INV-012-2501-1,C012,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2502,INV-012-2502-1,C012,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2503,INV-012-2503-1,C012,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2504,INV-012-2504-1,C012,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2505,INV-012-2505-1,C012,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2506,INV-012-2506-1,C012,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2507,INV-012-2507-1,C012,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2508,INV-012-2508-1,C012,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2509,INV-012-2509-1,C012,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2510,INV-012-2510-1,C012,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2511,INV-012-2511-1,C012,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-012-2512,INV-012-2512-1,C012,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,90,29.00,2610.00
+INV-013-2501,INV-013-2501-1,C013,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2502,INV-013-2502-1,C013,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2503,INV-013-2503-1,C013,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2504,INV-013-2504-1,C013,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2505,INV-013-2505-1,C013,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2506,INV-013-2506-1,C013,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2507,INV-013-2507-1,C013,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2508,INV-013-2508-1,C013,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2509,INV-013-2509-1,C013,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2510,INV-013-2510-1,C013,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2511,INV-013-2511-1,C013,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-013-2512,INV-013-2512-1,C013,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,310,18.00,5580.00
+INV-014-2501,INV-014-2501-1,C014,2025-02-01,2025-01,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2502,INV-014-2502-1,C014,2025-03-01,2025-02,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2503,INV-014-2503-1,C014,2025-04-01,2025-03,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2504,INV-014-2504-1,C014,2025-05-01,2025-04,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2505,INV-014-2505-1,C014,2025-06-01,2025-05,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2506,INV-014-2506-1,C014,2025-07-01,2025-06,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2507,INV-014-2507-1,C014,2025-08-01,2025-07,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2508,INV-014-2508-1,C014,2025-09-01,2025-08,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2509,INV-014-2509-1,C014,2025-10-01,2025-09,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2510,INV-014-2510-1,C014,2025-11-01,2025-10,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2511,INV-014-2511-1,C014,2025-12-01,2025-11,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-014-2512,INV-014-2512-1,C014,2026-01-01,2025-12,subscription,"Corvane Scheduler subscription (list $15.50, 12% discount)",600,13.64,8184.00
+INV-015-2501,INV-015-2501-1,C015,2025-02-01,2025-01,subscription,"Corvane Scheduler subscription (list $19.50, 10% discount)",280,17.55,4914.00
+INV-015-2502,INV-015-2502-1,C015,2025-03-01,2025-02,subscription,"Corvane Scheduler subscription (list $19.50, 10% discount)",280,17.55,4914.00
+INV-015-2503,INV-015-2503-1,C015,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2504,INV-015-2504-1,C015,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2505,INV-015-2505-1,C015,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2506,INV-015-2506-1,C015,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2507,INV-015-2507-1,C015,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2508,INV-015-2508-1,C015,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2509,INV-015-2509-1,C015,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2510,INV-015-2510-1,C015,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2511,INV-015-2511-1,C015,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-015-2512,INV-015-2512-1,C015,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,280,19.50,5460.00
+INV-016-2501,INV-016-2501-1,C016,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2502,INV-016-2502-1,C016,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2503,INV-016-2503-1,C016,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2504,INV-016-2504-1,C016,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2505,INV-016-2505-1,C016,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2506,INV-016-2506-1,C016,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2507,INV-016-2507-1,C016,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2508,INV-016-2508-1,C016,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2509,INV-016-2509-1,C016,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2510,INV-016-2510-1,C016,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2511,INV-016-2511-1,C016,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-016-2512,INV-016-2512-1,C016,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,140,27.00,3780.00
+INV-017-2501,INV-017-2501-1,C017,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,450,18.00,8100.00
+INV-017-2502,INV-017-2502-1,C017,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,450,18.00,8100.00
+INV-017-2503,INV-017-2503-1,C017,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,450,18.00,8100.00
+INV-017-2504,INV-017-2504-1,C017,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,450,18.00,8100.00
+INV-017-2505,INV-017-2505-1,C017,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,450,18.00,8100.00
+INV-017-2506,INV-017-2506-1,C017,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,450,18.00,8100.00
+INV-017-2507,INV-017-2507-1,C017,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,400,16.00,6400.00
+INV-017-2508,INV-017-2508-1,C017,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,400,16.00,6400.00
+INV-017-2509,INV-017-2509-1,C017,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,400,16.00,6400.00
+INV-017-2510,INV-017-2510-1,C017,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,400,16.00,6400.00
+INV-017-2511,INV-017-2511-1,C017,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,400,16.00,6400.00
+INV-017-2512,INV-017-2512-1,C017,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,400,16.00,6400.00
+INV-018-2501,INV-018-2501-1,C018,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,330,21.50,7095.00
+INV-018-2502,INV-018-2502-1,C018,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,330,21.50,7095.00
+INV-018-2503,INV-018-2503-1,C018,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,330,21.50,7095.00
+INV-018-2504,INV-018-2504-1,C018,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,330,21.50,7095.00
+INV-018-2505,INV-018-2505-1,C018,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,330,21.50,7095.00
+INV-018-2506,INV-018-2506-1,C018,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,330,21.50,7095.00
+INV-018-2507,INV-018-2507-1,C018,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,330,19.50,6435.00
+INV-018-2508,INV-018-2508-1,C018,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,330,19.50,6435.00
+INV-018-2509,INV-018-2509-1,C018,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,330,19.50,6435.00
+INV-018-2510,INV-018-2510-1,C018,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,330,19.50,6435.00
+INV-018-2511,INV-018-2511-1,C018,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,330,19.50,6435.00
+INV-018-2512,INV-018-2512-1,C018,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,330,19.50,6435.00
+INV-019-2501,INV-019-2501-1,C019,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2502,INV-019-2502-1,C019,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2503,INV-019-2503-1,C019,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2504,INV-019-2504-1,C019,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2505,INV-019-2505-1,C019,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2506,INV-019-2506-1,C019,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2507,INV-019-2507-1,C019,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2508,INV-019-2508-1,C019,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2509,INV-019-2509-1,C019,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2510,INV-019-2510-1,C019,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2511,INV-019-2511-1,C019,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-019-2512,INV-019-2512-1,C019,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,75,31.00,2325.00
+INV-020-2501,INV-020-2501-1,C020,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2502,INV-020-2502-1,C020,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2503,INV-020-2503-1,C020,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2504,INV-020-2504-1,C020,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2505,INV-020-2505-1,C020,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2506,INV-020-2506-1,C020,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2507,INV-020-2507-1,C020,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2508,INV-020-2508-1,C020,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2509,INV-020-2509-1,C020,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2510,INV-020-2510-1,C020,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2511,INV-020-2511-1,C020,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-020-2512,INV-020-2512-1,C020,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,520,16.50,8580.00
+INV-021-2501,INV-021-2501-1,C021,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2502,INV-021-2502-1,C021,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2503,INV-021-2503-1,C021,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2504,INV-021-2504-1,C021,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2505,INV-021-2505-1,C021,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2506,INV-021-2506-1,C021,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2507,INV-021-2507-1,C021,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2508,INV-021-2508-1,C021,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2509,INV-021-2509-1,C021,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2510,INV-021-2510-1,C021,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2511,INV-021-2511-1,C021,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-021-2512,INV-021-2512-1,C021,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,240,21.00,5040.00
+INV-022-2501,INV-022-2501-1,C022,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2502,INV-022-2502-1,C022,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2503,INV-022-2503-1,C022,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2504,INV-022-2504-1,C022,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2505,INV-022-2505-1,C022,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2505,INV-022-2505-2,C022,2025-06-01,2025-05,overage,Authorized Users above committed quantity,24,19.25,462.00
+INV-022-2506,INV-022-2506-1,C022,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2506,INV-022-2506-2,C022,2025-07-01,2025-06,overage,Authorized Users above committed quantity,25,19.25,481.25
+INV-022-2507,INV-022-2507-1,C022,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2507,INV-022-2507-2,C022,2025-08-01,2025-07,overage,Authorized Users above committed quantity,67,19.25,1289.75
+INV-022-2508,INV-022-2508-1,C022,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2509,INV-022-2509-1,C022,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2510,INV-022-2510-1,C022,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2511,INV-022-2511-1,C022,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-022-2512,INV-022-2512-1,C022,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,380,17.50,6650.00
+INV-023-2506,INV-023-2506-1,C023,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,160,23.50,3760.00
+INV-023-2507,INV-023-2507-1,C023,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,160,23.50,3760.00
+INV-023-2508,INV-023-2508-1,C023,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,160,23.50,3760.00
+INV-023-2509,INV-023-2509-1,C023,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,160,23.50,3760.00
+INV-023-2510,INV-023-2510-1,C023,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,160,23.50,3760.00
+INV-023-2511,INV-023-2511-1,C023,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,160,23.50,3760.00
+INV-023-2512,INV-023-2512-1,C023,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,160,23.50,3760.00
+INV-024-2501,INV-024-2501-1,C024,2025-02-01,2025-01,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2502,INV-024-2502-1,C024,2025-03-01,2025-02,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2503,INV-024-2503-1,C024,2025-04-01,2025-03,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2504,INV-024-2504-1,C024,2025-05-01,2025-04,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2505,INV-024-2505-1,C024,2025-06-01,2025-05,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2506,INV-024-2506-1,C024,2025-07-01,2025-06,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2507,INV-024-2507-1,C024,2025-08-01,2025-07,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2508,INV-024-2508-1,C024,2025-09-01,2025-08,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2509,INV-024-2509-1,C024,2025-10-01,2025-09,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2510,INV-024-2510-1,C024,2025-11-01,2025-10,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2511,INV-024-2511-1,C024,2025-12-01,2025-11,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-024-2512,INV-024-2512-1,C024,2026-01-01,2025-12,subscription,"Corvane Scheduler subscription (list $22.00, 20% discount)",210,17.60,3696.00
+INV-025-2501,INV-025-2501-1,C025,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2502,INV-025-2502-1,C025,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2503,INV-025-2503-1,C025,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2504,INV-025-2504-1,C025,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2505,INV-025-2505-1,C025,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2506,INV-025-2506-1,C025,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2507,INV-025-2507-1,C025,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2508,INV-025-2508-1,C025,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2509,INV-025-2509-1,C025,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2510,INV-025-2510-1,C025,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2511,INV-025-2511-1,C025,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-025-2512,INV-025-2512-1,C025,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,270,20.50,5535.00
+INV-026-2501,INV-026-2501-1,C026,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2502,INV-026-2502-1,C026,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2503,INV-026-2503-1,C026,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2504,INV-026-2504-1,C026,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2505,INV-026-2505-1,C026,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2506,INV-026-2506-1,C026,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2507,INV-026-2507-1,C026,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2508,INV-026-2508-1,C026,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2509,INV-026-2509-1,C026,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2510,INV-026-2510-1,C026,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2511,INV-026-2511-1,C026,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-026-2512,INV-026-2512-1,C026,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,190,25.00,4750.00
+INV-027-2501,INV-027-2501-1,C027,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2502,INV-027-2502-1,C027,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2503,INV-027-2503-1,C027,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2504,INV-027-2504-1,C027,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2505,INV-027-2505-1,C027,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2505,INV-027-2505-2,C027,2025-06-01,2025-05,overage,Authorized Users above committed quantity,19,30.80,585.20
+INV-027-2506,INV-027-2506-1,C027,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2506,INV-027-2506-2,C027,2025-07-01,2025-06,overage,Authorized Users above committed quantity,16,30.80,492.80
+INV-027-2507,INV-027-2507-1,C027,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2507,INV-027-2507-2,C027,2025-08-01,2025-07,overage,Authorized Users above committed quantity,12,30.80,369.60
+INV-027-2508,INV-027-2508-1,C027,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2508,INV-027-2508-2,C027,2025-09-01,2025-08,overage,Authorized Users above committed quantity,13,30.80,400.40
+INV-027-2509,INV-027-2509-1,C027,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2509,INV-027-2509-2,C027,2025-10-01,2025-09,overage,Authorized Users above committed quantity,19,30.80,585.20
+INV-027-2510,INV-027-2510-1,C027,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2510,INV-027-2510-2,C027,2025-11-01,2025-10,overage,Authorized Users above committed quantity,6,30.80,184.80
+INV-027-2511,INV-027-2511-1,C027,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2511,INV-027-2511-2,C027,2025-12-01,2025-11,overage,Authorized Users above committed quantity,9,30.80,277.20
+INV-027-2512,INV-027-2512-1,C027,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,110,28.00,3080.00
+INV-027-2512,INV-027-2512-2,C027,2026-01-01,2025-12,overage,Authorized Users above committed quantity,18,30.80,554.40
+INV-028-2501,INV-028-2501-1,C028,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2502,INV-028-2502-1,C028,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2503,INV-028-2503-1,C028,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2504,INV-028-2504-1,C028,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2505,INV-028-2505-1,C028,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2506,INV-028-2506-1,C028,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2507,INV-028-2507-1,C028,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2508,INV-028-2508-1,C028,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2509,INV-028-2509-1,C028,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2510,INV-028-2510-1,C028,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2511,INV-028-2511-1,C028,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-028-2512,INV-028-2512-1,C028,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,95,30.00,2850.00
+INV-029-2503,INV-029-2503-1,C029,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2504,INV-029-2504-1,C029,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2505,INV-029-2505-1,C029,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2506,INV-029-2506-1,C029,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2507,INV-029-2507-1,C029,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2508,INV-029-2508-1,C029,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2509,INV-029-2509-1,C029,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2510,INV-029-2510-1,C029,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2511,INV-029-2511-1,C029,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-029-2512,INV-029-2512-1,C029,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,230,19.00,4370.00
+INV-030-2501,INV-030-2501-1,C030,2025-02-01,2025-01,subscription,Corvane Scheduler subscription,420,17.00,7140.00
+INV-030-2502,INV-030-2502-1,C030,2025-03-01,2025-02,subscription,Corvane Scheduler subscription,420,17.00,7140.00
+INV-030-2503,INV-030-2503-1,C030,2025-04-01,2025-03,subscription,Corvane Scheduler subscription,420,17.00,7140.00
+INV-030-2504,INV-030-2504-1,C030,2025-05-01,2025-04,subscription,Corvane Scheduler subscription,420,17.00,7140.00
+INV-030-2505,INV-030-2505-1,C030,2025-06-01,2025-05,subscription,Corvane Scheduler subscription,420,17.00,7140.00
+INV-030-2506,INV-030-2506-1,C030,2025-07-01,2025-06,subscription,Corvane Scheduler subscription,420,17.00,7140.00
+INV-030-2507,INV-030-2507-1,C030,2025-08-01,2025-07,subscription,Corvane Scheduler subscription,420,17.00,7140.00
+INV-030-2508,INV-030-2508-1,C030,2025-09-01,2025-08,subscription,Corvane Scheduler subscription,420,17.51,7354.20
+INV-030-2509,INV-030-2509-1,C030,2025-10-01,2025-09,subscription,Corvane Scheduler subscription,420,17.51,7354.20
+INV-030-2510,INV-030-2510-1,C030,2025-11-01,2025-10,subscription,Corvane Scheduler subscription,420,17.51,7354.20
+INV-030-2511,INV-030-2511-1,C030,2025-12-01,2025-11,subscription,Corvane Scheduler subscription,420,17.51,7354.20
+INV-030-2512,INV-030-2512-1,C030,2026-01-01,2025-12,subscription,Corvane Scheduler subscription,420,17.51,7354.20

@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+runs/*/2026*/
+runs/latest.json
+runs/smoke/
+v1/runs/
+runs/2026*/

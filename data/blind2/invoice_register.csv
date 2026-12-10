@@ -1,0 +1,226 @@
+invoice_number,line,invoice_date,customer_id,customer_name,item,description,quantity,rate,months,amount,service_start,service_end,terms
+INV-70057,1,2024-06-01,CUS-9031,Pemberton Security LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,500,28.50,12,171000.00,2024-06-01,2025-05-31,Net 45
+INV-70073,1,2024-11-01,CUS-5335,Kingfisher Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,13.50,3,9315.00,2024-11-01,2025-01-31,Net 45
+INV-70169,1,2024-11-01,CUS-6525,Honeywood Childcare LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (20% promotional discount),80,9.60,3,2304.00,2024-11-01,2025-01-31,Net 45
+INV-70089,1,2024-12-01,CUS-8931,ASHCOMBE SENIOR LIVING CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,170,22.50,3,11475.00,2024-12-01,2025-02-28,Net 30
+INV-70102,1,2024-12-01,CUS-1169,Millbrook Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,390,16.50,3,19305.00,2024-12-01,2025-02-28,Net 30
+INV-70150,1,2024-12-01,CUS-3606,Varley Freight Lines Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,320,12.00,3,11520.00,2024-12-01,2025-02-28,Net 30
+INV-70161,1,2024-12-01,CUS-5489,Thornbury Assisted Living Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,12.50,3,2625.00,2024-12-01,2025-02-28,Net 30
+INV-70252,1,2024-12-01,CUS-8618,LANGFORD DISTRIBUTION GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,290,17.50,3,15225.00,2024-12-01,2025-02-28,Net 30
+INV-70302,1,2024-12-01,CUS-5233,Wexford Home Health Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,500,19.00,3,28500.00,2024-12-01,2025-02-28,Net 30
+INV-70331,1,2024-12-01,CUS-1830,Crestview Orthodontic Partners Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,18.00,3,9720.00,2024-12-01,2025-02-28,Net 45
+INV-70349,1,2024-12-01,CUS-7607,Kestrel Staffing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (20% promotional discount),240,20.80,3,14976.00,2024-12-01,2025-02-28,Net 30
+INV-70001,1,2025-01-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-01-01,2025-01-31,Net 30
+INV-70019,1,2025-01-01,CUS-2034,Ridgeway Cleaning Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,380,19.00,3,21660.00,2025-01-01,2025-03-31,Net 45
+INV-70030,1,2025-01-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-01-01,2025-01-31,Net 45
+INV-70047,1,2025-01-01,CUS-3041,Bellmont Restaurants LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,28.00,3,31080.00,2025-01-01,2025-03-31,Net 45
+INV-70110,1,2025-01-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-01-01,2025-01-31,Net 45
+INV-70130,1,2025-01-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-01-01,2025-01-31,Net 30
+INV-70178,1,2025-01-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-01-01,2025-01-31,Net 30
+INV-70196,1,2025-01-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-01-01,2025-01-31,Net 30
+INV-70213,1,2025-01-01,CUS-8339,Westerly Transit Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,210,27.50,3,17325.00,2025-01-01,2025-03-31,Net 45
+INV-70224,1,2025-01-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-01-01,2025-01-31,Net 30
+INV-70241,1,2025-01-01,CUS-5110,Tanner Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,150,17.00,3,7650.00,2025-01-01,2025-03-31,Net 30
+INV-70264,1,2025-01-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-01-01,2025-01-31,Net 30
+INV-70284,1,2025-01-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-01-01,2025-01-31,Net 30
+INV-70311,1,2025-01-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-01-01,2025-01-31,Net 45
+INV-70340,1,2025-01-01,CUS-3675,Coldharbour Clinics LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,310,19.00,3,17670.00,2025-01-01,2025-03-31,Net 30
+INV-70364,1,2025-01-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-01-01,2025-01-31,Net 45
+INV-70380,1,2025-01-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-01-01,2025-01-31,Net 30
+INV-70002,1,2025-02-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-02-01,2025-02-28,Net 30
+INV-70031,1,2025-02-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-02-01,2025-02-28,Net 45
+INV-70066,1,2025-02-01,CUS-8800,Seabrook Marinas LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,450,12.00,3,16200.00,2025-02-01,2025-04-30,Net 30
+INV-70074,1,2025-02-01,CUS-5335,Kingfisher Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,13.50,3,9315.00,2025-02-01,2025-04-30,Net 45
+INV-70111,1,2025-02-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-02-01,2025-02-28,Net 45
+INV-70131,1,2025-02-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-02-01,2025-02-28,Net 30
+INV-70170,1,2025-02-01,CUS-6525,Honeywood Childcare LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (20% promotional discount),80,9.60,3,2304.00,2025-02-01,2025-04-30,Net 45
+INV-70179,1,2025-02-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-02-01,2025-02-28,Net 30
+INV-70197,1,2025-02-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-02-01,2025-02-28,Net 30
+INV-70225,1,2025-02-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-02-01,2025-02-28,Net 30
+INV-70265,1,2025-02-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-02-01,2025-02-28,Net 30
+INV-70285,1,2025-02-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-02-01,2025-02-28,Net 30
+INV-70312,1,2025-02-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-02-01,2025-02-28,Net 45
+INV-70365,1,2025-02-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-02-01,2025-02-28,Net 45
+INV-70381,1,2025-02-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-02-01,2025-02-28,Net 30
+INV-70003,1,2025-03-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-03-01,2025-03-31,Net 30
+INV-70032,1,2025-03-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-03-01,2025-03-31,Net 45
+INV-70090,1,2025-03-01,CUS-8931,ASHCOMBE SENIOR LIVING CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,170,22.50,3,11475.00,2025-03-01,2025-05-31,Net 30
+INV-70103,1,2025-03-01,CUS-1169,Millbrook Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,390,16.50,3,19305.00,2025-03-01,2025-05-31,Net 30
+INV-70112,1,2025-03-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-03-01,2025-03-31,Net 45
+INV-70132,1,2025-03-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-03-01,2025-03-31,Net 30
+INV-70151,1,2025-03-01,CUS-3606,Varley Freight Lines Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,320,12.00,3,11520.00,2025-03-01,2025-05-31,Net 30
+INV-70162,1,2025-03-01,CUS-5489,Thornbury Assisted Living Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,12.50,3,2625.00,2025-03-01,2025-05-31,Net 30
+INV-70180,1,2025-03-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-03-01,2025-03-31,Net 30
+INV-70198,1,2025-03-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-03-01,2025-03-31,Net 30
+INV-70226,1,2025-03-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-03-01,2025-03-31,Net 30
+INV-70253,1,2025-03-01,CUS-8618,LANGFORD DISTRIBUTION GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,290,17.50,3,15225.00,2025-03-01,2025-05-31,Net 30
+INV-70266,1,2025-03-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-03-01,2025-03-31,Net 30
+INV-70286,1,2025-03-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-03-01,2025-03-31,Net 30
+INV-70303,1,2025-03-01,CUS-5233,Wexford Home Health Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,500,19.00,3,28500.00,2025-03-01,2025-05-31,Net 30
+INV-70313,1,2025-03-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-03-01,2025-03-31,Net 45
+INV-70332,1,2025-03-01,CUS-1830,Crestview Orthodontic Partners Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,18.00,3,9720.00,2025-03-01,2025-05-31,Net 45
+INV-70350,1,2025-03-01,CUS-7607,Kestrel Staffing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (20% promotional discount),240,20.80,3,14976.00,2025-03-01,2025-05-31,Net 30
+INV-70366,1,2025-03-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-03-01,2025-03-31,Net 45
+INV-70382,1,2025-03-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-03-01,2025-03-31,Net 30
+INV-70004,1,2025-04-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-04-01,2025-04-30,Net 30
+INV-70020,1,2025-04-01,CUS-2034,Ridgeway Cleaning Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,380,19.00,3,21660.00,2025-04-01,2025-06-30,Net 45
+INV-70033,1,2025-04-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-04-01,2025-04-30,Net 45
+INV-70048,1,2025-04-01,CUS-3041,Bellmont Restaurants LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,28.00,3,31080.00,2025-04-01,2025-06-30,Net 45
+INV-70113,1,2025-04-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-04-01,2025-04-30,Net 45
+INV-70133,1,2025-04-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-04-01,2025-04-30,Net 30
+INV-70181,1,2025-04-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-04-01,2025-04-30,Net 30
+INV-70199,1,2025-04-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-04-01,2025-04-30,Net 30
+INV-70214,1,2025-04-01,CUS-8339,Westerly Transit Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,210,27.50,3,17325.00,2025-04-01,2025-06-30,Net 45
+INV-70227,1,2025-04-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-04-01,2025-04-30,Net 30
+INV-70242,1,2025-04-01,CUS-5110,Tanner Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,150,16.00,3,7200.00,2025-04-01,2025-06-30,Net 30
+INV-70267,1,2025-04-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-04-01,2025-04-30,Net 30
+INV-70287,1,2025-04-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-04-01,2025-04-30,Net 30
+INV-70314,1,2025-04-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-04-01,2025-04-30,Net 45
+INV-70341,1,2025-04-01,CUS-3675,Coldharbour Clinics LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,310,19.00,3,17670.00,2025-04-01,2025-06-30,Net 30
+INV-70367,1,2025-04-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-04-01,2025-04-30,Net 45
+INV-70383,1,2025-04-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-04-01,2025-04-30,Net 30
+INV-70005,1,2025-05-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-05-01,2025-05-31,Net 30
+INV-70034,1,2025-05-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-05-01,2025-05-31,Net 45
+INV-70067,1,2025-05-01,CUS-8800,Seabrook Marinas LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,450,12.00,3,16200.00,2025-05-01,2025-07-31,Net 30
+INV-70075,1,2025-05-01,CUS-5335,Kingfisher Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,13.50,3,9315.00,2025-05-01,2025-07-31,Net 45
+INV-70075,2,2025-05-01,CUS-5335,Kingfisher Partners Holdings LLC,CVN-ANL,Corvane Analytics Add-On,210,5.00,3,3150.00,2025-05-01,2025-07-31,Net 45
+INV-70114,1,2025-05-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-05-01,2025-05-31,Net 45
+INV-70134,1,2025-05-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-05-01,2025-05-31,Net 30
+INV-70171,1,2025-05-01,CUS-6525,Honeywood Childcare LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (20% promotional discount),80,9.60,3,2304.00,2025-05-01,2025-07-31,Net 45
+INV-70182,1,2025-05-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-05-01,2025-05-31,Net 30
+INV-70200,1,2025-05-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-05-01,2025-05-31,Net 30
+INV-70228,1,2025-05-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-05-01,2025-05-31,Net 30
+INV-70268,1,2025-05-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-05-01,2025-05-31,Net 30
+INV-70288,1,2025-05-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-05-01,2025-05-31,Net 30
+INV-70315,1,2025-05-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-05-01,2025-05-31,Net 45
+INV-70368,1,2025-05-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-05-01,2025-05-31,Net 45
+INV-70384,1,2025-05-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-05-01,2025-05-31,Net 30
+INV-70006,1,2025-06-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-06-01,2025-06-30,Net 30
+INV-70035,1,2025-06-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-06-01,2025-06-30,Net 45
+INV-70058,1,2025-06-01,CUS-9031,Pemberton Security LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,500,28.50,12,171000.00,2025-06-01,2026-05-31,Net 45
+INV-70091,1,2025-06-01,CUS-8931,ASHCOMBE SENIOR LIVING CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,170,22.50,3,11475.00,2025-06-01,2025-08-31,Net 30
+INV-70104,1,2025-06-01,CUS-1169,Millbrook Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,390,16.50,3,19305.00,2025-06-01,2025-08-31,Net 30
+INV-70115,1,2025-06-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-06-01,2025-06-30,Net 45
+INV-70135,1,2025-06-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-06-01,2025-06-30,Net 30
+INV-70152,1,2025-06-01,CUS-3606,Varley Freight Lines Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,320,12.00,3,11520.00,2025-06-01,2025-08-31,Net 30
+INV-70163,1,2025-06-01,CUS-5489,Thornbury Assisted Living Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,12.50,3,2625.00,2025-06-01,2025-08-31,Net 30
+INV-70183,1,2025-06-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-06-01,2025-06-30,Net 30
+INV-70201,1,2025-06-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-06-01,2025-06-30,Net 30
+INV-70229,1,2025-06-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-06-01,2025-06-30,Net 30
+INV-70254,1,2025-06-01,CUS-8618,LANGFORD DISTRIBUTION GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,290,17.50,3,15225.00,2025-06-01,2025-08-31,Net 30
+INV-70269,1,2025-06-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-06-01,2025-06-30,Net 30
+INV-70289,1,2025-06-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-06-01,2025-06-30,Net 30
+INV-70304,1,2025-06-01,CUS-5233,Wexford Home Health Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,500,19.00,3,28500.00,2025-06-01,2025-08-31,Net 30
+INV-70316,1,2025-06-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-06-01,2025-06-30,Net 45
+INV-70333,1,2025-06-01,CUS-1830,Crestview Orthodontic Partners Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,18.00,3,9720.00,2025-06-01,2025-08-31,Net 45
+INV-70351,1,2025-06-01,CUS-7607,Kestrel Staffing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (20% promotional discount),240,20.80,3,14976.00,2025-06-01,2025-08-31,Net 30
+INV-70369,1,2025-06-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-06-01,2025-06-30,Net 45
+INV-70385,1,2025-06-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-06-01,2025-06-30,Net 30
+INV-70007,1,2025-07-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-07-01,2025-07-31,Net 30
+INV-70021,1,2025-07-01,CUS-2034,Ridgeway Cleaning Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,380,19.00,3,21660.00,2025-07-01,2025-09-30,Net 45
+INV-70036,1,2025-07-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-07-01,2025-07-31,Net 45
+INV-70049,1,2025-07-01,CUS-3041,Bellmont Restaurants LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,30.50,3,33855.00,2025-07-01,2025-09-30,Net 45
+INV-70081,1,2025-07-01,CUS-5287,Brackenridge Hotels Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,17.00,3,26010.00,2025-07-01,2025-09-30,Net 30
+INV-70081,2,2025-07-01,CUS-5287,Brackenridge Hotels Inc,CVN-IMPL,Implementation Services,1,9500.00,0,9500.00,2025-07-01,2025-07-01,Net 30
+INV-70116,1,2025-07-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-07-01,2025-07-31,Net 45
+INV-70136,1,2025-07-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-07-01,2025-07-31,Net 30
+INV-70184,1,2025-07-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-07-01,2025-07-31,Net 30
+INV-70202,1,2025-07-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-07-01,2025-07-31,Net 30
+INV-70215,1,2025-07-01,CUS-8339,Westerly Transit Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,210,27.50,3,17325.00,2025-07-01,2025-09-30,Net 45
+INV-70230,1,2025-07-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-07-01,2025-07-31,Net 30
+INV-70243,1,2025-07-01,CUS-5110,Tanner Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,150,16.00,3,7200.00,2025-07-01,2025-09-30,Net 30
+INV-70270,1,2025-07-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-07-01,2025-07-31,Net 30
+INV-70290,1,2025-07-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-07-01,2025-07-31,Net 30
+INV-70317,1,2025-07-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-07-01,2025-07-31,Net 45
+INV-70342,1,2025-07-01,CUS-3675,Coldharbour Clinics LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,310,19.00,3,17670.00,2025-07-01,2025-09-30,Net 30
+INV-70370,1,2025-07-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-07-01,2025-07-31,Net 45
+INV-70386,1,2025-07-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-07-01,2025-07-31,Net 30
+INV-70008,1,2025-08-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-08-01,2025-08-31,Net 30
+INV-70037,1,2025-08-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-08-01,2025-08-31,Net 45
+INV-70068,1,2025-08-01,CUS-8800,Seabrook Marinas LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,450,12.00,3,16200.00,2025-08-01,2025-10-31,Net 30
+INV-70076,1,2025-08-01,CUS-5335,Kingfisher Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,13.50,3,9315.00,2025-08-01,2025-10-31,Net 45
+INV-70076,2,2025-08-01,CUS-5335,Kingfisher Partners Holdings LLC,CVN-ANL,Corvane Analytics Add-On,210,5.00,3,3150.00,2025-08-01,2025-10-31,Net 45
+INV-70117,1,2025-08-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-08-01,2025-08-31,Net 45
+INV-70137,1,2025-08-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-08-01,2025-08-31,Net 30
+INV-70172,1,2025-08-01,CUS-6525,Honeywood Childcare LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (20% promotional discount),80,9.60,3,2304.00,2025-08-01,2025-10-31,Net 45
+INV-70185,1,2025-08-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-08-01,2025-08-31,Net 30
+INV-70203,1,2025-08-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-08-01,2025-08-31,Net 30
+INV-70231,1,2025-08-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-08-01,2025-08-31,Net 30
+INV-70271,1,2025-08-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-08-01,2025-08-31,Net 30
+INV-70291,1,2025-08-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-08-01,2025-08-31,Net 30
+INV-70318,1,2025-08-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-08-01,2025-08-31,Net 45
+INV-70371,1,2025-08-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-08-01,2025-08-31,Net 45
+INV-70387,1,2025-08-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-08-01,2025-08-31,Net 30
+INV-70009,1,2025-09-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-09-01,2025-09-30,Net 30
+INV-70038,1,2025-09-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-09-01,2025-09-30,Net 45
+INV-70092,1,2025-09-01,CUS-8931,ASHCOMBE SENIOR LIVING CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,170,22.50,3,11475.00,2025-09-01,2025-11-30,Net 30
+INV-70105,1,2025-09-01,CUS-1169,Millbrook Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,390,16.50,3,19305.00,2025-09-01,2025-11-30,Net 30
+INV-70118,1,2025-09-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.50,1,3565.00,2025-09-01,2025-09-30,Net 45
+INV-70138,1,2025-09-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-09-01,2025-09-30,Net 30
+INV-70153,1,2025-09-01,CUS-3606,Varley Freight Lines Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,320,12.00,3,11520.00,2025-09-01,2025-11-30,Net 30
+INV-70164,1,2025-09-01,CUS-5489,Thornbury Assisted Living Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,12.50,3,2625.00,2025-09-01,2025-11-30,Net 30
+INV-70186,1,2025-09-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (10% promotional discount),200,19.80,1,3960.00,2025-09-01,2025-09-30,Net 30
+INV-70204,1,2025-09-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-09-01,2025-09-30,Net 30
+INV-70232,1,2025-09-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-09-01,2025-09-30,Net 30
+INV-70255,1,2025-09-01,CUS-8618,LANGFORD DISTRIBUTION GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,290,17.50,3,15225.00,2025-09-01,2025-11-30,Net 30
+INV-70272,1,2025-09-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-09-01,2025-09-30,Net 30
+INV-70292,1,2025-09-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-09-01,2025-09-30,Net 30
+INV-70305,1,2025-09-01,CUS-5233,Wexford Home Health Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,500,19.00,3,28500.00,2025-09-01,2025-11-30,Net 30
+INV-70319,1,2025-09-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-09-01,2025-09-30,Net 45
+INV-70334,1,2025-09-01,CUS-1830,Crestview Orthodontic Partners Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,18.00,3,9720.00,2025-09-01,2025-11-30,Net 45
+INV-70352,1,2025-09-01,CUS-7607,Kestrel Staffing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (20% promotional discount),240,20.80,3,14976.00,2025-09-01,2025-11-30,Net 30
+INV-70372,1,2025-09-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-09-01,2025-09-30,Net 45
+INV-70388,1,2025-09-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-09-01,2025-09-30,Net 30
+INV-70010,1,2025-10-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-10-01,2025-10-31,Net 30
+INV-70022,1,2025-10-01,CUS-2034,Ridgeway Cleaning Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,380,19.00,3,21660.00,2025-10-01,2025-12-31,Net 45
+INV-70039,1,2025-10-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-10-01,2025-10-31,Net 45
+INV-70050,1,2025-10-01,CUS-3041,Bellmont Restaurants LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,370,30.50,3,33855.00,2025-10-01,2025-12-31,Net 45
+INV-70082,1,2025-10-01,CUS-5287,Brackenridge Hotels Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,17.00,3,26010.00,2025-10-01,2025-12-31,Net 30
+INV-70119,1,2025-10-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.97,1,3673.10,2025-10-01,2025-10-31,Net 45
+INV-70139,1,2025-10-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-10-01,2025-10-31,Net 30
+INV-70187,1,2025-10-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,200,22.00,1,4400.00,2025-10-01,2025-10-31,Net 30
+INV-70205,1,2025-10-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-10-01,2025-10-31,Net 30
+INV-70233,1,2025-10-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-10-01,2025-10-31,Net 30
+INV-70244,1,2025-10-01,CUS-5110,Tanner Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,150,16.00,3,7200.00,2025-10-01,2025-12-31,Net 30
+INV-70273,1,2025-10-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-10-01,2025-10-31,Net 30
+INV-70293,1,2025-10-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-10-01,2025-10-31,Net 30
+INV-70320,1,2025-10-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-10-01,2025-10-31,Net 45
+INV-70343,1,2025-10-01,CUS-3675,Coldharbour Clinics LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,310,19.00,3,17670.00,2025-10-01,2025-12-31,Net 30
+INV-70373,1,2025-10-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-10-01,2025-10-31,Net 45
+INV-70389,1,2025-10-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-10-01,2025-10-31,Net 30
+INV-70011,1,2025-11-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-11-01,2025-11-30,Net 30
+INV-70040,1,2025-11-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-11-01,2025-11-30,Net 45
+INV-70069,1,2025-11-01,CUS-8800,Seabrook Marinas LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,450,12.00,3,16200.00,2025-11-01,2026-01-31,Net 30
+INV-70077,1,2025-11-01,CUS-5335,Kingfisher Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,13.50,3,9315.00,2025-11-01,2026-01-31,Net 45
+INV-70077,2,2025-11-01,CUS-5335,Kingfisher Partners Holdings LLC,CVN-ANL,Corvane Analytics Add-On,210,5.00,3,3150.00,2025-11-01,2026-01-31,Net 45
+INV-70120,1,2025-11-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.97,1,3673.10,2025-11-01,2025-11-30,Net 45
+INV-70140,1,2025-11-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-11-01,2025-11-30,Net 30
+INV-70173,1,2025-11-01,CUS-6525,Honeywood Childcare LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (20% promotional discount),80,9.60,3,2304.00,2025-11-01,2026-01-31,Net 45
+INV-70188,1,2025-11-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,200,22.00,1,4400.00,2025-11-01,2025-11-30,Net 30
+INV-70206,1,2025-11-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-11-01,2025-11-30,Net 30
+INV-70234,1,2025-11-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-11-01,2025-11-30,Net 30
+INV-70274,1,2025-11-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-11-01,2025-11-30,Net 30
+INV-70294,1,2025-11-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-11-01,2025-11-30,Net 30
+INV-70321,1,2025-11-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-11-01,2025-11-30,Net 45
+INV-70374,1,2025-11-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-11-01,2025-11-30,Net 45
+INV-70390,1,2025-11-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-11-01,2025-11-30,Net 30
+INV-70012,1,2025-12-01,CUS-7049,Calloway Partners Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,510,16.00,1,8160.00,2025-12-01,2025-12-31,Net 30
+INV-70041,1,2025-12-01,CUS-7204,Gresham Operating Holdings LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,510,26.00,1,13260.00,2025-12-01,2025-12-31,Net 45
+INV-70093,1,2025-12-01,CUS-8931,ASHCOMBE SENIOR LIVING CORP,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,170,22.50,3,11475.00,2025-12-01,2026-02-28,Net 30
+INV-70106,1,2025-12-01,CUS-1169,Millbrook Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,390,16.50,3,19305.00,2025-12-01,2026-02-28,Net 30
+INV-70121,1,2025-12-01,CUS-1515,Elmstead Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,230,15.97,1,3673.10,2025-12-01,2025-12-31,Net 45
+INV-70141,1,2025-12-01,CUS-5154,FAIRLEIGH PHYSICAL THERAPY GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,490,12.00,1,5880.00,2025-12-01,2025-12-31,Net 30
+INV-70154,1,2025-12-01,CUS-3606,Varley Freight Lines Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,320,12.00,3,11520.00,2025-12-01,2026-02-28,Net 30
+INV-70165,1,2025-12-01,CUS-5489,Thornbury Assisted Living Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,12.50,3,2625.00,2025-12-01,2026-02-28,Net 30
+INV-70189,1,2025-12-01,CUS-6887,Rosedale Event Staffing LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,200,22.00,1,4400.00,2025-12-01,2025-12-31,Net 30
+INV-70207,1,2025-12-01,CUS-2453,Merrow Property Management Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,90,16.00,1,1440.00,2025-12-01,2025-12-31,Net 30
+INV-70235,1,2025-12-01,CUS-3270,LOWTHER LOGISTICS CORP,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,100,18.00,1,1800.00,2025-12-01,2025-12-31,Net 30
+INV-70256,1,2025-12-01,CUS-8618,LANGFORD DISTRIBUTION GROUP INC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,290,17.50,3,15225.00,2025-12-01,2026-02-28,Net 30
+INV-70275,1,2025-12-01,CUS-1479,Alder Pharmacy Group LLC,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,470,25.50,1,11985.00,2025-12-01,2025-12-31,Net 30
+INV-70295,1,2025-12-01,CUS-1174,Crestview Orthodontics Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,430,14.00,1,6020.00,2025-12-01,2025-12-31,Net 30
+INV-70306,1,2025-12-01,CUS-5233,Wexford Home Health Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition,500,19.00,3,28500.00,2025-12-01,2026-02-28,Net 30
+INV-70322,1,2025-12-01,CUS-3186,Cobalt Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,17.50,1,3150.00,2025-12-01,2025-12-31,Net 45
+INV-70335,1,2025-12-01,CUS-1830,Crestview Orthodontic Partners Inc,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,180,18.00,3,9720.00,2025-12-01,2026-02-28,Net 45
+INV-70353,1,2025-12-01,CUS-7607,Kestrel Staffing Inc,CVN-SCH-ENT,Corvane Scheduler - Enterprise Edition (20% promotional discount),240,20.80,3,14976.00,2025-12-01,2026-02-28,Net 30
+INV-70375,1,2025-12-01,CUS-2714,Harrowgate Operating Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition (10% promotional discount),60,11.70,1,702.00,2025-12-01,2025-12-31,Net 45
+INV-70391,1,2025-12-01,CUS-6284,Pinewick Enterprises Holdings LLC,CVN-SCH-PRO,Corvane Scheduler - Professional Edition,70,14.00,1,980.00,2025-12-01,2025-12-31,Net 30
