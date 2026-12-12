@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead-to-Cash Accelerator</title>
+<meta name="claude:search" content="A demo web app for an AI agent that reconciles a fictional software company's contracts, CRM, invoices and bank deposits. Viewers see ranked revenue leaks with the contract clause and records behind each one, customer timelines, a review queue, client questions and blind test results. Editorial, audit-report look with serif headings on white.">
+<meta name="description" content="An AI agent reads a messy data room and finds revenue leaks, each backed by the contract clause and the records. Demo on fictional data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="mark" href="#overview" aria-label="Lead-to-Cash Accelerator, overview">
+      <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M3 7h22M3 14h15M3 21h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="14" r="2.6" fill="var(--leak)"/><circle cx="15" cy="21" r="2.6" fill="var(--leak)"/></svg>
+      <span>Lead-to-Cash <em>Accelerator</em></span>
+    </a>
+    <nav class="tabs" id="tabs" aria-label="Views">
+      <a href="#overview">Overview</a>
+      <a href="#findings">Findings</a>
+      <a href="#customers">Customers</a>
+      <a href="#review">Review <b id="n-review"></b></a>
+      <a href="#questions">Questions <b id="n-questions"></b></a>
+      <a href="#method">Method</a>
+    </nav>
+    <label class="setpick">
+      <span>Data room</span>
+      <select id="set" aria-label="Data room">
+        <option value="blind2">Blind test 2 (latest)</option>
+        <option value="dev">Development set</option>
+        <option value="blind">Blind test 1</option>
+      </select>
+    </label>
+  </div>
+  <p class="demo wrap">Demo on fictional data. Corvane Software and every customer, contract and payment here are made up.</p>
+</header>
+
+<main id="main" class="wrap">
+  <p class="loading" id="loading">Loading the run…</p>
+
+  <section id="v-overview" class="view" hidden>
+    <div class="hero">
+      <div class="lede">
+        <p class="kicker" id="o-kicker"></p>
+        <h1 id="o-title"></h1>
+        <p class="sub" id="o-sub"></p>
+      </div>
+      <dl class="heads" id="o-heads"></dl>
+    </div>
+    <figure class="leaks">
+      <figcaption><h2>Where the money went</h2><p>Each block is one finding, sized by dollars on one scale. Select a block to see its evidence.</p></figcaption>
+      <div id="o-leaks"></div>
+      <p class="note" id="o-held"></p>
+    </figure>
+    <div class="cols">
+      <article class="memo">
+        <h2>Summary for the CFO</h2>
+        <p id="o-summary"></p>
+        <p class="note">Written by the model from the findings only. Code rejects it if it cites a finding or a dollar figure that is not in the findings.</p>
+      </article>
+      <aside class="cover">
+        <h2>What the agent read</h2>
+        <ul id="o-cover"></ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="v-findings" class="view" hidden>
+    <div class="vhead">
+      <h1>Findings</h1>
+      <div class="tools">
+        <div class="seg" id="f-bucket" role="group" aria-label="Kind of money">
+          <button type="button" data-b="all" aria-pressed="true">All</button>
+          <button type="button" data-b="revenue" aria-pressed="false">Revenue</button>
+          <button type="button" data-b="cash" aria-pressed="false">Cash</button>
+          <button type="button" data-b="arr" aria-pressed="false">ARR</button>
+        </div>
+        <input id="f-search" type="search" placeholder="Search customer or issue" aria-label="Search findings">
+      </div>
+    </div>
+    <div class="split">
+      <div class="scroll tablebox">
+        <table class="grid" id="f-table">
+          <thead><tr><th>ID</th><th>Customer</th><th>Issue</th><th>Months</th><th class="num">Amount</th><th>Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p class="note keys">Use the up and down arrow keys to move through findings.</p>
+      </div>
+      <article class="panel" id="f-panel" aria-live="polite"></article>
+    </div>
+  </section>
+
+  <section id="v-customers" class="view" hidden>
+    <div class="vhead"><h1>Customers</h1><p class="sub">One customer's lead-to-cash history on one time axis. Shaded months are where a finding says the lanes disagree.</p></div>
+    <div class="split cust">
+      <div class="clist scroll" id="c-list" role="listbox" aria-label="Customers"></div>
+      <article id="c-detail"></article>
+    </div>
+  </section>
+
+  <section id="v-review" class="view" hidden>
+    <div class="vhead"><h1>Review queue</h1><p class="sub">Matches and terms the agent was not sure about. None of these are in the dollar totals until a person decides. Your choices stay in this browser.</p></div>
+    <ol class="rq" id="r-list"></ol>
+  </section>
+
+  <section id="v-questions" class="view" hidden>
+    <div class="vhead">
+      <h1>Questions for the client</h1>
+      <div class="tools"><button type="button" class="btn" id="q-copy">Copy as text</button><span class="note" id="q-copied" role="status"></span></div>
+    </div>
+    <p class="sub">Things the data room cannot answer. Each one has dollars at stake and the evidence behind it.</p>
+    <ol class="qs" id="q-list"></ol>
+  </section>
+
+  <section id="v-method" class="view" hidden>
+    <div class="vhead"><h1>How it works, and how it was tested</h1></div>
+    <ol class="flow" id="m-flow">
+      <li class="m"><b>Read</b><span>The model reads every contract PDF and returns each price, quantity, date and discount with the exact quote and page.</span></li>
+      <li class="c"><b>Verify</b><span>Code checks every quote word for word on its page. The number must sit inside the quote. Unsigned documents are found by code and kept out.</span></li>
+      <li class="m"><b>Match</b><span>The model matches customers across contracts, CRM, billing and bank. Code checks every name is placed once. Below 85% confidence goes to review.</span></li>
+      <li class="c"><b>Reconcile</b><span>Code compares contract to invoice to cash by customer, item and month, and sizes every gap. The model does no math.</span></li>
+      <li class="m"><b>Summarize</b><span>The model writes the CFO summary from the findings only. Code rejects any figure or citation it cannot trace.</span></li>
+    </ol>
+    <p class="legend"><span class="m">Model</span><span class="c">Code</span></p>
+
+    <h2>Test results, as measured</h2>
+    <p class="sub">Each data room has 16 planted issues, 7 decoys that look wrong but are allowed by the contracts, and 2 questions only the client can answer. The answer key is never shown to the model. Each blind set was run once.</p>
+    <div class="scroll"><table class="grid res" id="m-res"></table></div>
+    <div class="cols notes" id="m-notes"></div>
+
+    <h2>What it never does</h2>
+    <p class="sub">It does not change billing, issue credits or contact customers. Every finding is a draft for a finance reviewer.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Built by Kevin Hoxha. Spec, decisions and testing by Kevin; code written with AI coding tools. Model: <span id="ft-model"></span>.</p>
+    <p><a href="https://github.com/kevhox1/lead-to-cash-agent">Code, data rooms and answer keys on GitHub</a></p>
+  </div>
+</footer>
+<script src="app/app.js"></script>
+</body>
+</html>
