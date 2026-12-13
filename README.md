@@ -1,5 +1,7 @@
 # Lead-to-Cash Accelerator
 
+**Live demo:** https://kevhox1.github.io/lead-to-cash-agent/
+
 An AI agent for the first weeks of a revenue engagement. It takes a PE-backed software company's messy data room, matches every customer across contracts, CRM, billing and bank records, works out which document governs each price, and returns ranked, dollar-sized findings. Every finding is traced to a contract clause (with page) or to invoice and payment records. When it is unsure, it says so: low-confidence matches go to a review queue and open issues go to a list of client questions.
 
 **All data is fictional.** Corvane Software and its customers are made up.
